@@ -62,7 +62,13 @@ Model scores and signal matching do not validate a transcript, and reviewing a f
 
 ## AI use and limitations
 
-Whisper through faster-whisper 1.2.1 generated the automatic English transcripts using small.en. ChatGPT assisted with programming, exploratory topic/subtype definitions, saved semantic labels, some analysis. Claude helped organize the initial project materials and review the final report. Python reproduces the calculations from those labels; it does not independently regenerate their meaning or establish accuracy. There is no human audio verification or independent coder-agreement assessment.
+I developed the project idea, research questions and scope, and designed and created the visualizations.
+
+Whisper through faster-whisper 1.2.1 (small.en) generated the automatic English transcripts. ChatGPT helped write and run the transcription code and assisted with revising the data-processing and analysis code. ChatGPT also assigned the initial broad topic labels and the strategy subtype labels from the transcript text; I reviewed these against the codebook but did not verify them against the audio. For the visualizations, I consulted ChatGPT about layout, team colors, race-stage presentation and connecting the overview with the Monaco analysis; I made the final visualization decisions.
+
+Claude wrote and ran the scripts that collected the OpenF1 metadata, drafted the Ethical and societal considerations subsection, and reviewed the final report.
+
+Python reproduces the calculations from the saved labels; it does not independently regenerate their meaning or establish accuracy. There is no human audio verification or independent coder-agreement assessment.
 
 A driver-associated recording may contain engineer speech. Recordings are selected and may overlap exchanges. The study does not identify selection causes, measure actual speaking rates, infer personality/emotion or establish that all races have the same pattern. The Monaco team cells are small and have different stage coverage; they are not estimates of intrinsic team strategy or ability.
 
