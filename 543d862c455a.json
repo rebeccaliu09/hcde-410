@@ -1,0 +1,63 @@
+{
+  "clip_id": "543d862c455a",
+  "text_asr": "I need to pick up the pace",
+  "duration": 2.616,
+  "duration_after_vad": 1.672,
+  "segments": [
+    {
+      "start": 0.94,
+      "end": 2.0,
+      "text": " I need to pick up the pace",
+      "avg_logprob": -0.13478274643421173,
+      "no_speech_prob": 0.04933835193514824,
+      "compression_ratio": 0.7647058823529411,
+      "words": [
+        {
+          "word": " I",
+          "start": 0.94,
+          "end": 1.34,
+          "probability": 0.5410947203636169
+        },
+        {
+          "word": " need",
+          "start": 1.34,
+          "end": 1.42,
+          "probability": 0.930306077003479
+        },
+        {
+          "word": " to",
+          "start": 1.42,
+          "end": 1.52,
+          "probability": 0.9959713816642761
+        },
+        {
+          "word": " pick",
+          "start": 1.52,
+          "end": 1.62,
+          "probability": 0.991169810295105
+        },
+        {
+          "word": " up",
+          "start": 1.62,
+          "end": 1.74,
+          "probability": 0.9649550318717957
+        },
+        {
+          "word": " the",
+          "start": 1.74,
+          "end": 1.84,
+          "probability": 0.9655507206916809
+        },
+        {
+          "word": " pace",
+          "start": 1.84,
+          "end": 2.0,
+          "probability": 0.8592095375061035
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.208
+}

@@ -1,0 +1,123 @@
+{
+  "clip_id": "2b0f8982811c",
+  "text_asr": "Another four or five laps max that we could pit ahead of that train of blue flags",
+  "duration": 6.168,
+  "duration_after_vad": 4.704,
+  "segments": [
+    {
+      "start": 1.04,
+      "end": 5.14,
+      "text": " Another four or five laps max that we could pit ahead of that train of blue flags",
+      "avg_logprob": -0.2875439763069153,
+      "no_speech_prob": 0.012553270906209946,
+      "compression_ratio": 1.0945945945945945,
+      "words": [
+        {
+          "word": " Another",
+          "start": 1.04,
+          "end": 1.54,
+          "probability": 0.3767872452735901
+        },
+        {
+          "word": " four",
+          "start": 1.54,
+          "end": 1.82,
+          "probability": 0.7013221383094788
+        },
+        {
+          "word": " or",
+          "start": 1.82,
+          "end": 1.88,
+          "probability": 0.3550325036048889
+        },
+        {
+          "word": " five",
+          "start": 1.88,
+          "end": 2.1,
+          "probability": 0.9984297156333923
+        },
+        {
+          "word": " laps",
+          "start": 2.1,
+          "end": 2.34,
+          "probability": 0.9035523533821106
+        },
+        {
+          "word": " max",
+          "start": 2.34,
+          "end": 2.62,
+          "probability": 0.6341316103935242
+        },
+        {
+          "word": " that",
+          "start": 2.62,
+          "end": 2.84,
+          "probability": 0.5141299962997437
+        },
+        {
+          "word": " we",
+          "start": 2.84,
+          "end": 2.96,
+          "probability": 0.995445728302002
+        },
+        {
+          "word": " could",
+          "start": 2.96,
+          "end": 3.22,
+          "probability": 0.9979833364486694
+        },
+        {
+          "word": " pit",
+          "start": 3.22,
+          "end": 3.68,
+          "probability": 0.9860858917236328
+        },
+        {
+          "word": " ahead",
+          "start": 3.68,
+          "end": 4.02,
+          "probability": 0.995427131652832
+        },
+        {
+          "word": " of",
+          "start": 4.02,
+          "end": 4.2,
+          "probability": 0.9973679184913635
+        },
+        {
+          "word": " that",
+          "start": 4.2,
+          "end": 4.32,
+          "probability": 0.9956327080726624
+        },
+        {
+          "word": " train",
+          "start": 4.32,
+          "end": 4.56,
+          "probability": 0.809429943561554
+        },
+        {
+          "word": " of",
+          "start": 4.56,
+          "end": 4.68,
+          "probability": 0.9090403318405151
+        },
+        {
+          "word": " blue",
+          "start": 4.68,
+          "end": 4.86,
+          "probability": 0.8771543502807617
+        },
+        {
+          "word": " flags",
+          "start": 4.86,
+          "end": 5.14,
+          "probability": 0.9911967515945435
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.336
+}

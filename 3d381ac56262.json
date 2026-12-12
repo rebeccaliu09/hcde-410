@@ -1,0 +1,87 @@
+{
+  "clip_id": "3d381ac56262",
+  "text_asr": "So these wets are cold care of this new spec wets",
+  "duration": 5.16,
+  "duration_after_vad": 4.024,
+  "segments": [
+    {
+      "start": 1.14,
+      "end": 4.14,
+      "text": " So these wets are cold care of this new spec wets",
+      "avg_logprob": -0.6181527301669121,
+      "no_speech_prob": 0.02687472105026245,
+      "compression_ratio": 0.98,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.14,
+          "end": 1.64,
+          "probability": 0.8565981984138489
+        },
+        {
+          "word": " these",
+          "start": 1.64,
+          "end": 1.88,
+          "probability": 0.960820734500885
+        },
+        {
+          "word": " wets",
+          "start": 1.88,
+          "end": 2.24,
+          "probability": 0.9010775983333588
+        },
+        {
+          "word": " are",
+          "start": 2.24,
+          "end": 2.5,
+          "probability": 0.9550563097000122
+        },
+        {
+          "word": " cold",
+          "start": 2.5,
+          "end": 2.88,
+          "probability": 0.8772459030151367
+        },
+        {
+          "word": " care",
+          "start": 2.88,
+          "end": 3.12,
+          "probability": 0.45576992630958557
+        },
+        {
+          "word": " of",
+          "start": 3.12,
+          "end": 3.28,
+          "probability": 0.2459535002708435
+        },
+        {
+          "word": " this",
+          "start": 3.28,
+          "end": 3.34,
+          "probability": 0.21093501150608063
+        },
+        {
+          "word": " new",
+          "start": 3.34,
+          "end": 3.64,
+          "probability": 0.09494592994451523
+        },
+        {
+          "word": " spec",
+          "start": 3.64,
+          "end": 3.88,
+          "probability": 0.8952912092208862
+        },
+        {
+          "word": " wets",
+          "start": 3.88,
+          "end": 4.14,
+          "probability": 0.7270294427871704
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.24
+}

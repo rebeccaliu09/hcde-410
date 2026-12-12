@@ -1,0 +1,105 @@
+{
+  "clip_id": "01fc1adca2df",
+  "text_asr": "So in about five laps we'll start nibbling at the back of those guys",
+  "duration": 5.184,
+  "duration_after_vad": 3.968,
+  "segments": [
+    {
+      "start": 1.01,
+      "end": 4.31,
+      "text": " So in about five laps we'll start nibbling at the back of those guys",
+      "avg_logprob": -0.12906688138058311,
+      "no_speech_prob": 0.002665387699380517,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.01,
+          "end": 1.49,
+          "probability": 0.8347762227058411
+        },
+        {
+          "word": " in",
+          "start": 1.49,
+          "end": 1.73,
+          "probability": 0.8853499293327332
+        },
+        {
+          "word": " about",
+          "start": 1.73,
+          "end": 1.93,
+          "probability": 0.9983996748924255
+        },
+        {
+          "word": " five",
+          "start": 1.93,
+          "end": 2.21,
+          "probability": 0.9029482007026672
+        },
+        {
+          "word": " laps",
+          "start": 2.21,
+          "end": 2.45,
+          "probability": 0.993601381778717
+        },
+        {
+          "word": " we'll",
+          "start": 2.45,
+          "end": 2.75,
+          "probability": 0.7904370427131653
+        },
+        {
+          "word": " start",
+          "start": 2.75,
+          "end": 2.95,
+          "probability": 0.9981120824813843
+        },
+        {
+          "word": " nibbling",
+          "start": 2.95,
+          "end": 3.39,
+          "probability": 0.9962428510189056
+        },
+        {
+          "word": " at",
+          "start": 3.39,
+          "end": 3.55,
+          "probability": 0.9009655117988586
+        },
+        {
+          "word": " the",
+          "start": 3.55,
+          "end": 3.65,
+          "probability": 0.9991856217384338
+        },
+        {
+          "word": " back",
+          "start": 3.65,
+          "end": 3.77,
+          "probability": 0.9994051456451416
+        },
+        {
+          "word": " of",
+          "start": 3.77,
+          "end": 3.87,
+          "probability": 0.9993007183074951
+        },
+        {
+          "word": " those",
+          "start": 3.87,
+          "end": 4.03,
+          "probability": 0.9984377026557922
+        },
+        {
+          "word": " guys",
+          "start": 4.03,
+          "end": 4.31,
+          "probability": 0.9835071563720703
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.303
+}

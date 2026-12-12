@@ -1,0 +1,151 @@
+{
+  "clip_id": "371ceb6ab3c8",
+  "text_asr": "There's a risk of rain towards the end of the race. People might be trying to hang on for that.",
+  "duration": 7.536,
+  "duration_after_vad": 4.352,
+  "segments": [
+    {
+      "start": 2.54,
+      "end": 4.54,
+      "text": " There's a risk of rain towards the end of the race.",
+      "avg_logprob": -0.3391960220677512,
+      "no_speech_prob": 0.02239476889371872,
+      "compression_ratio": 1.1046511627906976,
+      "words": [
+        {
+          "word": " There's",
+          "start": 2.54,
+          "end": 3.0,
+          "probability": 0.6185671985149384
+        },
+        {
+          "word": " a",
+          "start": 3.0,
+          "end": 3.08,
+          "probability": 0.986200749874115
+        },
+        {
+          "word": " risk",
+          "start": 3.08,
+          "end": 3.26,
+          "probability": 0.998296320438385
+        },
+        {
+          "word": " of",
+          "start": 3.26,
+          "end": 3.44,
+          "probability": 0.9934427738189697
+        },
+        {
+          "word": " rain",
+          "start": 3.44,
+          "end": 3.6,
+          "probability": 0.2261427491903305
+        },
+        {
+          "word": " towards",
+          "start": 3.6,
+          "end": 3.88,
+          "probability": 0.96135413646698
+        },
+        {
+          "word": " the",
+          "start": 3.88,
+          "end": 4.04,
+          "probability": 0.9989444613456726
+        },
+        {
+          "word": " end",
+          "start": 4.04,
+          "end": 4.12,
+          "probability": 0.9944214224815369
+        },
+        {
+          "word": " of",
+          "start": 4.12,
+          "end": 4.22,
+          "probability": 0.9968723654747009
+        },
+        {
+          "word": " the",
+          "start": 4.22,
+          "end": 4.3,
+          "probability": 0.9949023723602295
+        },
+        {
+          "word": " race.",
+          "start": 4.3,
+          "end": 4.54,
+          "probability": 0.9957399368286133
+        }
+      ]
+    },
+    {
+      "start": 5.18,
+      "end": 6.46,
+      "text": " People might be trying to hang on for that.",
+      "avg_logprob": -0.3391960220677512,
+      "no_speech_prob": 0.02239476889371872,
+      "compression_ratio": 1.1046511627906976,
+      "words": [
+        {
+          "word": " People",
+          "start": 5.18,
+          "end": 5.32,
+          "probability": 0.9676831364631653
+        },
+        {
+          "word": " might",
+          "start": 5.32,
+          "end": 5.48,
+          "probability": 0.9683369398117065
+        },
+        {
+          "word": " be",
+          "start": 5.48,
+          "end": 5.6,
+          "probability": 0.9879399538040161
+        },
+        {
+          "word": " trying",
+          "start": 5.6,
+          "end": 5.76,
+          "probability": 0.9917663931846619
+        },
+        {
+          "word": " to",
+          "start": 5.76,
+          "end": 5.88,
+          "probability": 0.998828113079071
+        },
+        {
+          "word": " hang",
+          "start": 5.88,
+          "end": 6.02,
+          "probability": 0.9974204301834106
+        },
+        {
+          "word": " on",
+          "start": 6.02,
+          "end": 6.14,
+          "probability": 0.9795631766319275
+        },
+        {
+          "word": " for",
+          "start": 6.14,
+          "end": 6.3,
+          "probability": 0.9516093730926514
+        },
+        {
+          "word": " that.",
+          "start": 6.3,
+          "end": 6.46,
+          "probability": 0.9992597699165344
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.687
+}

@@ -1,0 +1,83 @@
+{
+  "clip_id": "1b772fad6e26",
+  "text_asr": "Let me know when Nokon starts the tracking, good times.",
+  "duration": 8.016,
+  "duration_after_vad": 4.416,
+  "segments": [
+    {
+      "start": 1.39,
+      "end": 5.17,
+      "text": " Let me know when Nokon starts the tracking, good times.",
+      "avg_logprob": -0.836845734540154,
+      "no_speech_prob": 0.07148095965385437,
+      "compression_ratio": 0.9016393442622951,
+      "words": [
+        {
+          "word": " Let",
+          "start": 1.39,
+          "end": 1.95,
+          "probability": 0.6124619245529175
+        },
+        {
+          "word": " me",
+          "start": 1.95,
+          "end": 2.11,
+          "probability": 0.9954009652137756
+        },
+        {
+          "word": " know",
+          "start": 2.11,
+          "end": 2.27,
+          "probability": 0.9927045702934265
+        },
+        {
+          "word": " when",
+          "start": 2.27,
+          "end": 2.55,
+          "probability": 0.9891413450241089
+        },
+        {
+          "word": " Nokon",
+          "start": 2.55,
+          "end": 3.03,
+          "probability": 0.575147058814764
+        },
+        {
+          "word": " starts",
+          "start": 3.03,
+          "end": 3.65,
+          "probability": 0.85029137134552
+        },
+        {
+          "word": " the",
+          "start": 3.65,
+          "end": 3.83,
+          "probability": 0.15346631407737732
+        },
+        {
+          "word": " tracking,",
+          "start": 3.83,
+          "end": 4.13,
+          "probability": 0.3661328852176666
+        },
+        {
+          "word": " good",
+          "start": 4.71,
+          "end": 4.93,
+          "probability": 0.1322150081396103
+        },
+        {
+          "word": " times.",
+          "start": 4.93,
+          "end": 5.17,
+          "probability": 0.7570518255233765
+        }
+      ]
+    }
+  ],
+  "review_flags": [
+    "low_model_log_probability"
+  ],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.268
+}

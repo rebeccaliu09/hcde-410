@@ -1,0 +1,121 @@
+{
+  "clip_id": "0a6c010e7d89",
+  "text_asr": "Alonso has pitted for dry tyres. Understood, Max. Understood, Max. We are pitting for ints.",
+  "duration": 9.672,
+  "duration_after_vad": 8.672,
+  "segments": [
+    {
+      "start": 0.94,
+      "end": 7.92,
+      "text": " Alonso has pitted for dry tyres. Understood, Max. Understood, Max. We are",
+      "avg_logprob": -0.3706018149852753,
+      "no_speech_prob": 0.18268480896949768,
+      "compression_ratio": 1.1973684210526316,
+      "words": [
+        {
+          "word": " Alonso",
+          "start": 0.94,
+          "end": 1.72,
+          "probability": 0.8739783763885498
+        },
+        {
+          "word": " has",
+          "start": 1.72,
+          "end": 2.08,
+          "probability": 0.9715158343315125
+        },
+        {
+          "word": " pitted",
+          "start": 2.08,
+          "end": 2.22,
+          "probability": 0.9459146857261658
+        },
+        {
+          "word": " for",
+          "start": 2.22,
+          "end": 2.58,
+          "probability": 0.8835107684135437
+        },
+        {
+          "word": " dry",
+          "start": 2.58,
+          "end": 3.1,
+          "probability": 0.9157187938690186
+        },
+        {
+          "word": " tyres.",
+          "start": 3.1,
+          "end": 3.7,
+          "probability": 0.7603463530540466
+        },
+        {
+          "word": " Understood,",
+          "start": 4.56,
+          "end": 4.82,
+          "probability": 0.8391273021697998
+        },
+        {
+          "word": " Max.",
+          "start": 4.9,
+          "end": 5.02,
+          "probability": 0.9431598782539368
+        },
+        {
+          "word": " Understood,",
+          "start": 6.54,
+          "end": 7.26,
+          "probability": 0.8740496635437012
+        },
+        {
+          "word": " Max.",
+          "start": 7.26,
+          "end": 7.48,
+          "probability": 0.9958470463752747
+        },
+        {
+          "word": " We",
+          "start": 7.76,
+          "end": 7.76,
+          "probability": 0.9778684377670288
+        },
+        {
+          "word": " are",
+          "start": 7.76,
+          "end": 7.92,
+          "probability": 0.9903296232223511
+        }
+      ]
+    },
+    {
+      "start": 7.92,
+      "end": 9.02,
+      "text": " pitting for ints.",
+      "avg_logprob": -0.3706018149852753,
+      "no_speech_prob": 0.18268480896949768,
+      "compression_ratio": 1.1973684210526316,
+      "words": [
+        {
+          "word": " pitting",
+          "start": 7.92,
+          "end": 8.3,
+          "probability": 0.9014180302619934
+        },
+        {
+          "word": " for",
+          "start": 8.3,
+          "end": 8.64,
+          "probability": 0.9950569868087769
+        },
+        {
+          "word": " ints.",
+          "start": 8.64,
+          "end": 9.02,
+          "probability": 0.3688475787639618
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.491
+}

@@ -1,0 +1,139 @@
+{
+  "clip_id": "62e9e4df27e6",
+  "text_asr": "I don't know how long I can keep this up, though. Understood, Max, so just keep us informed.",
+  "duration": 8.76,
+  "duration_after_vad": 5.376,
+  "segments": [
+    {
+      "start": 2.77,
+      "end": 5.29,
+      "text": " I don't know how long I can keep this up, though.",
+      "avg_logprob": -0.5232545336087545,
+      "no_speech_prob": 0.12157373130321503,
+      "compression_ratio": 1.0454545454545454,
+      "words": [
+        {
+          "word": " I",
+          "start": 2.77,
+          "end": 3.27,
+          "probability": 0.3056567311286926
+        },
+        {
+          "word": " don't",
+          "start": 3.27,
+          "end": 3.43,
+          "probability": 0.607477679848671
+        },
+        {
+          "word": " know",
+          "start": 3.43,
+          "end": 3.59,
+          "probability": 0.7307249903678894
+        },
+        {
+          "word": " how",
+          "start": 3.59,
+          "end": 3.71,
+          "probability": 0.9622713327407837
+        },
+        {
+          "word": " long",
+          "start": 3.71,
+          "end": 3.81,
+          "probability": 0.9906885623931885
+        },
+        {
+          "word": " I",
+          "start": 3.81,
+          "end": 3.99,
+          "probability": 0.9524629712104797
+        },
+        {
+          "word": " can",
+          "start": 3.99,
+          "end": 4.13,
+          "probability": 0.9481130242347717
+        },
+        {
+          "word": " keep",
+          "start": 4.13,
+          "end": 4.31,
+          "probability": 0.6132179498672485
+        },
+        {
+          "word": " this",
+          "start": 4.31,
+          "end": 4.49,
+          "probability": 0.9779435396194458
+        },
+        {
+          "word": " up,",
+          "start": 4.49,
+          "end": 4.73,
+          "probability": 0.9790294170379639
+        },
+        {
+          "word": " though.",
+          "start": 4.73,
+          "end": 5.29,
+          "probability": 0.9298480153083801
+        }
+      ]
+    },
+    {
+      "start": 6.14,
+      "end": 7.86,
+      "text": " Understood, Max, so just keep us informed.",
+      "avg_logprob": -0.5232545336087545,
+      "no_speech_prob": 0.12157373130321503,
+      "compression_ratio": 1.0454545454545454,
+      "words": [
+        {
+          "word": " Understood,",
+          "start": 6.14,
+          "end": 6.44,
+          "probability": 0.7074385285377502
+        },
+        {
+          "word": " Max,",
+          "start": 6.56,
+          "end": 6.62,
+          "probability": 0.9002183079719543
+        },
+        {
+          "word": " so",
+          "start": 6.74,
+          "end": 6.86,
+          "probability": 0.8902779817581177
+        },
+        {
+          "word": " just",
+          "start": 6.86,
+          "end": 7.26,
+          "probability": 0.9035849571228027
+        },
+        {
+          "word": " keep",
+          "start": 7.26,
+          "end": 7.42,
+          "probability": 0.9952203631401062
+        },
+        {
+          "word": " us",
+          "start": 7.42,
+          "end": 7.58,
+          "probability": 0.9130677580833435
+        },
+        {
+          "word": " informed.",
+          "start": 7.58,
+          "end": 7.86,
+          "probability": 0.9957028031349182
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.513
+}

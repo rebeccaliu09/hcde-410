@@ -1,0 +1,111 @@
+{
+  "clip_id": "885be0643a75",
+  "text_asr": "All these break changes, you're changing the way the car is feeling every single time.",
+  "duration": 8.952,
+  "duration_after_vad": 5.376,
+  "segments": [
+    {
+      "start": 1.14,
+      "end": 6.0,
+      "text": " All these break changes, you're changing the way the car is feeling every single time.",
+      "avg_logprob": -0.3567616144816081,
+      "no_speech_prob": 0.08097893744707108,
+      "compression_ratio": 1.1025641025641026,
+      "words": [
+        {
+          "word": " All",
+          "start": 1.14,
+          "end": 1.6,
+          "probability": 0.2360103875398636
+        },
+        {
+          "word": " these",
+          "start": 1.6,
+          "end": 1.8,
+          "probability": 0.9125654101371765
+        },
+        {
+          "word": " break",
+          "start": 1.8,
+          "end": 2.02,
+          "probability": 0.5033568143844604
+        },
+        {
+          "word": " changes,",
+          "start": 2.02,
+          "end": 2.4,
+          "probability": 0.905243456363678
+        },
+        {
+          "word": " you're",
+          "start": 2.72,
+          "end": 3.46,
+          "probability": 0.9080181121826172
+        },
+        {
+          "word": " changing",
+          "start": 3.46,
+          "end": 3.8,
+          "probability": 0.9917398691177368
+        },
+        {
+          "word": " the",
+          "start": 3.8,
+          "end": 4.12,
+          "probability": 0.9896396398544312
+        },
+        {
+          "word": " way",
+          "start": 4.12,
+          "end": 4.26,
+          "probability": 0.99272221326828
+        },
+        {
+          "word": " the",
+          "start": 4.26,
+          "end": 4.42,
+          "probability": 0.9226261377334595
+        },
+        {
+          "word": " car",
+          "start": 4.42,
+          "end": 4.54,
+          "probability": 0.9610908031463623
+        },
+        {
+          "word": " is",
+          "start": 4.54,
+          "end": 4.68,
+          "probability": 0.44487789273262024
+        },
+        {
+          "word": " feeling",
+          "start": 4.68,
+          "end": 4.98,
+          "probability": 0.9723213315010071
+        },
+        {
+          "word": " every",
+          "start": 4.98,
+          "end": 5.38,
+          "probability": 0.9067228436470032
+        },
+        {
+          "word": " single",
+          "start": 5.38,
+          "end": 5.72,
+          "probability": 0.9781017899513245
+        },
+        {
+          "word": " time.",
+          "start": 5.72,
+          "end": 6.0,
+          "probability": 0.9972264170646667
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.341
+}

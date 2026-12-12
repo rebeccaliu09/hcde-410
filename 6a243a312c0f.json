@@ -1,0 +1,111 @@
+{
+  "clip_id": "6a243a312c0f",
+  "text_asr": "Okay, Baldry, we're now looking at plan B. Confirm you're happy with that. Plan B.",
+  "duration": 4.68,
+  "duration_after_vad": 4.352,
+  "segments": [
+    {
+      "start": 0.11,
+      "end": 3.95,
+      "text": " Okay, Baldry, we're now looking at plan B. Confirm you're happy with that. Plan B.",
+      "avg_logprob": -0.34465393755171037,
+      "no_speech_prob": 0.04146663844585419,
+      "compression_ratio": 1.0123456790123457,
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 0.11,
+          "end": 0.67,
+          "probability": 0.49733057618141174
+        },
+        {
+          "word": " Baldry,",
+          "start": 0.77,
+          "end": 0.93,
+          "probability": 0.48764345049858093
+        },
+        {
+          "word": " we're",
+          "start": 1.13,
+          "end": 1.19,
+          "probability": 0.954261064529419
+        },
+        {
+          "word": " now",
+          "start": 1.19,
+          "end": 1.29,
+          "probability": 0.9903197288513184
+        },
+        {
+          "word": " looking",
+          "start": 1.29,
+          "end": 1.49,
+          "probability": 0.997503936290741
+        },
+        {
+          "word": " at",
+          "start": 1.49,
+          "end": 1.71,
+          "probability": 0.9965985417366028
+        },
+        {
+          "word": " plan",
+          "start": 1.71,
+          "end": 1.89,
+          "probability": 0.6551604866981506
+        },
+        {
+          "word": " B.",
+          "start": 1.89,
+          "end": 2.13,
+          "probability": 0.969757616519928
+        },
+        {
+          "word": " Confirm",
+          "start": 2.31,
+          "end": 2.51,
+          "probability": 0.9657169282436371
+        },
+        {
+          "word": " you're",
+          "start": 2.51,
+          "end": 2.69,
+          "probability": 0.9639470875263214
+        },
+        {
+          "word": " happy",
+          "start": 2.69,
+          "end": 2.79,
+          "probability": 0.998380184173584
+        },
+        {
+          "word": " with",
+          "start": 2.79,
+          "end": 2.97,
+          "probability": 0.9983624815940857
+        },
+        {
+          "word": " that.",
+          "start": 2.97,
+          "end": 3.13,
+          "probability": 0.9969883561134338
+        },
+        {
+          "word": " Plan",
+          "start": 3.63,
+          "end": 3.75,
+          "probability": 0.9621361494064331
+        },
+        {
+          "word": " B.",
+          "start": 3.75,
+          "end": 3.95,
+          "probability": 0.9982847571372986
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.456
+}

@@ -1,0 +1,77 @@
+{
+  "clip_id": "1b838da3a1ce",
+  "text_asr": "God damn, I beat the pedals, just for you.",
+  "duration": 5.4,
+  "duration_after_vad": 4.04,
+  "segments": [
+    {
+      "start": 2.38,
+      "end": 4.54,
+      "text": " God damn, I beat the pedals, just for you.",
+      "avg_logprob": -0.9103447119394938,
+      "no_speech_prob": 0.3461240231990814,
+      "compression_ratio": 0.84,
+      "words": [
+        {
+          "word": " God",
+          "start": 2.38,
+          "end": 2.74,
+          "probability": 0.027210693806409836
+        },
+        {
+          "word": " damn,",
+          "start": 2.74,
+          "end": 3.02,
+          "probability": 0.610630989074707
+        },
+        {
+          "word": " I",
+          "start": 3.18,
+          "end": 3.22,
+          "probability": 0.43966105580329895
+        },
+        {
+          "word": " beat",
+          "start": 3.22,
+          "end": 3.4,
+          "probability": 0.5921252369880676
+        },
+        {
+          "word": " the",
+          "start": 3.4,
+          "end": 3.54,
+          "probability": 0.7231870889663696
+        },
+        {
+          "word": " pedals,",
+          "start": 3.54,
+          "end": 3.8,
+          "probability": 0.5436964631080627
+        },
+        {
+          "word": " just",
+          "start": 4.06,
+          "end": 4.24,
+          "probability": 0.78007572889328
+        },
+        {
+          "word": " for",
+          "start": 4.24,
+          "end": 4.42,
+          "probability": 0.6168621182441711
+        },
+        {
+          "word": " you.",
+          "start": 4.42,
+          "end": 4.54,
+          "probability": 0.2967616617679596
+        }
+      ]
+    }
+  ],
+  "review_flags": [
+    "low_model_log_probability"
+  ],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.233
+}

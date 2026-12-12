@@ -1,0 +1,81 @@
+{
+  "clip_id": "96ccb9a83886",
+  "text_asr": "Just seeing a couple of peaks, but not too bad",
+  "duration": 3.552,
+  "duration_after_vad": 2.608,
+  "segments": [
+    {
+      "start": 0.94,
+      "end": 3.18,
+      "text": " Just seeing a couple of peaks, but not too bad",
+      "avg_logprob": -0.2526174911430904,
+      "no_speech_prob": 0.00935425329953432,
+      "compression_ratio": 0.8518518518518519,
+      "words": [
+        {
+          "word": " Just",
+          "start": 0.94,
+          "end": 1.42,
+          "probability": 0.7419419884681702
+        },
+        {
+          "word": " seeing",
+          "start": 1.42,
+          "end": 1.58,
+          "probability": 0.5380957722663879
+        },
+        {
+          "word": " a",
+          "start": 1.58,
+          "end": 1.72,
+          "probability": 0.9878929257392883
+        },
+        {
+          "word": " couple",
+          "start": 1.72,
+          "end": 1.88,
+          "probability": 0.9967194199562073
+        },
+        {
+          "word": " of",
+          "start": 1.88,
+          "end": 2.0,
+          "probability": 0.9953619837760925
+        },
+        {
+          "word": " peaks,",
+          "start": 2.0,
+          "end": 2.22,
+          "probability": 0.9110139012336731
+        },
+        {
+          "word": " but",
+          "start": 2.4,
+          "end": 2.52,
+          "probability": 0.9978936314582825
+        },
+        {
+          "word": " not",
+          "start": 2.52,
+          "end": 2.84,
+          "probability": 0.983184278011322
+        },
+        {
+          "word": " too",
+          "start": 2.84,
+          "end": 2.98,
+          "probability": 0.9933714866638184
+        },
+        {
+          "word": " bad",
+          "start": 2.98,
+          "end": 3.18,
+          "probability": 0.9991855025291443
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.162
+}

@@ -1,0 +1,257 @@
+{
+  "clip_id": "13fb5e802bcd",
+  "text_asr": "I don't have to drive to sit in the salon because my tires are f***ed Understood Max It might just be survival in that section of Trap Max if the rest of the track is dry",
+  "duration": 12.216,
+  "duration_after_vad": 9.12,
+  "segments": [
+    {
+      "start": 2.42,
+      "end": 5.68,
+      "text": " I don't have to drive to sit in the salon because my tires are f***ed",
+      "avg_logprob": -0.4235737209624432,
+      "no_speech_prob": 0.1565593034029007,
+      "compression_ratio": 1.328125,
+      "words": [
+        {
+          "word": " I",
+          "start": 2.42,
+          "end": 2.9,
+          "probability": 0.16122281551361084
+        },
+        {
+          "word": " don't",
+          "start": 2.9,
+          "end": 3.02,
+          "probability": 0.6250125020742416
+        },
+        {
+          "word": " have",
+          "start": 3.02,
+          "end": 3.14,
+          "probability": 0.970802903175354
+        },
+        {
+          "word": " to",
+          "start": 3.14,
+          "end": 3.26,
+          "probability": 0.9853229522705078
+        },
+        {
+          "word": " drive",
+          "start": 3.26,
+          "end": 3.44,
+          "probability": 0.19114325940608978
+        },
+        {
+          "word": " to",
+          "start": 3.44,
+          "end": 3.6,
+          "probability": 0.5343352556228638
+        },
+        {
+          "word": " sit",
+          "start": 3.6,
+          "end": 3.68,
+          "probability": 0.7267537117004395
+        },
+        {
+          "word": " in",
+          "start": 3.68,
+          "end": 3.8,
+          "probability": 0.7173098921775818
+        },
+        {
+          "word": " the",
+          "start": 3.8,
+          "end": 3.82,
+          "probability": 0.9369500279426575
+        },
+        {
+          "word": " salon",
+          "start": 3.82,
+          "end": 4.0,
+          "probability": 0.4304986000061035
+        },
+        {
+          "word": " because",
+          "start": 4.0,
+          "end": 4.24,
+          "probability": 0.8437750935554504
+        },
+        {
+          "word": " my",
+          "start": 4.24,
+          "end": 4.4,
+          "probability": 0.8363255858421326
+        },
+        {
+          "word": " tires",
+          "start": 4.4,
+          "end": 4.7,
+          "probability": 0.548117995262146
+        },
+        {
+          "word": " are",
+          "start": 4.7,
+          "end": 4.86,
+          "probability": 0.9389061331748962
+        },
+        {
+          "word": " f***ed",
+          "start": 4.86,
+          "end": 5.68,
+          "probability": 0.31607551376024884
+        }
+      ]
+    },
+    {
+      "start": 6.03,
+      "end": 6.57,
+      "text": " Understood Max",
+      "avg_logprob": -0.4235737209624432,
+      "no_speech_prob": 0.1565593034029007,
+      "compression_ratio": 1.328125,
+      "words": [
+        {
+          "word": " Understood",
+          "start": 6.03,
+          "end": 6.41,
+          "probability": 0.5386831238865852
+        },
+        {
+          "word": " Max",
+          "start": 6.41,
+          "end": 6.57,
+          "probability": 0.6014206409454346
+        }
+      ]
+    },
+    {
+      "start": 6.57,
+      "end": 11.29,
+      "text": " It might just be survival in that section of Trap Max if the rest of the track is dry",
+      "avg_logprob": -0.4235737209624432,
+      "no_speech_prob": 0.1565593034029007,
+      "compression_ratio": 1.328125,
+      "words": [
+        {
+          "word": " It",
+          "start": 6.57,
+          "end": 7.27,
+          "probability": 0.2652444541454315
+        },
+        {
+          "word": " might",
+          "start": 7.27,
+          "end": 7.65,
+          "probability": 0.9087461829185486
+        },
+        {
+          "word": " just",
+          "start": 7.65,
+          "end": 7.89,
+          "probability": 0.9587094783782959
+        },
+        {
+          "word": " be",
+          "start": 7.89,
+          "end": 8.09,
+          "probability": 0.9966609477996826
+        },
+        {
+          "word": " survival",
+          "start": 8.09,
+          "end": 8.49,
+          "probability": 0.924313485622406
+        },
+        {
+          "word": " in",
+          "start": 8.49,
+          "end": 8.79,
+          "probability": 0.9842772483825684
+        },
+        {
+          "word": " that",
+          "start": 8.79,
+          "end": 8.95,
+          "probability": 0.984673261642456
+        },
+        {
+          "word": " section",
+          "start": 8.95,
+          "end": 9.19,
+          "probability": 0.9969139099121094
+        },
+        {
+          "word": " of",
+          "start": 9.19,
+          "end": 9.39,
+          "probability": 0.9953075051307678
+        },
+        {
+          "word": " Trap",
+          "start": 9.39,
+          "end": 9.53,
+          "probability": 0.18766407668590546
+        },
+        {
+          "word": " Max",
+          "start": 9.53,
+          "end": 9.75,
+          "probability": 0.3941217064857483
+        },
+        {
+          "word": " if",
+          "start": 9.75,
+          "end": 10.11,
+          "probability": 0.7641655206680298
+        },
+        {
+          "word": " the",
+          "start": 10.11,
+          "end": 10.23,
+          "probability": 0.9979498982429504
+        },
+        {
+          "word": " rest",
+          "start": 10.23,
+          "end": 10.39,
+          "probability": 0.9892805218696594
+        },
+        {
+          "word": " of",
+          "start": 10.39,
+          "end": 10.57,
+          "probability": 0.9954642653465271
+        },
+        {
+          "word": " the",
+          "start": 10.57,
+          "end": 10.69,
+          "probability": 0.9952347874641418
+        },
+        {
+          "word": " track",
+          "start": 10.69,
+          "end": 10.85,
+          "probability": 0.9892227649688721
+        },
+        {
+          "word": " is",
+          "start": 10.85,
+          "end": 11.05,
+          "probability": 0.9964078068733215
+        },
+        {
+          "word": " dry",
+          "start": 11.05,
+          "end": 11.29,
+          "probability": 0.9958421587944031
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.82
+}

@@ -1,0 +1,123 @@
+{
+  "clip_id": "950f2e4dcb0d",
+  "text_asr": "So first up has mentioned a bit of rain small spots of rain turns six to eight",
+  "duration": 6.288,
+  "duration_after_vad": 4.832,
+  "segments": [
+    {
+      "start": 1.14,
+      "end": 5.42,
+      "text": " So first up has mentioned a bit of rain small spots of rain turns six to eight",
+      "avg_logprob": -0.29016237407922746,
+      "no_speech_prob": 0.02062418684363365,
+      "compression_ratio": 1.1304347826086956,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.14,
+          "end": 1.66,
+          "probability": 0.5604883432388306
+        },
+        {
+          "word": " first",
+          "start": 1.66,
+          "end": 1.82,
+          "probability": 0.4881591498851776
+        },
+        {
+          "word": " up",
+          "start": 1.82,
+          "end": 2.0,
+          "probability": 0.3184407949447632
+        },
+        {
+          "word": " has",
+          "start": 2.0,
+          "end": 2.18,
+          "probability": 0.47060638666152954
+        },
+        {
+          "word": " mentioned",
+          "start": 2.18,
+          "end": 2.54,
+          "probability": 0.9980143308639526
+        },
+        {
+          "word": " a",
+          "start": 2.54,
+          "end": 2.72,
+          "probability": 0.9548528790473938
+        },
+        {
+          "word": " bit",
+          "start": 2.72,
+          "end": 3.08,
+          "probability": 0.9896049499511719
+        },
+        {
+          "word": " of",
+          "start": 3.08,
+          "end": 3.2,
+          "probability": 0.9994932413101196
+        },
+        {
+          "word": " rain",
+          "start": 3.2,
+          "end": 3.46,
+          "probability": 0.9866802096366882
+        },
+        {
+          "word": " small",
+          "start": 3.46,
+          "end": 3.82,
+          "probability": 0.9123351573944092
+        },
+        {
+          "word": " spots",
+          "start": 3.82,
+          "end": 4.12,
+          "probability": 0.9975649118423462
+        },
+        {
+          "word": " of",
+          "start": 4.12,
+          "end": 4.26,
+          "probability": 0.9738022089004517
+        },
+        {
+          "word": " rain",
+          "start": 4.26,
+          "end": 4.42,
+          "probability": 0.9964101910591125
+        },
+        {
+          "word": " turns",
+          "start": 4.42,
+          "end": 4.7,
+          "probability": 0.6867713332176208
+        },
+        {
+          "word": " six",
+          "start": 4.7,
+          "end": 5.02,
+          "probability": 0.6166113615036011
+        },
+        {
+          "word": " to",
+          "start": 5.02,
+          "end": 5.2,
+          "probability": 0.9620676040649414
+        },
+        {
+          "word": " eight",
+          "start": 5.2,
+          "end": 5.42,
+          "probability": 0.99787437915802
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.307
+}

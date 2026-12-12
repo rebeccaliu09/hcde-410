@@ -1,0 +1,69 @@
+{
+  "clip_id": "2f5f4501455a",
+  "text_asr": "I'm struggling for good as it is, mate.",
+  "duration": 5.568,
+  "duration_after_vad": 2.272,
+  "segments": [
+    {
+      "start": 0.98,
+      "end": 2.6,
+      "text": " I'm struggling for good as it is, mate.",
+      "avg_logprob": -0.29904264211654663,
+      "no_speech_prob": 0.04222710430622101,
+      "compression_ratio": 0.8297872340425532,
+      "words": [
+        {
+          "word": " I'm",
+          "start": 0.98,
+          "end": 1.5,
+          "probability": 0.8941693603992462
+        },
+        {
+          "word": " struggling",
+          "start": 1.5,
+          "end": 1.74,
+          "probability": 0.8950603008270264
+        },
+        {
+          "word": " for",
+          "start": 1.74,
+          "end": 1.96,
+          "probability": 0.8048801422119141
+        },
+        {
+          "word": " good",
+          "start": 1.96,
+          "end": 2.08,
+          "probability": 0.4852185547351837
+        },
+        {
+          "word": " as",
+          "start": 2.08,
+          "end": 2.22,
+          "probability": 0.689871609210968
+        },
+        {
+          "word": " it",
+          "start": 2.22,
+          "end": 2.32,
+          "probability": 0.995887815952301
+        },
+        {
+          "word": " is,",
+          "start": 2.32,
+          "end": 2.44,
+          "probability": 0.9939131140708923
+        },
+        {
+          "word": " mate.",
+          "start": 2.6,
+          "end": 2.6,
+          "probability": 0.9789536595344543
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.221
+}

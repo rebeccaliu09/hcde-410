@@ -1,0 +1,99 @@
+{
+  "clip_id": "2f2c73924435",
+  "text_asr": "There was no space for both of us there, so yeah copy that",
+  "duration": 7.032,
+  "duration_after_vad": 3.968,
+  "segments": [
+    {
+      "start": 2.54,
+      "end": 6.1,
+      "text": " There was no space for both of us there, so yeah copy that",
+      "avg_logprob": -0.34997833476347084,
+      "no_speech_prob": 0.0654832050204277,
+      "compression_ratio": 0.9354838709677419,
+      "words": [
+        {
+          "word": " There",
+          "start": 2.54,
+          "end": 3.02,
+          "probability": 0.819196343421936
+        },
+        {
+          "word": " was",
+          "start": 3.02,
+          "end": 3.14,
+          "probability": 0.9826399683952332
+        },
+        {
+          "word": " no",
+          "start": 3.14,
+          "end": 3.3,
+          "probability": 0.9832348823547363
+        },
+        {
+          "word": " space",
+          "start": 3.3,
+          "end": 3.5,
+          "probability": 0.9981318116188049
+        },
+        {
+          "word": " for",
+          "start": 3.5,
+          "end": 3.7,
+          "probability": 0.9580451846122742
+        },
+        {
+          "word": " both",
+          "start": 3.7,
+          "end": 3.86,
+          "probability": 0.9455821514129639
+        },
+        {
+          "word": " of",
+          "start": 3.86,
+          "end": 3.96,
+          "probability": 0.9957365989685059
+        },
+        {
+          "word": " us",
+          "start": 3.96,
+          "end": 4.12,
+          "probability": 0.9953641891479492
+        },
+        {
+          "word": " there,",
+          "start": 4.12,
+          "end": 4.3,
+          "probability": 0.9775292873382568
+        },
+        {
+          "word": " so",
+          "start": 4.3,
+          "end": 4.56,
+          "probability": 0.9718485474586487
+        },
+        {
+          "word": " yeah",
+          "start": 4.56,
+          "end": 5.58,
+          "probability": 0.19800618290901184
+        },
+        {
+          "word": " copy",
+          "start": 5.58,
+          "end": 5.82,
+          "probability": 0.5861698985099792
+        },
+        {
+          "word": " that",
+          "start": 5.82,
+          "end": 6.1,
+          "probability": 0.9976759552955627
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.273
+}

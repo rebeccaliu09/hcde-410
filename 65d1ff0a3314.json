@@ -1,0 +1,187 @@
+{
+  "clip_id": "65d1ff0a3314",
+  "text_asr": "which acts on your own It's all about the rears the left rear it's all about that so we're happy to use the front protector is",
+  "duration": 13.752,
+  "duration_after_vad": 8.512,
+  "segments": [
+    {
+      "start": 4.82,
+      "end": 6.56,
+      "text": " which acts on your own",
+      "avg_logprob": -0.5008316550936017,
+      "no_speech_prob": 0.17264842987060547,
+      "compression_ratio": 1.3846153846153846,
+      "words": [
+        {
+          "word": " which",
+          "start": 4.82,
+          "end": 5.42,
+          "probability": 0.5546166300773621
+        },
+        {
+          "word": " acts",
+          "start": 5.42,
+          "end": 5.8,
+          "probability": 0.1340918093919754
+        },
+        {
+          "word": " on",
+          "start": 5.8,
+          "end": 6.0,
+          "probability": 0.19309525191783905
+        },
+        {
+          "word": " your",
+          "start": 6.0,
+          "end": 6.18,
+          "probability": 0.8923328518867493
+        },
+        {
+          "word": " own",
+          "start": 6.18,
+          "end": 6.56,
+          "probability": 0.11394672840833664
+        }
+      ]
+    },
+    {
+      "start": 8.16,
+      "end": 12.88,
+      "text": " It's all about the rears the left rear it's all about that so we're happy to use the front protector is",
+      "avg_logprob": -0.5008316550936017,
+      "no_speech_prob": 0.17264842987060547,
+      "compression_ratio": 1.3846153846153846,
+      "words": [
+        {
+          "word": " It's",
+          "start": 8.16,
+          "end": 8.56,
+          "probability": 0.44783908571116626
+        },
+        {
+          "word": " all",
+          "start": 8.56,
+          "end": 8.68,
+          "probability": 0.9741024374961853
+        },
+        {
+          "word": " about",
+          "start": 8.68,
+          "end": 8.94,
+          "probability": 0.998593270778656
+        },
+        {
+          "word": " the",
+          "start": 8.94,
+          "end": 9.3,
+          "probability": 0.9960036873817444
+        },
+        {
+          "word": " rears",
+          "start": 9.3,
+          "end": 9.8,
+          "probability": 0.5360112935304642
+        },
+        {
+          "word": " the",
+          "start": 9.8,
+          "end": 9.96,
+          "probability": 0.3744087517261505
+        },
+        {
+          "word": " left",
+          "start": 9.96,
+          "end": 10.14,
+          "probability": 0.9850968718528748
+        },
+        {
+          "word": " rear",
+          "start": 10.14,
+          "end": 10.38,
+          "probability": 0.6965133547782898
+        },
+        {
+          "word": " it's",
+          "start": 10.38,
+          "end": 10.54,
+          "probability": 0.6332387626171112
+        },
+        {
+          "word": " all",
+          "start": 10.54,
+          "end": 10.66,
+          "probability": 0.998712420463562
+        },
+        {
+          "word": " about",
+          "start": 10.66,
+          "end": 10.86,
+          "probability": 0.9996916055679321
+        },
+        {
+          "word": " that",
+          "start": 10.86,
+          "end": 11.06,
+          "probability": 0.9975201487541199
+        },
+        {
+          "word": " so",
+          "start": 11.06,
+          "end": 11.22,
+          "probability": 0.6437945365905762
+        },
+        {
+          "word": " we're",
+          "start": 11.22,
+          "end": 11.38,
+          "probability": 0.9922946393489838
+        },
+        {
+          "word": " happy",
+          "start": 11.38,
+          "end": 11.48,
+          "probability": 0.9977849125862122
+        },
+        {
+          "word": " to",
+          "start": 11.48,
+          "end": 11.68,
+          "probability": 0.998794436454773
+        },
+        {
+          "word": " use",
+          "start": 11.68,
+          "end": 11.82,
+          "probability": 0.9980699419975281
+        },
+        {
+          "word": " the",
+          "start": 11.82,
+          "end": 11.98,
+          "probability": 0.9952197670936584
+        },
+        {
+          "word": " front",
+          "start": 11.98,
+          "end": 12.12,
+          "probability": 0.8894326686859131
+        },
+        {
+          "word": " protector",
+          "start": 12.12,
+          "end": 12.5,
+          "probability": 0.129450723528862
+        },
+        {
+          "word": " is",
+          "start": 12.5,
+          "end": 12.88,
+          "probability": 0.9054211378097534
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.576
+}

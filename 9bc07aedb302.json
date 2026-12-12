@@ -1,0 +1,81 @@
+{
+  "clip_id": "9bc07aedb302",
+  "text_asr": "Copy, those who started on it, I'll still have time.",
+  "duration": 5.256,
+  "duration_after_vad": 2.976,
+  "segments": [
+    {
+      "start": 1.55,
+      "end": 3.73,
+      "text": " Copy, those who started on it, I'll still have time.",
+      "avg_logprob": -0.6580946305218864,
+      "no_speech_prob": 0.10582241415977478,
+      "compression_ratio": 0.9122807017543859,
+      "words": [
+        {
+          "word": " Copy,",
+          "start": 1.55,
+          "end": 1.91,
+          "probability": 0.35143113136291504
+        },
+        {
+          "word": " those",
+          "start": 2.09,
+          "end": 2.29,
+          "probability": 0.9549989104270935
+        },
+        {
+          "word": " who",
+          "start": 2.29,
+          "end": 2.41,
+          "probability": 0.7914388179779053
+        },
+        {
+          "word": " started",
+          "start": 2.41,
+          "end": 2.59,
+          "probability": 0.8913426995277405
+        },
+        {
+          "word": " on",
+          "start": 2.59,
+          "end": 2.77,
+          "probability": 0.9923895001411438
+        },
+        {
+          "word": " it,",
+          "start": 2.77,
+          "end": 2.93,
+          "probability": 0.9912550449371338
+        },
+        {
+          "word": " I'll",
+          "start": 3.07,
+          "end": 3.21,
+          "probability": 0.636041522026062
+        },
+        {
+          "word": " still",
+          "start": 3.21,
+          "end": 3.39,
+          "probability": 0.6012822389602661
+        },
+        {
+          "word": " have",
+          "start": 3.39,
+          "end": 3.57,
+          "probability": 0.6252999901771545
+        },
+        {
+          "word": " time.",
+          "start": 3.57,
+          "end": 3.73,
+          "probability": 0.5021454095840454
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.254
+}

@@ -1,0 +1,199 @@
+{
+  "clip_id": "2b9828265e93",
+  "text_asr": "The car doesn't feel right after that turn, you're trying to bring it home, alright? Yeah, AFM, you're doing a really good job, you've got three laps remaining.",
+  "duration": 10.776,
+  "duration_after_vad": 6.72,
+  "segments": [
+    {
+      "start": 2.99,
+      "end": 5.99,
+      "text": " The car doesn't feel right after that turn, you're trying to bring it home, alright?",
+      "avg_logprob": -0.3361890024609036,
+      "no_speech_prob": 0.0634368285536766,
+      "compression_ratio": 1.2698412698412698,
+      "words": [
+        {
+          "word": " The",
+          "start": 2.99,
+          "end": 3.33,
+          "probability": 0.5191639065742493
+        },
+        {
+          "word": " car",
+          "start": 3.33,
+          "end": 3.55,
+          "probability": 0.6206411719322205
+        },
+        {
+          "word": " doesn't",
+          "start": 3.55,
+          "end": 3.81,
+          "probability": 0.887468695640564
+        },
+        {
+          "word": " feel",
+          "start": 3.81,
+          "end": 3.99,
+          "probability": 0.9548073410987854
+        },
+        {
+          "word": " right",
+          "start": 3.99,
+          "end": 4.23,
+          "probability": 0.9913219809532166
+        },
+        {
+          "word": " after",
+          "start": 4.23,
+          "end": 4.55,
+          "probability": 0.8526788949966431
+        },
+        {
+          "word": " that",
+          "start": 4.55,
+          "end": 4.71,
+          "probability": 0.9910954236984253
+        },
+        {
+          "word": " turn,",
+          "start": 4.71,
+          "end": 4.93,
+          "probability": 0.4611511528491974
+        },
+        {
+          "word": " you're",
+          "start": 5.07,
+          "end": 5.23,
+          "probability": 0.7765602171421051
+        },
+        {
+          "word": " trying",
+          "start": 5.23,
+          "end": 5.31,
+          "probability": 0.9631541967391968
+        },
+        {
+          "word": " to",
+          "start": 5.31,
+          "end": 5.39,
+          "probability": 0.9952695965766907
+        },
+        {
+          "word": " bring",
+          "start": 5.39,
+          "end": 5.53,
+          "probability": 0.9958239793777466
+        },
+        {
+          "word": " it",
+          "start": 5.53,
+          "end": 5.63,
+          "probability": 0.21797795593738556
+        },
+        {
+          "word": " home,",
+          "start": 5.63,
+          "end": 5.77,
+          "probability": 0.9090549349784851
+        },
+        {
+          "word": " alright?",
+          "start": 5.87,
+          "end": 5.99,
+          "probability": 0.46639755368232727
+        }
+      ]
+    },
+    {
+      "start": 6.84,
+      "end": 9.56,
+      "text": " Yeah, AFM, you're doing a really good job, you've got three laps remaining.",
+      "avg_logprob": -0.3361890024609036,
+      "no_speech_prob": 0.0634368285536766,
+      "compression_ratio": 1.2698412698412698,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 6.84,
+          "end": 7.04,
+          "probability": 0.6163138151168823
+        },
+        {
+          "word": " AFM,",
+          "start": 7.3,
+          "end": 7.44,
+          "probability": 0.5957929939031601
+        },
+        {
+          "word": " you're",
+          "start": 7.48,
+          "end": 7.52,
+          "probability": 0.9505729079246521
+        },
+        {
+          "word": " doing",
+          "start": 7.52,
+          "end": 7.62,
+          "probability": 0.9912841320037842
+        },
+        {
+          "word": " a",
+          "start": 7.62,
+          "end": 7.74,
+          "probability": 0.9955444931983948
+        },
+        {
+          "word": " really",
+          "start": 7.74,
+          "end": 7.9,
+          "probability": 0.9960979223251343
+        },
+        {
+          "word": " good",
+          "start": 7.9,
+          "end": 8.1,
+          "probability": 0.9980282187461853
+        },
+        {
+          "word": " job,",
+          "start": 8.1,
+          "end": 8.26,
+          "probability": 0.9990379810333252
+        },
+        {
+          "word": " you've",
+          "start": 8.34,
+          "end": 8.42,
+          "probability": 0.8475527465343475
+        },
+        {
+          "word": " got",
+          "start": 8.42,
+          "end": 8.46,
+          "probability": 0.9963805079460144
+        },
+        {
+          "word": " three",
+          "start": 8.46,
+          "end": 8.78,
+          "probability": 0.7942081689834595
+        },
+        {
+          "word": " laps",
+          "start": 8.78,
+          "end": 9.06,
+          "probability": 0.9989709854125977
+        },
+        {
+          "word": " remaining.",
+          "start": 9.06,
+          "end": 9.56,
+          "probability": 0.9990880489349365
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.814
+}

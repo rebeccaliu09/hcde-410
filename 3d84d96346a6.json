@@ -1,0 +1,75 @@
+{
+  "clip_id": "3d84d96346a6",
+  "text_asr": "I'm box to overtake Ocon box to overtake Ocon",
+  "duration": 5.568,
+  "duration_after_vad": 4.064,
+  "segments": [
+    {
+      "start": 1.23,
+      "end": 4.81,
+      "text": " I'm box to overtake Ocon box to overtake Ocon",
+      "avg_logprob": -0.5067131996154786,
+      "no_speech_prob": 0.03108333609998226,
+      "compression_ratio": 1.3235294117647058,
+      "words": [
+        {
+          "word": " I'm",
+          "start": 1.23,
+          "end": 1.87,
+          "probability": 0.4607406184077263
+        },
+        {
+          "word": " box",
+          "start": 1.87,
+          "end": 2.09,
+          "probability": 0.5134437680244446
+        },
+        {
+          "word": " to",
+          "start": 2.09,
+          "end": 2.35,
+          "probability": 0.8843100666999817
+        },
+        {
+          "word": " overtake",
+          "start": 2.35,
+          "end": 2.85,
+          "probability": 0.9853233098983765
+        },
+        {
+          "word": " Ocon",
+          "start": 2.85,
+          "end": 3.35,
+          "probability": 0.28419310599565506
+        },
+        {
+          "word": " box",
+          "start": 3.35,
+          "end": 3.79,
+          "probability": 0.5269142389297485
+        },
+        {
+          "word": " to",
+          "start": 3.79,
+          "end": 3.99,
+          "probability": 0.9776779413223267
+        },
+        {
+          "word": " overtake",
+          "start": 3.99,
+          "end": 4.33,
+          "probability": 0.9907742142677307
+        },
+        {
+          "word": " Ocon",
+          "start": 4.33,
+          "end": 4.81,
+          "probability": 0.9816107451915741
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.219
+}

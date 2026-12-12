@@ -1,0 +1,69 @@
+{
+  "clip_id": "1eec80b18f82",
+  "text_asr": "I'm gonna get a little bit grained up.",
+  "duration": 5.136,
+  "duration_after_vad": 1.824,
+  "segments": [
+    {
+      "start": 2.35,
+      "end": 3.71,
+      "text": " I'm gonna get a little bit grained up.",
+      "avg_logprob": -0.6406251192092896,
+      "no_speech_prob": 0.2895317077636719,
+      "compression_ratio": 0.8260869565217391,
+      "words": [
+        {
+          "word": " I'm",
+          "start": 2.35,
+          "end": 2.67,
+          "probability": 0.37423745170235634
+        },
+        {
+          "word": " gonna",
+          "start": 2.67,
+          "end": 2.75,
+          "probability": 0.45044758915901184
+        },
+        {
+          "word": " get",
+          "start": 2.75,
+          "end": 2.85,
+          "probability": 0.7395544648170471
+        },
+        {
+          "word": " a",
+          "start": 2.85,
+          "end": 2.99,
+          "probability": 0.9064385294914246
+        },
+        {
+          "word": " little",
+          "start": 2.99,
+          "end": 3.09,
+          "probability": 0.97315514087677
+        },
+        {
+          "word": " bit",
+          "start": 3.09,
+          "end": 3.31,
+          "probability": 0.6179455518722534
+        },
+        {
+          "word": " grained",
+          "start": 3.31,
+          "end": 3.57,
+          "probability": 0.4774084836244583
+        },
+        {
+          "word": " up.",
+          "start": 3.57,
+          "end": 3.71,
+          "probability": 0.8925424218177795
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.187
+}

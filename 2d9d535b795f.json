@@ -1,0 +1,111 @@
+{
+  "clip_id": "2d9d535b795f",
+  "text_asr": "Okay, Lance, it was very clear to us the students are investigating it's under investigation",
+  "duration": 6.36,
+  "duration_after_vad": 5.032,
+  "segments": [
+    {
+      "start": 1.33,
+      "end": 5.71,
+      "text": " Okay, Lance, it was very clear to us the students are investigating it's under investigation",
+      "avg_logprob": -0.3707208519890195,
+      "no_speech_prob": 0.018962275236845016,
+      "compression_ratio": 1.15,
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 1.33,
+          "end": 1.81,
+          "probability": 0.1354052722454071
+        },
+        {
+          "word": " Lance,",
+          "start": 1.93,
+          "end": 2.05,
+          "probability": 0.561113178730011
+        },
+        {
+          "word": " it",
+          "start": 2.21,
+          "end": 2.23,
+          "probability": 0.9602393507957458
+        },
+        {
+          "word": " was",
+          "start": 2.23,
+          "end": 2.35,
+          "probability": 0.9156240820884705
+        },
+        {
+          "word": " very",
+          "start": 2.35,
+          "end": 2.57,
+          "probability": 0.9977731108665466
+        },
+        {
+          "word": " clear",
+          "start": 2.57,
+          "end": 2.87,
+          "probability": 0.9985263347625732
+        },
+        {
+          "word": " to",
+          "start": 2.87,
+          "end": 3.03,
+          "probability": 0.9958831071853638
+        },
+        {
+          "word": " us",
+          "start": 3.03,
+          "end": 3.23,
+          "probability": 0.9900022745132446
+        },
+        {
+          "word": " the",
+          "start": 3.23,
+          "end": 3.45,
+          "probability": 0.6486620903015137
+        },
+        {
+          "word": " students",
+          "start": 3.45,
+          "end": 3.71,
+          "probability": 0.707281768321991
+        },
+        {
+          "word": " are",
+          "start": 3.71,
+          "end": 3.85,
+          "probability": 0.9604889750480652
+        },
+        {
+          "word": " investigating",
+          "start": 3.85,
+          "end": 4.41,
+          "probability": 0.996362030506134
+        },
+        {
+          "word": " it's",
+          "start": 4.41,
+          "end": 4.93,
+          "probability": 0.6929521560668945
+        },
+        {
+          "word": " under",
+          "start": 4.93,
+          "end": 5.15,
+          "probability": 0.9899055361747742
+        },
+        {
+          "word": " investigation",
+          "start": 5.15,
+          "end": 5.71,
+          "probability": 0.997271716594696
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.346
+}

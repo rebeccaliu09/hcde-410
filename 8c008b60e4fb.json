@@ -1,0 +1,45 @@
+{
+  "clip_id": "8c008b60e4fb",
+  "text_asr": "Oil button, oil button.",
+  "duration": 4.656,
+  "duration_after_vad": 2.496,
+  "segments": [
+    {
+      "start": 1.07,
+      "end": 3.07,
+      "text": " Oil button, oil button.",
+      "avg_logprob": -0.5164190398322211,
+      "no_speech_prob": 0.06125039979815483,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " Oil",
+          "start": 1.07,
+          "end": 1.65,
+          "probability": 0.7418392896652222
+        },
+        {
+          "word": " button,",
+          "start": 1.65,
+          "end": 1.97,
+          "probability": 0.8463704586029053
+        },
+        {
+          "word": " oil",
+          "start": 2.63,
+          "end": 2.69,
+          "probability": 0.9493578672409058
+        },
+        {
+          "word": " button.",
+          "start": 2.69,
+          "end": 3.07,
+          "probability": 0.9939953684806824
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.134
+}

@@ -1,0 +1,51 @@
+{
+  "clip_id": "2b177a287c40",
+  "text_asr": "Yeah, my tires are f***ed.",
+  "duration": 3.792,
+  "duration_after_vad": 2.144,
+  "segments": [
+    {
+      "start": 1.79,
+      "end": 3.21,
+      "text": " Yeah, my tires are f***ed.",
+      "avg_logprob": -0.6912559519211451,
+      "no_speech_prob": 0.28776922821998596,
+      "compression_ratio": 0.7647058823529411,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 1.79,
+          "end": 1.99,
+          "probability": 0.5990709066390991
+        },
+        {
+          "word": " my",
+          "start": 2.07,
+          "end": 2.17,
+          "probability": 0.9691596627235413
+        },
+        {
+          "word": " tires",
+          "start": 2.17,
+          "end": 2.47,
+          "probability": 0.7299589514732361
+        },
+        {
+          "word": " are",
+          "start": 2.47,
+          "end": 2.57,
+          "probability": 0.5918455123901367
+        },
+        {
+          "word": " f***ed.",
+          "start": 2.57,
+          "end": 3.21,
+          "probability": 0.30247636636098224
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.17
+}

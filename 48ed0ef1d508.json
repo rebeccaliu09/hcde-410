@@ -1,0 +1,63 @@
+{
+  "clip_id": "48ed0ef1d508",
+  "text_asr": "This is getting frustrating, it's so slow.",
+  "duration": 3.624,
+  "duration_after_vad": 2.56,
+  "segments": [
+    {
+      "start": 0.98,
+      "end": 3.06,
+      "text": " This is getting frustrating, it's so slow.",
+      "avg_logprob": -0.5193505470569317,
+      "no_speech_prob": 0.03309372812509537,
+      "compression_ratio": 0.9130434782608695,
+      "words": [
+        {
+          "word": " This",
+          "start": 0.98,
+          "end": 1.4,
+          "probability": 0.5410489439964294
+        },
+        {
+          "word": " is",
+          "start": 1.4,
+          "end": 1.5,
+          "probability": 0.8486713767051697
+        },
+        {
+          "word": " getting",
+          "start": 1.5,
+          "end": 1.6,
+          "probability": 0.3586452305316925
+        },
+        {
+          "word": " frustrating,",
+          "start": 1.6,
+          "end": 2.1,
+          "probability": 0.9893201589584351
+        },
+        {
+          "word": " it's",
+          "start": 2.1,
+          "end": 2.44,
+          "probability": 0.9109461605548859
+        },
+        {
+          "word": " so",
+          "start": 2.44,
+          "end": 2.7,
+          "probability": 0.9787927269935608
+        },
+        {
+          "word": " slow.",
+          "start": 2.7,
+          "end": 3.06,
+          "probability": 0.9971113204956055
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.212
+}

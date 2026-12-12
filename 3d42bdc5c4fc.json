@@ -1,0 +1,51 @@
+{
+  "clip_id": "3d42bdc5c4fc",
+  "text_asr": "Break it so real man",
+  "duration": 3.96,
+  "duration_after_vad": 1.728,
+  "segments": [
+    {
+      "start": 1.97,
+      "end": 3.19,
+      "text": " Break it so real man",
+      "avg_logprob": -0.45754025131464005,
+      "no_speech_prob": 0.17979419231414795,
+      "compression_ratio": 0.7692307692307693,
+      "words": [
+        {
+          "word": " Break",
+          "start": 1.97,
+          "end": 2.45,
+          "probability": 0.5254102349281311
+        },
+        {
+          "word": " it",
+          "start": 2.45,
+          "end": 2.57,
+          "probability": 0.574097752571106
+        },
+        {
+          "word": " so",
+          "start": 2.57,
+          "end": 2.71,
+          "probability": 0.23567891120910645
+        },
+        {
+          "word": " real",
+          "start": 2.71,
+          "end": 2.97,
+          "probability": 0.9027319550514221
+        },
+        {
+          "word": " man",
+          "start": 2.97,
+          "end": 3.19,
+          "probability": 0.5964362621307373
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.096
+}

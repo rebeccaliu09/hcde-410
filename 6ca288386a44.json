@@ -1,0 +1,111 @@
+{
+  "clip_id": "6ca288386a44",
+  "text_asr": "So now they're struggling with front left, Lando, possible rain, class one on lap 35.",
+  "duration": 8.304,
+  "duration_after_vad": 6.688,
+  "segments": [
+    {
+      "start": 1.07,
+      "end": 6.85,
+      "text": " So now they're struggling with front left, Lando, possible rain, class one on lap 35.",
+      "avg_logprob": -0.5042390103141466,
+      "no_speech_prob": 0.006145820487290621,
+      "compression_ratio": 1.0119047619047619,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.07,
+          "end": 1.51,
+          "probability": 0.3651297092437744
+        },
+        {
+          "word": " now",
+          "start": 1.51,
+          "end": 1.65,
+          "probability": 0.5974600315093994
+        },
+        {
+          "word": " they're",
+          "start": 1.65,
+          "end": 1.81,
+          "probability": 0.5603615194559097
+        },
+        {
+          "word": " struggling",
+          "start": 1.81,
+          "end": 2.05,
+          "probability": 0.9775877594947815
+        },
+        {
+          "word": " with",
+          "start": 2.05,
+          "end": 2.31,
+          "probability": 0.9964182376861572
+        },
+        {
+          "word": " front",
+          "start": 2.31,
+          "end": 2.71,
+          "probability": 0.7971511483192444
+        },
+        {
+          "word": " left,",
+          "start": 2.71,
+          "end": 3.07,
+          "probability": 0.7276356220245361
+        },
+        {
+          "word": " Lando,",
+          "start": 3.41,
+          "end": 3.63,
+          "probability": 0.8374113440513611
+        },
+        {
+          "word": " possible",
+          "start": 3.87,
+          "end": 4.15,
+          "probability": 0.9494523406028748
+        },
+        {
+          "word": " rain,",
+          "start": 4.15,
+          "end": 4.67,
+          "probability": 0.7382808327674866
+        },
+        {
+          "word": " class",
+          "start": 4.97,
+          "end": 5.21,
+          "probability": 0.5088111162185669
+        },
+        {
+          "word": " one",
+          "start": 5.21,
+          "end": 5.79,
+          "probability": 0.6875437498092651
+        },
+        {
+          "word": " on",
+          "start": 5.79,
+          "end": 6.13,
+          "probability": 0.8964760899543762
+        },
+        {
+          "word": " lap",
+          "start": 6.13,
+          "end": 6.31,
+          "probability": 0.9920259118080139
+        },
+        {
+          "word": " 35.",
+          "start": 6.31,
+          "end": 6.85,
+          "probability": 0.757638156414032
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.437
+}

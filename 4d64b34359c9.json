@@ -1,0 +1,153 @@
+{
+  "clip_id": "4d64b34359c9",
+  "text_asr": "And Checo at the back just pitted for hard 16.5 his lap time for info and all the field is parked.",
+  "duration": 6.984,
+  "duration_after_vad": 6.984,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.64,
+      "text": " And Checo at the back just pitted for hard 16.5 his lap time for info and all the field is parked.",
+      "avg_logprob": -0.3978887232286589,
+      "no_speech_prob": 0.0030259236227720976,
+      "compression_ratio": 1.1395348837209303,
+      "words": [
+        {
+          "word": " And",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.39954185485839844
+        },
+        {
+          "word": " Checo",
+          "start": 0.34,
+          "end": 0.66,
+          "probability": 0.5312400013208389
+        },
+        {
+          "word": " at",
+          "start": 0.66,
+          "end": 0.86,
+          "probability": 0.9391648173332214
+        },
+        {
+          "word": " the",
+          "start": 0.86,
+          "end": 0.98,
+          "probability": 0.9930148124694824
+        },
+        {
+          "word": " back",
+          "start": 0.98,
+          "end": 1.24,
+          "probability": 0.996103048324585
+        },
+        {
+          "word": " just",
+          "start": 1.24,
+          "end": 1.66,
+          "probability": 0.6765611171722412
+        },
+        {
+          "word": " pitted",
+          "start": 1.66,
+          "end": 2.04,
+          "probability": 0.8220850229263306
+        },
+        {
+          "word": " for",
+          "start": 2.04,
+          "end": 2.46,
+          "probability": 0.9233389496803284
+        },
+        {
+          "word": " hard",
+          "start": 2.46,
+          "end": 2.86,
+          "probability": 0.5603452920913696
+        },
+        {
+          "word": " 16",
+          "start": 2.86,
+          "end": 3.42,
+          "probability": 0.8090016841888428
+        },
+        {
+          "word": ".5",
+          "start": 3.42,
+          "end": 3.9,
+          "probability": 0.9394902884960175
+        },
+        {
+          "word": " his",
+          "start": 3.9,
+          "end": 4.24,
+          "probability": 0.2732327878475189
+        },
+        {
+          "word": " lap",
+          "start": 4.24,
+          "end": 4.44,
+          "probability": 0.9696106910705566
+        },
+        {
+          "word": " time",
+          "start": 4.44,
+          "end": 4.58,
+          "probability": 0.633156418800354
+        },
+        {
+          "word": " for",
+          "start": 4.58,
+          "end": 4.84,
+          "probability": 0.9160681366920471
+        },
+        {
+          "word": " info",
+          "start": 4.84,
+          "end": 5.1,
+          "probability": 0.9329469203948975
+        },
+        {
+          "word": " and",
+          "start": 5.1,
+          "end": 5.64,
+          "probability": 0.7479104995727539
+        },
+        {
+          "word": " all",
+          "start": 5.64,
+          "end": 5.84,
+          "probability": 0.6974796056747437
+        },
+        {
+          "word": " the",
+          "start": 5.84,
+          "end": 6.0,
+          "probability": 0.982437789440155
+        },
+        {
+          "word": " field",
+          "start": 6.0,
+          "end": 6.22,
+          "probability": 0.9722405076026917
+        },
+        {
+          "word": " is",
+          "start": 6.22,
+          "end": 6.4,
+          "probability": 0.964713990688324
+        },
+        {
+          "word": " parked.",
+          "start": 6.4,
+          "end": 6.64,
+          "probability": 0.632389485836029
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.481
+}

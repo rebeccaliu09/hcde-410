@@ -1,0 +1,81 @@
+{
+  "clip_id": "5fd7887fae89",
+  "text_asr": "And box to overtake Ocon Carlos box to overtake Ocon",
+  "duration": 6.192,
+  "duration_after_vad": 4.288,
+  "segments": [
+    {
+      "start": 1.49,
+      "end": 5.29,
+      "text": " And box to overtake Ocon Carlos box to overtake Ocon",
+      "avg_logprob": -0.38731313149134317,
+      "no_speech_prob": 0.07523249089717865,
+      "compression_ratio": 1.2682926829268293,
+      "words": [
+        {
+          "word": " And",
+          "start": 1.49,
+          "end": 2.07,
+          "probability": 0.28580746054649353
+        },
+        {
+          "word": " box",
+          "start": 2.07,
+          "end": 2.31,
+          "probability": 0.6117793321609497
+        },
+        {
+          "word": " to",
+          "start": 2.31,
+          "end": 2.53,
+          "probability": 0.8342519998550415
+        },
+        {
+          "word": " overtake",
+          "start": 2.53,
+          "end": 2.91,
+          "probability": 0.9966262578964233
+        },
+        {
+          "word": " Ocon",
+          "start": 2.91,
+          "end": 3.35,
+          "probability": 0.6492407470941544
+        },
+        {
+          "word": " Carlos",
+          "start": 3.35,
+          "end": 4.11,
+          "probability": 0.5751633644104004
+        },
+        {
+          "word": " box",
+          "start": 4.11,
+          "end": 4.43,
+          "probability": 0.9007659554481506
+        },
+        {
+          "word": " to",
+          "start": 4.43,
+          "end": 4.63,
+          "probability": 0.8647453188896179
+        },
+        {
+          "word": " overtake",
+          "start": 4.63,
+          "end": 4.91,
+          "probability": 0.9318423867225647
+        },
+        {
+          "word": " Ocon",
+          "start": 4.91,
+          "end": 5.29,
+          "probability": 0.9817612171173096
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.251
+}

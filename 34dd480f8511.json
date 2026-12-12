@@ -1,0 +1,93 @@
+{
+  "clip_id": "34dd480f8511",
+  "text_asr": "I recover them, recover them. Target the Lyco. Watch out, you're asleep.",
+  "duration": 5.904,
+  "duration_after_vad": 4.224,
+  "segments": [
+    {
+      "start": 1.23,
+      "end": 4.99,
+      "text": " I recover them, recover them. Target the Lyco. Watch out, you're asleep.",
+      "avg_logprob": -0.4839943430640481,
+      "no_speech_prob": 0.08995664119720459,
+      "compression_ratio": 1.0909090909090908,
+      "words": [
+        {
+          "word": " I",
+          "start": 1.23,
+          "end": 1.67,
+          "probability": 0.6315577030181885
+        },
+        {
+          "word": " recover",
+          "start": 1.67,
+          "end": 1.93,
+          "probability": 0.7003833055496216
+        },
+        {
+          "word": " them,",
+          "start": 1.93,
+          "end": 2.29,
+          "probability": 0.9656697511672974
+        },
+        {
+          "word": " recover",
+          "start": 2.55,
+          "end": 2.61,
+          "probability": 0.9207701086997986
+        },
+        {
+          "word": " them.",
+          "start": 2.61,
+          "end": 3.11,
+          "probability": 0.9943747520446777
+        },
+        {
+          "word": " Target",
+          "start": 3.39,
+          "end": 3.63,
+          "probability": 0.9534524083137512
+        },
+        {
+          "word": " the",
+          "start": 3.63,
+          "end": 3.85,
+          "probability": 0.9860212206840515
+        },
+        {
+          "word": " Lyco.",
+          "start": 3.85,
+          "end": 4.19,
+          "probability": 0.6944592297077179
+        },
+        {
+          "word": " Watch",
+          "start": 4.47,
+          "end": 4.51,
+          "probability": 0.9895994663238525
+        },
+        {
+          "word": " out,",
+          "start": 4.51,
+          "end": 4.63,
+          "probability": 0.5620656609535217
+        },
+        {
+          "word": " you're",
+          "start": 4.71,
+          "end": 4.83,
+          "probability": 0.7772650122642517
+        },
+        {
+          "word": " asleep.",
+          "start": 4.83,
+          "end": 4.99,
+          "probability": 0.7950794100761414
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.361
+}

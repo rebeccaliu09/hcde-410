@@ -1,0 +1,87 @@
+{
+  "clip_id": "68b3e8cd3ab5",
+  "text_asr": "The rain intensity is going to be reducing from here on.",
+  "duration": 7.248,
+  "duration_after_vad": 3.744,
+  "segments": [
+    {
+      "start": 3.15,
+      "end": 6.57,
+      "text": " The rain intensity is going to be reducing from here on.",
+      "avg_logprob": -0.36524025201797483,
+      "no_speech_prob": 0.02486240305006504,
+      "compression_ratio": 0.9333333333333333,
+      "words": [
+        {
+          "word": " The",
+          "start": 3.15,
+          "end": 3.67,
+          "probability": 0.23254038393497467
+        },
+        {
+          "word": " rain",
+          "start": 3.67,
+          "end": 4.03,
+          "probability": 0.9881827235221863
+        },
+        {
+          "word": " intensity",
+          "start": 4.03,
+          "end": 4.43,
+          "probability": 0.997696578502655
+        },
+        {
+          "word": " is",
+          "start": 4.43,
+          "end": 4.75,
+          "probability": 0.9907031059265137
+        },
+        {
+          "word": " going",
+          "start": 4.75,
+          "end": 4.85,
+          "probability": 0.9645845293998718
+        },
+        {
+          "word": " to",
+          "start": 4.85,
+          "end": 4.93,
+          "probability": 0.9990357160568237
+        },
+        {
+          "word": " be",
+          "start": 4.93,
+          "end": 5.01,
+          "probability": 0.9987812638282776
+        },
+        {
+          "word": " reducing",
+          "start": 5.01,
+          "end": 5.49,
+          "probability": 0.9976910352706909
+        },
+        {
+          "word": " from",
+          "start": 5.49,
+          "end": 5.91,
+          "probability": 0.9907492995262146
+        },
+        {
+          "word": " here",
+          "start": 5.91,
+          "end": 6.21,
+          "probability": 0.9987050294876099
+        },
+        {
+          "word": " on.",
+          "start": 6.21,
+          "end": 6.57,
+          "probability": 0.9879918694496155
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.307
+}

@@ -1,0 +1,139 @@
+{
+  "clip_id": "4f820c0aada1",
+  "text_asr": "I clipped them all a little bit with the right view, so precious. OK, we'll have a look.",
+  "duration": 7.392,
+  "duration_after_vad": 5.76,
+  "segments": [
+    {
+      "start": 0.69,
+      "end": 4.39,
+      "text": " I clipped them all a little bit with the right view, so precious.",
+      "avg_logprob": -0.4959842051778521,
+      "no_speech_prob": 0.1526741087436676,
+      "compression_ratio": 1.0602409638554218,
+      "words": [
+        {
+          "word": " I",
+          "start": 0.69,
+          "end": 1.37,
+          "probability": 0.25407686829566956
+        },
+        {
+          "word": " clipped",
+          "start": 1.37,
+          "end": 1.81,
+          "probability": 0.8929944038391113
+        },
+        {
+          "word": " them",
+          "start": 1.81,
+          "end": 2.03,
+          "probability": 0.8579355478286743
+        },
+        {
+          "word": " all",
+          "start": 2.03,
+          "end": 2.21,
+          "probability": 0.9805949330329895
+        },
+        {
+          "word": " a",
+          "start": 2.21,
+          "end": 2.35,
+          "probability": 0.9438797831535339
+        },
+        {
+          "word": " little",
+          "start": 2.35,
+          "end": 2.47,
+          "probability": 0.9699983596801758
+        },
+        {
+          "word": " bit",
+          "start": 2.47,
+          "end": 2.77,
+          "probability": 0.9784729480743408
+        },
+        {
+          "word": " with",
+          "start": 2.77,
+          "end": 3.01,
+          "probability": 0.5420952439308167
+        },
+        {
+          "word": " the",
+          "start": 3.01,
+          "end": 3.13,
+          "probability": 0.9413803219795227
+        },
+        {
+          "word": " right",
+          "start": 3.13,
+          "end": 3.33,
+          "probability": 0.928786039352417
+        },
+        {
+          "word": " view,",
+          "start": 3.33,
+          "end": 3.57,
+          "probability": 0.04540615528821945
+        },
+        {
+          "word": " so",
+          "start": 3.75,
+          "end": 3.97,
+          "probability": 0.20402294397354126
+        },
+        {
+          "word": " precious.",
+          "start": 3.97,
+          "end": 4.39,
+          "probability": 0.3458917438983917
+        }
+      ]
+    },
+    {
+      "start": 5.1,
+      "end": 6.0,
+      "text": " OK, we'll have a look.",
+      "avg_logprob": -0.4959842051778521,
+      "no_speech_prob": 0.1526741087436676,
+      "compression_ratio": 1.0602409638554218,
+      "words": [
+        {
+          "word": " OK,",
+          "start": 5.1,
+          "end": 5.52,
+          "probability": 0.39399072527885437
+        },
+        {
+          "word": " we'll",
+          "start": 5.56,
+          "end": 5.72,
+          "probability": 0.9400969743728638
+        },
+        {
+          "word": " have",
+          "start": 5.72,
+          "end": 5.8,
+          "probability": 0.9987106323242188
+        },
+        {
+          "word": " a",
+          "start": 5.8,
+          "end": 5.88,
+          "probability": 0.9980607628822327
+        },
+        {
+          "word": " look.",
+          "start": 5.88,
+          "end": 6.0,
+          "probability": 0.9993525147438049
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.486
+}

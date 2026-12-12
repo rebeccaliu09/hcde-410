@@ -1,0 +1,57 @@
+{
+  "clip_id": "34e0f235f93c",
+  "text_asr": "Yeah, it's raining. More and more.",
+  "duration": 5.808,
+  "duration_after_vad": 2.336,
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 4.7,
+      "text": " Yeah, it's raining. More and more.",
+      "avg_logprob": -0.41740058018611026,
+      "no_speech_prob": 0.04842829331755638,
+      "compression_ratio": 0.85,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 2.9,
+          "end": 3.42,
+          "probability": 0.518639326095581
+        },
+        {
+          "word": " it's",
+          "start": 3.5,
+          "end": 3.56,
+          "probability": 0.8390454351902008
+        },
+        {
+          "word": " raining.",
+          "start": 3.56,
+          "end": 3.78,
+          "probability": 0.8075120449066162
+        },
+        {
+          "word": " More",
+          "start": 4.2,
+          "end": 4.42,
+          "probability": 0.8450832962989807
+        },
+        {
+          "word": " and",
+          "start": 4.42,
+          "end": 4.56,
+          "probability": 0.9671244025230408
+        },
+        {
+          "word": " more.",
+          "start": 4.56,
+          "end": 4.7,
+          "probability": 0.9965313076972961
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.249
+}
