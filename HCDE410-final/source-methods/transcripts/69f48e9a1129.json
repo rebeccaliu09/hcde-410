@@ -1,0 +1,139 @@
+{
+  "clip_id": "69f48e9a1129",
+  "text_asr": "Sargent is holding everyone up. Kevin just got around Sargent, so now it's Sargent Stroll Perez Joe Yu.",
+  "duration": 9.576,
+  "duration_after_vad": 7.584,
+  "segments": [
+    {
+      "start": 1.33,
+      "end": 6.23,
+      "text": " Sargent is holding everyone up. Kevin just got around Sargent, so now it's",
+      "avg_logprob": -0.3117375654332778,
+      "no_speech_prob": 0.07796482741832733,
+      "compression_ratio": 1.1318681318681318,
+      "words": [
+        {
+          "word": " Sargent",
+          "start": 1.33,
+          "end": 2.31,
+          "probability": 0.7102991342544556
+        },
+        {
+          "word": " is",
+          "start": 2.31,
+          "end": 2.47,
+          "probability": 0.9895502924919128
+        },
+        {
+          "word": " holding",
+          "start": 2.47,
+          "end": 2.73,
+          "probability": 0.9969491362571716
+        },
+        {
+          "word": " everyone",
+          "start": 2.73,
+          "end": 3.07,
+          "probability": 0.9898247122764587
+        },
+        {
+          "word": " up.",
+          "start": 3.07,
+          "end": 3.33,
+          "probability": 0.9962445497512817
+        },
+        {
+          "word": " Kevin",
+          "start": 3.83,
+          "end": 3.87,
+          "probability": 0.9825152158737183
+        },
+        {
+          "word": " just",
+          "start": 3.87,
+          "end": 4.15,
+          "probability": 0.9899519085884094
+        },
+        {
+          "word": " got",
+          "start": 4.15,
+          "end": 4.37,
+          "probability": 0.9981550574302673
+        },
+        {
+          "word": " around",
+          "start": 4.37,
+          "end": 4.67,
+          "probability": 0.9682472944259644
+        },
+        {
+          "word": " Sargent,",
+          "start": 4.67,
+          "end": 5.23,
+          "probability": 0.9787235061327616
+        },
+        {
+          "word": " so",
+          "start": 5.59,
+          "end": 5.79,
+          "probability": 0.9715268611907959
+        },
+        {
+          "word": " now",
+          "start": 5.79,
+          "end": 6.01,
+          "probability": 0.9812366962432861
+        },
+        {
+          "word": " it's",
+          "start": 6.01,
+          "end": 6.23,
+          "probability": 0.9716127812862396
+        }
+      ]
+    },
+    {
+      "start": 6.23,
+      "end": 8.33,
+      "text": " Sargent Stroll Perez Joe Yu.",
+      "avg_logprob": -0.3117375654332778,
+      "no_speech_prob": 0.07796482741832733,
+      "compression_ratio": 1.1318681318681318,
+      "words": [
+        {
+          "word": " Sargent",
+          "start": 6.23,
+          "end": 6.73,
+          "probability": 0.9781836072603861
+        },
+        {
+          "word": " Stroll",
+          "start": 6.73,
+          "end": 7.33,
+          "probability": 0.6763487458229065
+        },
+        {
+          "word": " Perez",
+          "start": 7.33,
+          "end": 7.71,
+          "probability": 0.9046734571456909
+        },
+        {
+          "word": " Joe",
+          "start": 7.71,
+          "end": 8.03,
+          "probability": 0.6128432154655457
+        },
+        {
+          "word": " Yu.",
+          "start": 8.03,
+          "end": 8.33,
+          "probability": 0.4364025294780731
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.681
+}

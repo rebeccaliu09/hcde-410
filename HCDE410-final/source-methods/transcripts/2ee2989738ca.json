@@ -1,0 +1,249 @@
+{
+  "clip_id": "2ee2989738ca",
+  "text_asr": "What is the forecast? Stay for five minutes, this kind of rain. Only five minutes, I need more to go to extreme. That's our best guess, but can be anything as you know.",
+  "duration": 13.848,
+  "duration_after_vad": 10.976,
+  "segments": [
+    {
+      "start": 1.74,
+      "end": 3.2,
+      "text": " What is the forecast?",
+      "avg_logprob": -0.2503125047683716,
+      "no_speech_prob": 0.2089015692472458,
+      "compression_ratio": 1.302325581395349,
+      "words": [
+        {
+          "word": " What",
+          "start": 1.74,
+          "end": 2.34,
+          "probability": 0.4814489185810089
+        },
+        {
+          "word": " is",
+          "start": 2.34,
+          "end": 2.52,
+          "probability": 0.9703823328018188
+        },
+        {
+          "word": " the",
+          "start": 2.52,
+          "end": 2.7,
+          "probability": 0.9597839713096619
+        },
+        {
+          "word": " forecast?",
+          "start": 2.7,
+          "end": 3.2,
+          "probability": 0.9890053868293762
+        }
+      ]
+    },
+    {
+      "start": 4.18,
+      "end": 6.36,
+      "text": " Stay for five minutes, this kind of rain.",
+      "avg_logprob": -0.2503125047683716,
+      "no_speech_prob": 0.2089015692472458,
+      "compression_ratio": 1.302325581395349,
+      "words": [
+        {
+          "word": " Stay",
+          "start": 4.18,
+          "end": 4.18,
+          "probability": 0.9374739527702332
+        },
+        {
+          "word": " for",
+          "start": 4.18,
+          "end": 4.44,
+          "probability": 0.9562545418739319
+        },
+        {
+          "word": " five",
+          "start": 4.44,
+          "end": 4.74,
+          "probability": 0.7104681730270386
+        },
+        {
+          "word": " minutes,",
+          "start": 4.74,
+          "end": 5.1,
+          "probability": 0.9916051626205444
+        },
+        {
+          "word": " this",
+          "start": 5.4,
+          "end": 5.58,
+          "probability": 0.9589526653289795
+        },
+        {
+          "word": " kind",
+          "start": 5.58,
+          "end": 6.02,
+          "probability": 0.9778276085853577
+        },
+        {
+          "word": " of",
+          "start": 6.02,
+          "end": 6.16,
+          "probability": 0.995721697807312
+        },
+        {
+          "word": " rain.",
+          "start": 6.16,
+          "end": 6.36,
+          "probability": 0.9956400394439697
+        }
+      ]
+    },
+    {
+      "start": 6.92,
+      "end": 9.28,
+      "text": " Only five minutes, I need more to go to extreme.",
+      "avg_logprob": -0.2503125047683716,
+      "no_speech_prob": 0.2089015692472458,
+      "compression_ratio": 1.302325581395349,
+      "words": [
+        {
+          "word": " Only",
+          "start": 6.92,
+          "end": 7.04,
+          "probability": 0.9639580845832825
+        },
+        {
+          "word": " five",
+          "start": 7.04,
+          "end": 7.32,
+          "probability": 0.9743669033050537
+        },
+        {
+          "word": " minutes,",
+          "start": 7.32,
+          "end": 7.6,
+          "probability": 0.9945189356803894
+        },
+        {
+          "word": " I",
+          "start": 7.76,
+          "end": 7.92,
+          "probability": 0.9457027912139893
+        },
+        {
+          "word": " need",
+          "start": 7.92,
+          "end": 8.04,
+          "probability": 0.9930796027183533
+        },
+        {
+          "word": " more",
+          "start": 8.04,
+          "end": 8.32,
+          "probability": 0.9902635812759399
+        },
+        {
+          "word": " to",
+          "start": 8.32,
+          "end": 8.78,
+          "probability": 0.3227047026157379
+        },
+        {
+          "word": " go",
+          "start": 8.78,
+          "end": 8.9,
+          "probability": 0.9281575083732605
+        },
+        {
+          "word": " to",
+          "start": 8.9,
+          "end": 9.04,
+          "probability": 0.7624292969703674
+        },
+        {
+          "word": " extreme.",
+          "start": 9.04,
+          "end": 9.28,
+          "probability": 0.8212109804153442
+        }
+      ]
+    },
+    {
+      "start": 9.88,
+      "end": 12.2,
+      "text": " That's our best guess, but can be anything as you know.",
+      "avg_logprob": -0.2503125047683716,
+      "no_speech_prob": 0.2089015692472458,
+      "compression_ratio": 1.302325581395349,
+      "words": [
+        {
+          "word": " That's",
+          "start": 9.88,
+          "end": 10.08,
+          "probability": 0.9349289238452911
+        },
+        {
+          "word": " our",
+          "start": 10.08,
+          "end": 10.28,
+          "probability": 0.9841272234916687
+        },
+        {
+          "word": " best",
+          "start": 10.28,
+          "end": 10.54,
+          "probability": 0.9752088189125061
+        },
+        {
+          "word": " guess,",
+          "start": 10.54,
+          "end": 10.76,
+          "probability": 0.9760057926177979
+        },
+        {
+          "word": " but",
+          "start": 10.9,
+          "end": 10.94,
+          "probability": 0.9837108254432678
+        },
+        {
+          "word": " can",
+          "start": 10.94,
+          "end": 11.14,
+          "probability": 0.5238125324249268
+        },
+        {
+          "word": " be",
+          "start": 11.14,
+          "end": 11.3,
+          "probability": 0.8278475403785706
+        },
+        {
+          "word": " anything",
+          "start": 11.3,
+          "end": 11.62,
+          "probability": 0.9962869882583618
+        },
+        {
+          "word": " as",
+          "start": 11.62,
+          "end": 11.86,
+          "probability": 0.6473431587219238
+        },
+        {
+          "word": " you",
+          "start": 11.86,
+          "end": 12.02,
+          "probability": 0.9928073883056641
+        },
+        {
+          "word": " know.",
+          "start": 12.02,
+          "end": 12.2,
+          "probability": 0.9990593791007996
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.975
+}

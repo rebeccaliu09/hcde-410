@@ -1,0 +1,75 @@
+{
+  "clip_id": "09b6c95330b7",
+  "text_asr": "When you can, engine 13, position 4, plus 1.",
+  "duration": 5.496,
+  "duration_after_vad": 4.104,
+  "segments": [
+    {
+      "start": 1.39,
+      "end": 5.27,
+      "text": " When you can, engine 13, position 4, plus 1.",
+      "avg_logprob": -0.362125039100647,
+      "no_speech_prob": 0.055846937000751495,
+      "compression_ratio": 0.88,
+      "words": [
+        {
+          "word": " When",
+          "start": 1.39,
+          "end": 1.89,
+          "probability": 0.6634407639503479
+        },
+        {
+          "word": " you",
+          "start": 1.89,
+          "end": 2.01,
+          "probability": 0.9671788215637207
+        },
+        {
+          "word": " can,",
+          "start": 2.01,
+          "end": 2.25,
+          "probability": 0.905769944190979
+        },
+        {
+          "word": " engine",
+          "start": 2.67,
+          "end": 2.67,
+          "probability": 0.8663462400436401
+        },
+        {
+          "word": " 13,",
+          "start": 2.67,
+          "end": 3.41,
+          "probability": 0.8860739469528198
+        },
+        {
+          "word": " position",
+          "start": 3.67,
+          "end": 3.79,
+          "probability": 0.9836364388465881
+        },
+        {
+          "word": " 4,",
+          "start": 3.79,
+          "end": 4.39,
+          "probability": 0.9408566355705261
+        },
+        {
+          "word": " plus",
+          "start": 4.81,
+          "end": 4.85,
+          "probability": 0.7722746729850769
+        },
+        {
+          "word": " 1.",
+          "start": 4.85,
+          "end": 5.27,
+          "probability": 0.8583614230155945
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.435
+}

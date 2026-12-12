@@ -1,0 +1,93 @@
+{
+  "clip_id": "1c5b89316ff6",
+  "text_asr": "So let's be careful with turn 10-11 at this point please.",
+  "duration": 6.696,
+  "duration_after_vad": 3.928,
+  "segments": [
+    {
+      "start": 2.77,
+      "end": 6.23,
+      "text": " So let's be careful with turn 10-11 at this point please.",
+      "avg_logprob": -0.33052734699514175,
+      "no_speech_prob": 0.020501771941781044,
+      "compression_ratio": 0.8769230769230769,
+      "words": [
+        {
+          "word": " So",
+          "start": 2.77,
+          "end": 3.23,
+          "probability": 0.5560409426689148
+        },
+        {
+          "word": " let's",
+          "start": 3.23,
+          "end": 3.43,
+          "probability": 0.8314239978790283
+        },
+        {
+          "word": " be",
+          "start": 3.43,
+          "end": 3.57,
+          "probability": 0.9888675808906555
+        },
+        {
+          "word": " careful",
+          "start": 3.57,
+          "end": 3.83,
+          "probability": 0.9937479496002197
+        },
+        {
+          "word": " with",
+          "start": 3.83,
+          "end": 4.15,
+          "probability": 0.9856640100479126
+        },
+        {
+          "word": " turn",
+          "start": 4.15,
+          "end": 4.79,
+          "probability": 0.8990586400032043
+        },
+        {
+          "word": " 10",
+          "start": 4.79,
+          "end": 5.11,
+          "probability": 0.7337349057197571
+        },
+        {
+          "word": "-11",
+          "start": 5.11,
+          "end": 5.35,
+          "probability": 0.6655422300100327
+        },
+        {
+          "word": " at",
+          "start": 5.35,
+          "end": 5.61,
+          "probability": 0.9753201603889465
+        },
+        {
+          "word": " this",
+          "start": 5.61,
+          "end": 5.81,
+          "probability": 0.9983951449394226
+        },
+        {
+          "word": " point",
+          "start": 5.81,
+          "end": 5.95,
+          "probability": 0.9987518787384033
+        },
+        {
+          "word": " please.",
+          "start": 5.95,
+          "end": 6.23,
+          "probability": 0.5938583016395569
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.274
+}

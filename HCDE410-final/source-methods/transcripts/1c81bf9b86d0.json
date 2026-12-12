@@ -1,0 +1,129 @@
+{
+  "clip_id": "1c81bf9b86d0",
+  "text_asr": "Yeah, there is rain in the north. We think it's still several minutes away. I think that's it",
+  "duration": 6.072,
+  "duration_after_vad": 4.904,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 5.87,
+      "text": " Yeah, there is rain in the north. We think it's still several minutes away. I think that's it",
+      "avg_logprob": -0.19180516784007734,
+      "no_speech_prob": 0.03932866454124451,
+      "compression_ratio": 1.1204819277108433,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 1.17,
+          "end": 1.69,
+          "probability": 0.7475976943969727
+        },
+        {
+          "word": " there",
+          "start": 1.75,
+          "end": 1.89,
+          "probability": 0.9957477450370789
+        },
+        {
+          "word": " is",
+          "start": 1.89,
+          "end": 2.07,
+          "probability": 0.9978880286216736
+        },
+        {
+          "word": " rain",
+          "start": 2.07,
+          "end": 2.33,
+          "probability": 0.9938111901283264
+        },
+        {
+          "word": " in",
+          "start": 2.33,
+          "end": 2.49,
+          "probability": 0.9968330264091492
+        },
+        {
+          "word": " the",
+          "start": 2.49,
+          "end": 2.61,
+          "probability": 0.9991655349731445
+        },
+        {
+          "word": " north.",
+          "start": 2.61,
+          "end": 2.95,
+          "probability": 0.772055447101593
+        },
+        {
+          "word": " We",
+          "start": 3.19,
+          "end": 3.19,
+          "probability": 0.9450682401657104
+        },
+        {
+          "word": " think",
+          "start": 3.19,
+          "end": 3.37,
+          "probability": 0.9914423823356628
+        },
+        {
+          "word": " it's",
+          "start": 3.37,
+          "end": 3.59,
+          "probability": 0.893285721540451
+        },
+        {
+          "word": " still",
+          "start": 3.59,
+          "end": 3.95,
+          "probability": 0.9979923963546753
+        },
+        {
+          "word": " several",
+          "start": 3.95,
+          "end": 4.65,
+          "probability": 0.9868025183677673
+        },
+        {
+          "word": " minutes",
+          "start": 4.65,
+          "end": 4.91,
+          "probability": 0.9977039694786072
+        },
+        {
+          "word": " away.",
+          "start": 4.91,
+          "end": 5.21,
+          "probability": 0.9987414479255676
+        },
+        {
+          "word": " I",
+          "start": 5.29,
+          "end": 5.29,
+          "probability": 0.954903244972229
+        },
+        {
+          "word": " think",
+          "start": 5.29,
+          "end": 5.45,
+          "probability": 0.9975117444992065
+        },
+        {
+          "word": " that's",
+          "start": 5.45,
+          "end": 5.73,
+          "probability": 0.9240675270557404
+        },
+        {
+          "word": " it",
+          "start": 5.73,
+          "end": 5.87,
+          "probability": 0.9376992583274841
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.431
+}

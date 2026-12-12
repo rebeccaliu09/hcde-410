@@ -1,0 +1,103 @@
+{
+  "clip_id": "137e5e59fca3",
+  "text_asr": "Can I have a shot of Auckland? Or is Lewis catching up?",
+  "duration": 5.328,
+  "duration_after_vad": 3.264,
+  "segments": [
+    {
+      "start": 1.68,
+      "end": 2.88,
+      "text": " Can I have a shot of Auckland?",
+      "avg_logprob": -0.5848949206502814,
+      "no_speech_prob": 0.14355254173278809,
+      "compression_ratio": 0.9016393442622951,
+      "words": [
+        {
+          "word": " Can",
+          "start": 1.68,
+          "end": 2.04,
+          "probability": 0.5497422814369202
+        },
+        {
+          "word": " I",
+          "start": 2.04,
+          "end": 2.14,
+          "probability": 0.8852788209915161
+        },
+        {
+          "word": " have",
+          "start": 2.14,
+          "end": 2.24,
+          "probability": 0.9669879674911499
+        },
+        {
+          "word": " a",
+          "start": 2.24,
+          "end": 2.34,
+          "probability": 0.964016318321228
+        },
+        {
+          "word": " shot",
+          "start": 2.34,
+          "end": 2.44,
+          "probability": 0.8596789836883545
+        },
+        {
+          "word": " of",
+          "start": 2.44,
+          "end": 2.72,
+          "probability": 0.22535307705402374
+        },
+        {
+          "word": " Auckland?",
+          "start": 2.72,
+          "end": 2.88,
+          "probability": 0.38107454776763916
+        }
+      ]
+    },
+    {
+      "start": 3.68,
+      "end": 4.48,
+      "text": " Or is Lewis catching up?",
+      "avg_logprob": -0.5848949206502814,
+      "no_speech_prob": 0.14355254173278809,
+      "compression_ratio": 0.9016393442622951,
+      "words": [
+        {
+          "word": " Or",
+          "start": 3.68,
+          "end": 3.68,
+          "probability": 0.40747055411338806
+        },
+        {
+          "word": " is",
+          "start": 3.68,
+          "end": 4.02,
+          "probability": 0.5168604850769043
+        },
+        {
+          "word": " Lewis",
+          "start": 4.02,
+          "end": 4.02,
+          "probability": 0.8863465785980225
+        },
+        {
+          "word": " catching",
+          "start": 4.02,
+          "end": 4.22,
+          "probability": 0.8910561800003052
+        },
+        {
+          "word": " up?",
+          "start": 4.22,
+          "end": 4.48,
+          "probability": 0.5244261622428894
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.289
+}

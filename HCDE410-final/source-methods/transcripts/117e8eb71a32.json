@@ -1,0 +1,87 @@
+{
+  "clip_id": "117e8eb71a32",
+  "text_asr": "Your key is difficult for everybody. You're doing a good job.",
+  "duration": 4.32,
+  "duration_after_vad": 3.088,
+  "segments": [
+    {
+      "start": 1.23,
+      "end": 4.09,
+      "text": " Your key is difficult for everybody. You're doing a good job.",
+      "avg_logprob": -0.3545089609482709,
+      "no_speech_prob": 0.018822897225618362,
+      "compression_ratio": 0.9384615384615385,
+      "words": [
+        {
+          "word": " Your",
+          "start": 1.23,
+          "end": 1.73,
+          "probability": 0.35942646861076355
+        },
+        {
+          "word": " key",
+          "start": 1.73,
+          "end": 1.87,
+          "probability": 0.6377747058868408
+        },
+        {
+          "word": " is",
+          "start": 1.87,
+          "end": 1.97,
+          "probability": 0.9544023871421814
+        },
+        {
+          "word": " difficult",
+          "start": 1.97,
+          "end": 2.19,
+          "probability": 0.9978768825531006
+        },
+        {
+          "word": " for",
+          "start": 2.19,
+          "end": 2.45,
+          "probability": 0.9982032775878906
+        },
+        {
+          "word": " everybody.",
+          "start": 2.45,
+          "end": 2.85,
+          "probability": 0.9972777962684631
+        },
+        {
+          "word": " You're",
+          "start": 3.23,
+          "end": 3.63,
+          "probability": 0.8229343891143799
+        },
+        {
+          "word": " doing",
+          "start": 3.63,
+          "end": 3.73,
+          "probability": 0.9960896968841553
+        },
+        {
+          "word": " a",
+          "start": 3.73,
+          "end": 3.87,
+          "probability": 0.9543031454086304
+        },
+        {
+          "word": " good",
+          "start": 3.87,
+          "end": 3.89,
+          "probability": 0.9938640594482422
+        },
+        {
+          "word": " job.",
+          "start": 3.89,
+          "end": 4.09,
+          "probability": 0.9992520213127136
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.265
+}

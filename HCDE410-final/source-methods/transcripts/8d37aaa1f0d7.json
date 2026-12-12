@@ -1,0 +1,115 @@
+{
+  "clip_id": "8d37aaa1f0d7",
+  "text_asr": "How is the wind looking? In 45 minutes but it's slowing down the risk.",
+  "duration": 8.112,
+  "duration_after_vad": 5.344,
+  "segments": [
+    {
+      "start": 2.13,
+      "end": 3.25,
+      "text": " How is the wind looking?",
+      "avg_logprob": -0.3980825177647851,
+      "no_speech_prob": 0.09537947177886963,
+      "compression_ratio": 0.9722222222222222,
+      "words": [
+        {
+          "word": " How",
+          "start": 2.13,
+          "end": 2.63,
+          "probability": 0.3844810426235199
+        },
+        {
+          "word": " is",
+          "start": 2.63,
+          "end": 2.75,
+          "probability": 0.6908080577850342
+        },
+        {
+          "word": " the",
+          "start": 2.75,
+          "end": 2.85,
+          "probability": 0.9667685031890869
+        },
+        {
+          "word": " wind",
+          "start": 2.85,
+          "end": 2.99,
+          "probability": 0.5727393627166748
+        },
+        {
+          "word": " looking?",
+          "start": 2.99,
+          "end": 3.25,
+          "probability": 0.9923276305198669
+        }
+      ]
+    },
+    {
+      "start": 3.99,
+      "end": 6.91,
+      "text": " In 45 minutes but it's slowing down the risk.",
+      "avg_logprob": -0.3980825177647851,
+      "no_speech_prob": 0.09537947177886963,
+      "compression_ratio": 0.9722222222222222,
+      "words": [
+        {
+          "word": " In",
+          "start": 3.99,
+          "end": 4.17,
+          "probability": 0.6681874394416809
+        },
+        {
+          "word": " 45",
+          "start": 4.17,
+          "end": 4.77,
+          "probability": 0.9664470553398132
+        },
+        {
+          "word": " minutes",
+          "start": 4.77,
+          "end": 5.15,
+          "probability": 0.9665555357933044
+        },
+        {
+          "word": " but",
+          "start": 5.15,
+          "end": 5.37,
+          "probability": 0.6547021269798279
+        },
+        {
+          "word": " it's",
+          "start": 5.37,
+          "end": 5.69,
+          "probability": 0.5808178186416626
+        },
+        {
+          "word": " slowing",
+          "start": 5.69,
+          "end": 6.17,
+          "probability": 0.9932273030281067
+        },
+        {
+          "word": " down",
+          "start": 6.17,
+          "end": 6.55,
+          "probability": 0.9965141415596008
+        },
+        {
+          "word": " the",
+          "start": 6.55,
+          "end": 6.73,
+          "probability": 0.9924033880233765
+        },
+        {
+          "word": " risk.",
+          "start": 6.73,
+          "end": 6.91,
+          "probability": 0.9958431124687195
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.33
+}

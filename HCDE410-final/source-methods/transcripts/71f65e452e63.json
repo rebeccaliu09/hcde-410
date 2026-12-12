@@ -1,0 +1,45 @@
+{
+  "clip_id": "71f65e452e63",
+  "text_asr": "So stay with Max.",
+  "duration": 2.856,
+  "duration_after_vad": 1.664,
+  "segments": [
+    {
+      "start": 0.85,
+      "end": 1.95,
+      "text": " So stay with Max.",
+      "avg_logprob": -0.5024675354361534,
+      "no_speech_prob": 0.005766771268099546,
+      "compression_ratio": 0.68,
+      "words": [
+        {
+          "word": " So",
+          "start": 0.85,
+          "end": 1.37,
+          "probability": 0.7706539034843445
+        },
+        {
+          "word": " stay",
+          "start": 1.37,
+          "end": 1.61,
+          "probability": 0.847865879535675
+        },
+        {
+          "word": " with",
+          "start": 1.61,
+          "end": 1.73,
+          "probability": 0.9956687688827515
+        },
+        {
+          "word": " Max.",
+          "start": 1.73,
+          "end": 1.95,
+          "probability": 0.8466366529464722
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.11
+}

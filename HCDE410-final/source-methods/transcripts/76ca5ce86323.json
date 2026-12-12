@@ -1,0 +1,69 @@
+{
+  "clip_id": "76ca5ce86323",
+  "text_asr": "There's anyone else still out on the hard",
+  "duration": 4.512,
+  "duration_after_vad": 3.216,
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.82,
+      "text": " There's anyone else still out on the hard",
+      "avg_logprob": -0.3958021402359009,
+      "no_speech_prob": 0.05325644463300705,
+      "compression_ratio": 0.8367346938775511,
+      "words": [
+        {
+          "word": " There's",
+          "start": 1.3,
+          "end": 1.84,
+          "probability": 0.6616994738578796
+        },
+        {
+          "word": " anyone",
+          "start": 1.84,
+          "end": 2.0,
+          "probability": 0.9743275046348572
+        },
+        {
+          "word": " else",
+          "start": 2.0,
+          "end": 2.42,
+          "probability": 0.9939166903495789
+        },
+        {
+          "word": " still",
+          "start": 2.42,
+          "end": 3.24,
+          "probability": 0.544610321521759
+        },
+        {
+          "word": " out",
+          "start": 3.24,
+          "end": 3.44,
+          "probability": 0.9658627510070801
+        },
+        {
+          "word": " on",
+          "start": 3.44,
+          "end": 3.56,
+          "probability": 0.9612524509429932
+        },
+        {
+          "word": " the",
+          "start": 3.56,
+          "end": 3.62,
+          "probability": 0.9938098788261414
+        },
+        {
+          "word": " hard",
+          "start": 3.62,
+          "end": 3.82,
+          "probability": 0.2925218641757965
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.201
+}

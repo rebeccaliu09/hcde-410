@@ -1,0 +1,153 @@
+{
+  "clip_id": "77bcccd81498",
+  "text_asr": "Reading okay, you let me know if you need to box to stay on the track max. It's as simple as that",
+  "duration": 8.04,
+  "duration_after_vad": 5.76,
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 7.56,
+      "text": " Reading okay, you let me know if you need to box to stay on the track max. It's as simple as that",
+      "avg_logprob": -0.21547966290797507,
+      "no_speech_prob": 0.08553458750247955,
+      "compression_ratio": 1.1149425287356323,
+      "words": [
+        {
+          "word": " Reading",
+          "start": 2.1,
+          "end": 2.68,
+          "probability": 0.3170701861381531
+        },
+        {
+          "word": " okay,",
+          "start": 2.68,
+          "end": 3.58,
+          "probability": 0.19629012048244476
+        },
+        {
+          "word": " you",
+          "start": 3.58,
+          "end": 3.8,
+          "probability": 0.9966782331466675
+        },
+        {
+          "word": " let",
+          "start": 3.8,
+          "end": 3.98,
+          "probability": 0.977691650390625
+        },
+        {
+          "word": " me",
+          "start": 3.98,
+          "end": 4.08,
+          "probability": 0.9989161491394043
+        },
+        {
+          "word": " know",
+          "start": 4.08,
+          "end": 4.22,
+          "probability": 0.9990696310997009
+        },
+        {
+          "word": " if",
+          "start": 4.22,
+          "end": 4.32,
+          "probability": 0.9976438879966736
+        },
+        {
+          "word": " you",
+          "start": 4.32,
+          "end": 4.42,
+          "probability": 0.9994514584541321
+        },
+        {
+          "word": " need",
+          "start": 4.42,
+          "end": 4.54,
+          "probability": 0.9924535155296326
+        },
+        {
+          "word": " to",
+          "start": 4.54,
+          "end": 4.68,
+          "probability": 0.9832098484039307
+        },
+        {
+          "word": " box",
+          "start": 4.68,
+          "end": 4.92,
+          "probability": 0.9911530613899231
+        },
+        {
+          "word": " to",
+          "start": 4.92,
+          "end": 5.14,
+          "probability": 0.9839480519294739
+        },
+        {
+          "word": " stay",
+          "start": 5.14,
+          "end": 5.38,
+          "probability": 0.9990449547767639
+        },
+        {
+          "word": " on",
+          "start": 5.38,
+          "end": 5.52,
+          "probability": 0.9995684027671814
+        },
+        {
+          "word": " the",
+          "start": 5.52,
+          "end": 5.64,
+          "probability": 0.9990121126174927
+        },
+        {
+          "word": " track",
+          "start": 5.64,
+          "end": 5.88,
+          "probability": 0.9730069041252136
+        },
+        {
+          "word": " max.",
+          "start": 5.88,
+          "end": 6.14,
+          "probability": 0.7110994458198547
+        },
+        {
+          "word": " It's",
+          "start": 6.42,
+          "end": 6.82,
+          "probability": 0.9926166534423828
+        },
+        {
+          "word": " as",
+          "start": 6.82,
+          "end": 6.9,
+          "probability": 0.8520165085792542
+        },
+        {
+          "word": " simple",
+          "start": 6.9,
+          "end": 7.12,
+          "probability": 0.9982907176017761
+        },
+        {
+          "word": " as",
+          "start": 7.12,
+          "end": 7.26,
+          "probability": 0.9987576007843018
+        },
+        {
+          "word": " that",
+          "start": 7.26,
+          "end": 7.56,
+          "probability": 0.9996914863586426
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.479
+}

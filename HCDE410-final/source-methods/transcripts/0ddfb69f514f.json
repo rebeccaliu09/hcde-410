@@ -1,0 +1,123 @@
+{
+  "clip_id": "0ddfb69f514f",
+  "text_asr": "So let me know if you're ready for extremes at any point. I'll wait for your call",
+  "duration": 6.408,
+  "duration_after_vad": 4.768,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 5.84,
+      "text": " So let me know if you're ready for extremes at any point. I'll wait for your call",
+      "avg_logprob": -0.10572154366451761,
+      "no_speech_prob": 0.006453674752265215,
+      "compression_ratio": 1.0384615384615385,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.2,
+          "end": 1.74,
+          "probability": 0.7935594320297241
+        },
+        {
+          "word": " let",
+          "start": 1.74,
+          "end": 1.94,
+          "probability": 0.8244917392730713
+        },
+        {
+          "word": " me",
+          "start": 1.94,
+          "end": 2.02,
+          "probability": 0.9988577365875244
+        },
+        {
+          "word": " know",
+          "start": 2.02,
+          "end": 2.18,
+          "probability": 0.9981846213340759
+        },
+        {
+          "word": " if",
+          "start": 2.18,
+          "end": 2.34,
+          "probability": 0.9643406271934509
+        },
+        {
+          "word": " you're",
+          "start": 2.34,
+          "end": 2.7,
+          "probability": 0.9805127084255219
+        },
+        {
+          "word": " ready",
+          "start": 2.7,
+          "end": 2.88,
+          "probability": 0.9974676370620728
+        },
+        {
+          "word": " for",
+          "start": 2.88,
+          "end": 3.08,
+          "probability": 0.9976786971092224
+        },
+        {
+          "word": " extremes",
+          "start": 3.08,
+          "end": 3.4,
+          "probability": 0.9953092932701111
+        },
+        {
+          "word": " at",
+          "start": 3.4,
+          "end": 3.58,
+          "probability": 0.9799761772155762
+        },
+        {
+          "word": " any",
+          "start": 3.58,
+          "end": 3.74,
+          "probability": 0.9985311031341553
+        },
+        {
+          "word": " point.",
+          "start": 3.74,
+          "end": 3.94,
+          "probability": 0.9874886870384216
+        },
+        {
+          "word": " I'll",
+          "start": 4.96,
+          "end": 5.32,
+          "probability": 0.9864639937877655
+        },
+        {
+          "word": " wait",
+          "start": 5.32,
+          "end": 5.44,
+          "probability": 0.9976287484169006
+        },
+        {
+          "word": " for",
+          "start": 5.44,
+          "end": 5.6,
+          "probability": 0.9966721534729004
+        },
+        {
+          "word": " your",
+          "start": 5.6,
+          "end": 5.68,
+          "probability": 0.9603683352470398
+        },
+        {
+          "word": " call",
+          "start": 5.68,
+          "end": 5.84,
+          "probability": 0.9985082745552063
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.34
+}

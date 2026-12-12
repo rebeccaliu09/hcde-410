@@ -1,0 +1,163 @@
+{
+  "clip_id": "424e8a71574c",
+  "text_asr": "Organic heads up, we have a sale of rain developing around 10 minutes from the truck. We keep an eye on it.",
+  "duration": 7.896,
+  "duration_after_vad": 6.688,
+  "segments": [
+    {
+      "start": 0.78,
+      "end": 5.62,
+      "text": " Organic heads up, we have a sale of rain developing around 10 minutes from the truck.",
+      "avg_logprob": -0.42474237382411956,
+      "no_speech_prob": 0.030084554105997086,
+      "compression_ratio": 1.1145833333333333,
+      "words": [
+        {
+          "word": " Organic",
+          "start": 0.78,
+          "end": 1.42,
+          "probability": 0.46534639596939087
+        },
+        {
+          "word": " heads",
+          "start": 1.42,
+          "end": 1.68,
+          "probability": 0.8151021003723145
+        },
+        {
+          "word": " up,",
+          "start": 1.68,
+          "end": 1.86,
+          "probability": 0.7564944624900818
+        },
+        {
+          "word": " we",
+          "start": 2.12,
+          "end": 2.14,
+          "probability": 0.9786524176597595
+        },
+        {
+          "word": " have",
+          "start": 2.14,
+          "end": 2.26,
+          "probability": 0.9856598377227783
+        },
+        {
+          "word": " a",
+          "start": 2.26,
+          "end": 2.42,
+          "probability": 0.9807919859886169
+        },
+        {
+          "word": " sale",
+          "start": 2.42,
+          "end": 2.62,
+          "probability": 0.1311728060245514
+        },
+        {
+          "word": " of",
+          "start": 2.62,
+          "end": 2.78,
+          "probability": 0.8970628380775452
+        },
+        {
+          "word": " rain",
+          "start": 2.78,
+          "end": 3.0,
+          "probability": 0.2664909362792969
+        },
+        {
+          "word": " developing",
+          "start": 3.0,
+          "end": 3.52,
+          "probability": 0.938723087310791
+        },
+        {
+          "word": " around",
+          "start": 3.52,
+          "end": 4.12,
+          "probability": 0.6374831795692444
+        },
+        {
+          "word": " 10",
+          "start": 4.12,
+          "end": 4.48,
+          "probability": 0.7971591949462891
+        },
+        {
+          "word": " minutes",
+          "start": 4.48,
+          "end": 4.72,
+          "probability": 0.9665033221244812
+        },
+        {
+          "word": " from",
+          "start": 4.72,
+          "end": 5.26,
+          "probability": 0.9870682954788208
+        },
+        {
+          "word": " the",
+          "start": 5.26,
+          "end": 5.4,
+          "probability": 0.9977478384971619
+        },
+        {
+          "word": " truck.",
+          "start": 5.4,
+          "end": 5.62,
+          "probability": 0.613614022731781
+        }
+      ]
+    },
+    {
+      "start": 6.28,
+      "end": 6.96,
+      "text": " We keep an eye on it.",
+      "avg_logprob": -0.42474237382411956,
+      "no_speech_prob": 0.030084554105997086,
+      "compression_ratio": 1.1145833333333333,
+      "words": [
+        {
+          "word": " We",
+          "start": 6.28,
+          "end": 6.4,
+          "probability": 0.9801421165466309
+        },
+        {
+          "word": " keep",
+          "start": 6.4,
+          "end": 6.52,
+          "probability": 0.6056333184242249
+        },
+        {
+          "word": " an",
+          "start": 6.52,
+          "end": 6.66,
+          "probability": 0.9953861832618713
+        },
+        {
+          "word": " eye",
+          "start": 6.66,
+          "end": 6.74,
+          "probability": 0.9991751313209534
+        },
+        {
+          "word": " on",
+          "start": 6.74,
+          "end": 6.82,
+          "probability": 0.9958388805389404
+        },
+        {
+          "word": " it.",
+          "start": 6.82,
+          "end": 6.96,
+          "probability": 0.9975312948226929
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.565
+}

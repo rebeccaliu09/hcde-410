@@ -1,0 +1,51 @@
+{
+  "clip_id": "075b4d9c1214",
+  "text_asr": "Sarge is blocking her elbow.",
+  "duration": 3.168,
+  "duration_after_vad": 2.48,
+  "segments": [
+    {
+      "start": 0.69,
+      "end": 2.43,
+      "text": " Sarge is blocking her elbow.",
+      "avg_logprob": -0.6918363332748413,
+      "no_speech_prob": 0.018355978652834892,
+      "compression_ratio": 0.7777777777777778,
+      "words": [
+        {
+          "word": " Sarge",
+          "start": 0.69,
+          "end": 1.37,
+          "probability": 0.4627487510442734
+        },
+        {
+          "word": " is",
+          "start": 1.37,
+          "end": 1.53,
+          "probability": 0.5628313422203064
+        },
+        {
+          "word": " blocking",
+          "start": 1.53,
+          "end": 1.85,
+          "probability": 0.9985862970352173
+        },
+        {
+          "word": " her",
+          "start": 1.85,
+          "end": 2.21,
+          "probability": 0.8135747313499451
+        },
+        {
+          "word": " elbow.",
+          "start": 2.21,
+          "end": 2.43,
+          "probability": 0.6561702489852905
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.113
+}

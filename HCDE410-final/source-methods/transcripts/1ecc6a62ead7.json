@@ -1,0 +1,171 @@
+{
+  "clip_id": "1ecc6a62ead7",
+  "text_asr": "The most damage is done after the tunnel breaking for 10 and the last two corners. That's where you do the most damage as does",
+  "duration": 7.896,
+  "duration_after_vad": 5.984,
+  "segments": [
+    {
+      "start": 0.98,
+      "end": 6.3,
+      "text": " The most damage is done after the tunnel breaking for 10 and the last two corners. That's where you do the most damage as does",
+      "avg_logprob": -0.2611255019903183,
+      "no_speech_prob": 0.011896731331944466,
+      "compression_ratio": 1.2727272727272727,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.98,
+          "end": 1.46,
+          "probability": 0.4804444909095764
+        },
+        {
+          "word": " most",
+          "start": 1.46,
+          "end": 1.7,
+          "probability": 0.9649046659469604
+        },
+        {
+          "word": " damage",
+          "start": 1.7,
+          "end": 1.94,
+          "probability": 0.9809322357177734
+        },
+        {
+          "word": " is",
+          "start": 1.94,
+          "end": 2.14,
+          "probability": 0.9918022751808167
+        },
+        {
+          "word": " done",
+          "start": 2.14,
+          "end": 2.34,
+          "probability": 0.9988277554512024
+        },
+        {
+          "word": " after",
+          "start": 2.34,
+          "end": 2.66,
+          "probability": 0.993209183216095
+        },
+        {
+          "word": " the",
+          "start": 2.66,
+          "end": 2.86,
+          "probability": 0.9985249638557434
+        },
+        {
+          "word": " tunnel",
+          "start": 2.86,
+          "end": 3.1,
+          "probability": 0.9874601364135742
+        },
+        {
+          "word": " breaking",
+          "start": 3.1,
+          "end": 3.42,
+          "probability": 0.7940831780433655
+        },
+        {
+          "word": " for",
+          "start": 3.42,
+          "end": 3.64,
+          "probability": 0.9435878396034241
+        },
+        {
+          "word": " 10",
+          "start": 3.64,
+          "end": 3.82,
+          "probability": 0.6252359747886658
+        },
+        {
+          "word": " and",
+          "start": 3.82,
+          "end": 4.24,
+          "probability": 0.897807240486145
+        },
+        {
+          "word": " the",
+          "start": 4.24,
+          "end": 4.36,
+          "probability": 0.9940019249916077
+        },
+        {
+          "word": " last",
+          "start": 4.36,
+          "end": 4.5,
+          "probability": 0.9981855750083923
+        },
+        {
+          "word": " two",
+          "start": 4.5,
+          "end": 4.72,
+          "probability": 0.9029360413551331
+        },
+        {
+          "word": " corners.",
+          "start": 4.72,
+          "end": 4.94,
+          "probability": 0.9991975426673889
+        },
+        {
+          "word": " That's",
+          "start": 5.02,
+          "end": 5.1,
+          "probability": 0.9725697934627533
+        },
+        {
+          "word": " where",
+          "start": 5.1,
+          "end": 5.22,
+          "probability": 0.9039686918258667
+        },
+        {
+          "word": " you",
+          "start": 5.22,
+          "end": 5.32,
+          "probability": 0.9972832202911377
+        },
+        {
+          "word": " do",
+          "start": 5.32,
+          "end": 5.42,
+          "probability": 0.9968330264091492
+        },
+        {
+          "word": " the",
+          "start": 5.42,
+          "end": 5.54,
+          "probability": 0.9941112399101257
+        },
+        {
+          "word": " most",
+          "start": 5.54,
+          "end": 5.74,
+          "probability": 0.9977070093154907
+        },
+        {
+          "word": " damage",
+          "start": 5.74,
+          "end": 5.96,
+          "probability": 0.9747961163520813
+        },
+        {
+          "word": " as",
+          "start": 5.96,
+          "end": 6.12,
+          "probability": 0.4105472266674042
+        },
+        {
+          "word": " does",
+          "start": 6.12,
+          "end": 6.3,
+          "probability": 0.15903805196285248
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.556
+}

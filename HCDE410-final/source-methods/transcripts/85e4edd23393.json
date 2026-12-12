@@ -1,0 +1,199 @@
+{
+  "clip_id": "85e4edd23393",
+  "text_asr": "If anything else, we think the limitation will be the front-to-left tyre, so let's try and keep on top of that with switches if we can.",
+  "duration": 7.704,
+  "duration_after_vad": 5.568,
+  "segments": [
+    {
+      "start": 1.87,
+      "end": 5.05,
+      "text": " If anything else, we think the limitation will be the front-to-left tyre,",
+      "avg_logprob": -0.2476727993060381,
+      "no_speech_prob": 0.02228427305817604,
+      "compression_ratio": 1.25,
+      "words": [
+        {
+          "word": " If",
+          "start": 1.87,
+          "end": 2.35,
+          "probability": 0.7500379085540771
+        },
+        {
+          "word": " anything",
+          "start": 2.35,
+          "end": 2.57,
+          "probability": 0.9697867631912231
+        },
+        {
+          "word": " else,",
+          "start": 2.57,
+          "end": 2.81,
+          "probability": 0.7046930193901062
+        },
+        {
+          "word": " we",
+          "start": 2.91,
+          "end": 2.99,
+          "probability": 0.6794688105583191
+        },
+        {
+          "word": " think",
+          "start": 2.99,
+          "end": 3.21,
+          "probability": 0.9866722822189331
+        },
+        {
+          "word": " the",
+          "start": 3.21,
+          "end": 3.35,
+          "probability": 0.9742321968078613
+        },
+        {
+          "word": " limitation",
+          "start": 3.35,
+          "end": 3.67,
+          "probability": 0.9832600951194763
+        },
+        {
+          "word": " will",
+          "start": 3.67,
+          "end": 3.95,
+          "probability": 0.9828658699989319
+        },
+        {
+          "word": " be",
+          "start": 3.95,
+          "end": 4.05,
+          "probability": 0.9976029992103577
+        },
+        {
+          "word": " the",
+          "start": 4.05,
+          "end": 4.19,
+          "probability": 0.9793948531150818
+        },
+        {
+          "word": " front",
+          "start": 4.19,
+          "end": 4.41,
+          "probability": 0.9931383728981018
+        },
+        {
+          "word": "-to",
+          "start": 4.41,
+          "end": 4.63,
+          "probability": 0.6279232800006866
+        },
+        {
+          "word": "-left",
+          "start": 4.63,
+          "end": 4.77,
+          "probability": 0.9958502948284149
+        },
+        {
+          "word": " tyre,",
+          "start": 4.77,
+          "end": 5.05,
+          "probability": 0.546616792678833
+        }
+      ]
+    },
+    {
+      "start": 5.19,
+      "end": 7.05,
+      "text": " so let's try and keep on top of that with switches if we can.",
+      "avg_logprob": -0.2476727993060381,
+      "no_speech_prob": 0.02228427305817604,
+      "compression_ratio": 1.25,
+      "words": [
+        {
+          "word": " so",
+          "start": 5.19,
+          "end": 5.21,
+          "probability": 0.9488807916641235
+        },
+        {
+          "word": " let's",
+          "start": 5.21,
+          "end": 5.35,
+          "probability": 0.9612503945827484
+        },
+        {
+          "word": " try",
+          "start": 5.35,
+          "end": 5.45,
+          "probability": 0.9746579527854919
+        },
+        {
+          "word": " and",
+          "start": 5.45,
+          "end": 5.55,
+          "probability": 0.8895244598388672
+        },
+        {
+          "word": " keep",
+          "start": 5.55,
+          "end": 5.69,
+          "probability": 0.9963141083717346
+        },
+        {
+          "word": " on",
+          "start": 5.69,
+          "end": 5.85,
+          "probability": 0.9841850996017456
+        },
+        {
+          "word": " top",
+          "start": 5.85,
+          "end": 6.01,
+          "probability": 0.9949542880058289
+        },
+        {
+          "word": " of",
+          "start": 6.01,
+          "end": 6.11,
+          "probability": 0.9886631369590759
+        },
+        {
+          "word": " that",
+          "start": 6.11,
+          "end": 6.19,
+          "probability": 0.9835379719734192
+        },
+        {
+          "word": " with",
+          "start": 6.19,
+          "end": 6.29,
+          "probability": 0.956571638584137
+        },
+        {
+          "word": " switches",
+          "start": 6.29,
+          "end": 6.57,
+          "probability": 0.8626350164413452
+        },
+        {
+          "word": " if",
+          "start": 6.57,
+          "end": 6.77,
+          "probability": 0.7186106443405151
+        },
+        {
+          "word": " we",
+          "start": 6.77,
+          "end": 6.89,
+          "probability": 0.9891678094863892
+        },
+        {
+          "word": " can.",
+          "start": 6.89,
+          "end": 7.05,
+          "probability": 0.9949904084205627
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.739
+}

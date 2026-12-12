@@ -1,0 +1,175 @@
+{
+  "clip_id": "5fdc7d348779",
+  "text_asr": "It's getting to a point, it's pretty dangerous out here, quite slippery. Okay, copy. Our range should start to reduce turns 3 to 9.",
+  "duration": 11.856,
+  "duration_after_vad": 8.32,
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 6.3,
+      "text": " It's getting to a point, it's pretty dangerous out here, quite slippery.",
+      "avg_logprob": -0.324850945859342,
+      "no_speech_prob": 0.049125343561172485,
+      "compression_ratio": 1.201834862385321,
+      "words": [
+        {
+          "word": " It's",
+          "start": 2.9,
+          "end": 3.26,
+          "probability": 0.6180553585290909
+        },
+        {
+          "word": " getting",
+          "start": 3.26,
+          "end": 3.38,
+          "probability": 0.8213135004043579
+        },
+        {
+          "word": " to",
+          "start": 3.38,
+          "end": 3.52,
+          "probability": 0.95441734790802
+        },
+        {
+          "word": " a",
+          "start": 3.52,
+          "end": 3.62,
+          "probability": 0.9191915392875671
+        },
+        {
+          "word": " point,",
+          "start": 3.62,
+          "end": 3.76,
+          "probability": 0.9723148941993713
+        },
+        {
+          "word": " it's",
+          "start": 4.28,
+          "end": 4.48,
+          "probability": 0.9436985850334167
+        },
+        {
+          "word": " pretty",
+          "start": 4.48,
+          "end": 4.66,
+          "probability": 0.9018477201461792
+        },
+        {
+          "word": " dangerous",
+          "start": 4.66,
+          "end": 4.96,
+          "probability": 0.9992654919624329
+        },
+        {
+          "word": " out",
+          "start": 4.96,
+          "end": 5.16,
+          "probability": 0.9911598563194275
+        },
+        {
+          "word": " here,",
+          "start": 5.16,
+          "end": 5.64,
+          "probability": 0.9970671534538269
+        },
+        {
+          "word": " quite",
+          "start": 5.8,
+          "end": 5.98,
+          "probability": 0.7590618133544922
+        },
+        {
+          "word": " slippery.",
+          "start": 5.98,
+          "end": 6.3,
+          "probability": 0.7199743390083313
+        }
+      ]
+    },
+    {
+      "start": 7.36,
+      "end": 10.7,
+      "text": " Okay, copy. Our range should start to reduce turns 3 to 9.",
+      "avg_logprob": -0.324850945859342,
+      "no_speech_prob": 0.049125343561172485,
+      "compression_ratio": 1.201834862385321,
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 7.36,
+          "end": 7.4,
+          "probability": 0.46879854798316956
+        },
+        {
+          "word": " copy.",
+          "start": 7.48,
+          "end": 7.7,
+          "probability": 0.9903125762939453
+        },
+        {
+          "word": " Our",
+          "start": 8.4,
+          "end": 8.4,
+          "probability": 0.3193007707595825
+        },
+        {
+          "word": " range",
+          "start": 8.4,
+          "end": 8.54,
+          "probability": 0.3914414048194885
+        },
+        {
+          "word": " should",
+          "start": 8.54,
+          "end": 8.76,
+          "probability": 0.9982707500457764
+        },
+        {
+          "word": " start",
+          "start": 8.76,
+          "end": 9.04,
+          "probability": 0.9960651993751526
+        },
+        {
+          "word": " to",
+          "start": 9.04,
+          "end": 9.22,
+          "probability": 0.9796600937843323
+        },
+        {
+          "word": " reduce",
+          "start": 9.22,
+          "end": 9.46,
+          "probability": 0.9941616654396057
+        },
+        {
+          "word": " turns",
+          "start": 9.46,
+          "end": 9.9,
+          "probability": 0.8882574439048767
+        },
+        {
+          "word": " 3",
+          "start": 9.9,
+          "end": 10.38,
+          "probability": 0.4446795880794525
+        },
+        {
+          "word": " to",
+          "start": 10.38,
+          "end": 10.54,
+          "probability": 0.793195903301239
+        },
+        {
+          "word": " 9.",
+          "start": 10.54,
+          "end": 10.7,
+          "probability": 0.9912380576133728
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.65
+}

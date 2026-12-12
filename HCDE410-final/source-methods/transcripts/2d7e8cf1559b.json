@@ -1,0 +1,111 @@
+{
+  "clip_id": "2d7e8cf1559b",
+  "text_asr": "There are some pockets of rain a few kilometers away from the track we're monitoring",
+  "duration": 6.6,
+  "duration_after_vad": 4.768,
+  "segments": [
+    {
+      "start": 1.55,
+      "end": 5.75,
+      "text": " There are some pockets of rain a few kilometers away from the track we're monitoring",
+      "avg_logprob": -0.14638641319776835,
+      "no_speech_prob": 0.014659155160188675,
+      "compression_ratio": 1.0769230769230769,
+      "words": [
+        {
+          "word": " There",
+          "start": 1.55,
+          "end": 2.05,
+          "probability": 0.8341813683509827
+        },
+        {
+          "word": " are",
+          "start": 2.05,
+          "end": 2.17,
+          "probability": 0.9729588627815247
+        },
+        {
+          "word": " some",
+          "start": 2.17,
+          "end": 2.35,
+          "probability": 0.9873277544975281
+        },
+        {
+          "word": " pockets",
+          "start": 2.35,
+          "end": 2.79,
+          "probability": 0.9978640675544739
+        },
+        {
+          "word": " of",
+          "start": 2.79,
+          "end": 2.99,
+          "probability": 0.9955639839172363
+        },
+        {
+          "word": " rain",
+          "start": 2.99,
+          "end": 3.31,
+          "probability": 0.9948474168777466
+        },
+        {
+          "word": " a",
+          "start": 3.31,
+          "end": 4.07,
+          "probability": 0.8662276268005371
+        },
+        {
+          "word": " few",
+          "start": 4.07,
+          "end": 4.17,
+          "probability": 0.9995397329330444
+        },
+        {
+          "word": " kilometers",
+          "start": 4.17,
+          "end": 4.47,
+          "probability": 0.9261600971221924
+        },
+        {
+          "word": " away",
+          "start": 4.47,
+          "end": 4.77,
+          "probability": 0.9972750544548035
+        },
+        {
+          "word": " from",
+          "start": 4.77,
+          "end": 4.95,
+          "probability": 0.9987406134605408
+        },
+        {
+          "word": " the",
+          "start": 4.95,
+          "end": 5.09,
+          "probability": 0.9990478157997131
+        },
+        {
+          "word": " track",
+          "start": 5.09,
+          "end": 5.25,
+          "probability": 0.9725870490074158
+        },
+        {
+          "word": " we're",
+          "start": 5.25,
+          "end": 5.49,
+          "probability": 0.7492701411247253
+        },
+        {
+          "word": " monitoring",
+          "start": 5.49,
+          "end": 5.75,
+          "probability": 0.9916331768035889
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.266
+}

@@ -1,0 +1,105 @@
+{
+  "clip_id": "9a9df67e47d3",
+  "text_asr": "Let me know when you're ready for me to hit a big hard up",
+  "duration": 5.304,
+  "duration_after_vad": 3.648,
+  "segments": [
+    {
+      "start": 1.62,
+      "end": 4.82,
+      "text": " Let me know when you're ready for me to hit a big hard up",
+      "avg_logprob": -0.3124010248316659,
+      "no_speech_prob": 0.06617584824562073,
+      "compression_ratio": 0.9193548387096774,
+      "words": [
+        {
+          "word": " Let",
+          "start": 1.62,
+          "end": 2.12,
+          "probability": 0.6890527009963989
+        },
+        {
+          "word": " me",
+          "start": 2.12,
+          "end": 2.26,
+          "probability": 0.9971796274185181
+        },
+        {
+          "word": " know",
+          "start": 2.26,
+          "end": 2.38,
+          "probability": 0.9970917701721191
+        },
+        {
+          "word": " when",
+          "start": 2.38,
+          "end": 2.56,
+          "probability": 0.9822736382484436
+        },
+        {
+          "word": " you're",
+          "start": 2.56,
+          "end": 2.8,
+          "probability": 0.9017713665962219
+        },
+        {
+          "word": " ready",
+          "start": 2.8,
+          "end": 2.96,
+          "probability": 0.994918167591095
+        },
+        {
+          "word": " for",
+          "start": 2.96,
+          "end": 3.18,
+          "probability": 0.9218682050704956
+        },
+        {
+          "word": " me",
+          "start": 3.18,
+          "end": 3.32,
+          "probability": 0.9896369576454163
+        },
+        {
+          "word": " to",
+          "start": 3.32,
+          "end": 3.66,
+          "probability": 0.8741403222084045
+        },
+        {
+          "word": " hit",
+          "start": 3.66,
+          "end": 3.92,
+          "probability": 0.7543423175811768
+        },
+        {
+          "word": " a",
+          "start": 3.92,
+          "end": 4.0,
+          "probability": 0.3122726380825043
+        },
+        {
+          "word": " big",
+          "start": 4.0,
+          "end": 4.16,
+          "probability": 0.3421107530593872
+        },
+        {
+          "word": " hard",
+          "start": 4.16,
+          "end": 4.56,
+          "probability": 0.32812032103538513
+        },
+        {
+          "word": " up",
+          "start": 4.56,
+          "end": 4.82,
+          "probability": 0.7137395739555359
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.299
+}

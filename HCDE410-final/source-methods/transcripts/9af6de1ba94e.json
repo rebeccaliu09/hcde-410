@@ -1,0 +1,121 @@
+{
+  "clip_id": "9af6de1ba94e",
+  "text_asr": "Quite consistent, but I can't keep up with the reason This is the place so",
+  "duration": 8.64,
+  "duration_after_vad": 7.648,
+  "segments": [
+    {
+      "start": 0.94,
+      "end": 3.8,
+      "text": " Quite consistent, but I can't keep up with the reason",
+      "avg_logprob": -0.3297850638628006,
+      "no_speech_prob": 0.06095242127776146,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " Quite",
+          "start": 0.94,
+          "end": 1.44,
+          "probability": 0.8432842493057251
+        },
+        {
+          "word": " consistent,",
+          "start": 1.44,
+          "end": 1.94,
+          "probability": 0.9705553650856018
+        },
+        {
+          "word": " but",
+          "start": 2.18,
+          "end": 2.32,
+          "probability": 0.994698166847229
+        },
+        {
+          "word": " I",
+          "start": 2.32,
+          "end": 2.74,
+          "probability": 0.7358030080795288
+        },
+        {
+          "word": " can't",
+          "start": 2.74,
+          "end": 3.0,
+          "probability": 0.9836271703243256
+        },
+        {
+          "word": " keep",
+          "start": 3.0,
+          "end": 3.12,
+          "probability": 0.9538556337356567
+        },
+        {
+          "word": " up",
+          "start": 3.12,
+          "end": 3.28,
+          "probability": 0.9859339594841003
+        },
+        {
+          "word": " with",
+          "start": 3.28,
+          "end": 3.48,
+          "probability": 0.9732599258422852
+        },
+        {
+          "word": " the",
+          "start": 3.48,
+          "end": 3.64,
+          "probability": 0.8658118844032288
+        },
+        {
+          "word": " reason",
+          "start": 3.64,
+          "end": 3.8,
+          "probability": 0.5306626558303833
+        }
+      ]
+    },
+    {
+      "start": 5.18,
+      "end": 6.88,
+      "text": " This is the place so",
+      "avg_logprob": -0.3297850638628006,
+      "no_speech_prob": 0.06095242127776146,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " This",
+          "start": 5.18,
+          "end": 5.68,
+          "probability": 0.07126123458147049
+        },
+        {
+          "word": " is",
+          "start": 5.68,
+          "end": 6.18,
+          "probability": 0.9805921316146851
+        },
+        {
+          "word": " the",
+          "start": 6.18,
+          "end": 6.3,
+          "probability": 0.9799110889434814
+        },
+        {
+          "word": " place",
+          "start": 6.3,
+          "end": 6.6,
+          "probability": 0.9433883428573608
+        },
+        {
+          "word": " so",
+          "start": 6.6,
+          "end": 6.88,
+          "probability": 0.4630804657936096
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.385
+}

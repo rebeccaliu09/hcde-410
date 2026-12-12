@@ -1,0 +1,315 @@
+{
+  "clip_id": "76d4d106f490",
+  "text_asr": "Yuki we need to find some pace, it's mainly under braking, let's do your best, I know it's difficult I know but this brake sucks! Offset 5, build it up under braking, you can do it Are you trying to crush me or what?",
+  "duration": 16.368,
+  "duration_after_vad": 13.856,
+  "segments": [
+    {
+      "start": 1.87,
+      "end": 6.39,
+      "text": " Yuki we need to find some pace, it's mainly under braking, let's do your best, I know it's difficult",
+      "avg_logprob": -0.2480295914870042,
+      "no_speech_prob": 0.08116830140352249,
+      "compression_ratio": 1.44,
+      "words": [
+        {
+          "word": " Yuki",
+          "start": 1.87,
+          "end": 2.43,
+          "probability": 0.6764174550771713
+        },
+        {
+          "word": " we",
+          "start": 2.43,
+          "end": 2.63,
+          "probability": 0.6084927320480347
+        },
+        {
+          "word": " need",
+          "start": 2.63,
+          "end": 2.75,
+          "probability": 0.9972755312919617
+        },
+        {
+          "word": " to",
+          "start": 2.75,
+          "end": 2.89,
+          "probability": 0.9956717491149902
+        },
+        {
+          "word": " find",
+          "start": 2.89,
+          "end": 3.11,
+          "probability": 0.9958822727203369
+        },
+        {
+          "word": " some",
+          "start": 3.11,
+          "end": 3.35,
+          "probability": 0.9947826266288757
+        },
+        {
+          "word": " pace,",
+          "start": 3.35,
+          "end": 3.59,
+          "probability": 0.41426363587379456
+        },
+        {
+          "word": " it's",
+          "start": 3.71,
+          "end": 3.85,
+          "probability": 0.7581792175769806
+        },
+        {
+          "word": " mainly",
+          "start": 3.85,
+          "end": 4.07,
+          "probability": 0.9903857707977295
+        },
+        {
+          "word": " under",
+          "start": 4.07,
+          "end": 4.35,
+          "probability": 0.983991801738739
+        },
+        {
+          "word": " braking,",
+          "start": 4.35,
+          "end": 4.59,
+          "probability": 0.5423984527587891
+        },
+        {
+          "word": " let's",
+          "start": 4.93,
+          "end": 5.27,
+          "probability": 0.947989284992218
+        },
+        {
+          "word": " do",
+          "start": 5.27,
+          "end": 5.35,
+          "probability": 0.995448887348175
+        },
+        {
+          "word": " your",
+          "start": 5.35,
+          "end": 5.47,
+          "probability": 0.9734800457954407
+        },
+        {
+          "word": " best,",
+          "start": 5.47,
+          "end": 5.71,
+          "probability": 0.998336136341095
+        },
+        {
+          "word": " I",
+          "start": 5.87,
+          "end": 5.87,
+          "probability": 0.8039593696594238
+        },
+        {
+          "word": " know",
+          "start": 5.87,
+          "end": 5.95,
+          "probability": 0.9959707856178284
+        },
+        {
+          "word": " it's",
+          "start": 5.95,
+          "end": 6.39,
+          "probability": 0.9600858986377716
+        },
+        {
+          "word": " difficult",
+          "start": 6.39,
+          "end": 6.39,
+          "probability": 0.9845022559165955
+        }
+      ]
+    },
+    {
+      "start": 7.01,
+      "end": 8.71,
+      "text": " I know but this brake sucks!",
+      "avg_logprob": -0.2480295914870042,
+      "no_speech_prob": 0.08116830140352249,
+      "compression_ratio": 1.44,
+      "words": [
+        {
+          "word": " I",
+          "start": 7.01,
+          "end": 7.45,
+          "probability": 0.4070228040218353
+        },
+        {
+          "word": " know",
+          "start": 7.45,
+          "end": 7.59,
+          "probability": 0.8772243857383728
+        },
+        {
+          "word": " but",
+          "start": 7.59,
+          "end": 7.75,
+          "probability": 0.6621928215026855
+        },
+        {
+          "word": " this",
+          "start": 7.75,
+          "end": 7.95,
+          "probability": 0.9810526967048645
+        },
+        {
+          "word": " brake",
+          "start": 7.95,
+          "end": 8.15,
+          "probability": 0.8728166222572327
+        },
+        {
+          "word": " sucks!",
+          "start": 8.15,
+          "end": 8.71,
+          "probability": 0.9769049882888794
+        }
+      ]
+    },
+    {
+      "start": 9.59,
+      "end": 13.23,
+      "text": " Offset 5, build it up under braking, you can do it",
+      "avg_logprob": -0.2480295914870042,
+      "no_speech_prob": 0.08116830140352249,
+      "compression_ratio": 1.44,
+      "words": [
+        {
+          "word": " Offset",
+          "start": 9.59,
+          "end": 9.83,
+          "probability": 0.942284107208252
+        },
+        {
+          "word": " 5,",
+          "start": 9.83,
+          "end": 10.31,
+          "probability": 0.5898096561431885
+        },
+        {
+          "word": " build",
+          "start": 10.69,
+          "end": 10.95,
+          "probability": 0.916479766368866
+        },
+        {
+          "word": " it",
+          "start": 10.95,
+          "end": 11.09,
+          "probability": 0.9876905679702759
+        },
+        {
+          "word": " up",
+          "start": 11.09,
+          "end": 11.23,
+          "probability": 0.9823526740074158
+        },
+        {
+          "word": " under",
+          "start": 11.23,
+          "end": 11.73,
+          "probability": 0.6241453886032104
+        },
+        {
+          "word": " braking,",
+          "start": 11.73,
+          "end": 12.05,
+          "probability": 0.9915831685066223
+        },
+        {
+          "word": " you",
+          "start": 12.17,
+          "end": 12.47,
+          "probability": 0.9948862195014954
+        },
+        {
+          "word": " can",
+          "start": 12.47,
+          "end": 12.59,
+          "probability": 0.9993064403533936
+        },
+        {
+          "word": " do",
+          "start": 12.59,
+          "end": 12.73,
+          "probability": 0.9944435954093933
+        },
+        {
+          "word": " it",
+          "start": 12.73,
+          "end": 13.23,
+          "probability": 0.999242901802063
+        }
+      ]
+    },
+    {
+      "start": 13.3,
+      "end": 15.2,
+      "text": " Are you trying to crush me or what?",
+      "avg_logprob": -0.2480295914870042,
+      "no_speech_prob": 0.08116830140352249,
+      "compression_ratio": 1.44,
+      "words": [
+        {
+          "word": " Are",
+          "start": 13.3,
+          "end": 14.02,
+          "probability": 0.44353899359703064
+        },
+        {
+          "word": " you",
+          "start": 14.02,
+          "end": 14.1,
+          "probability": 0.9933678507804871
+        },
+        {
+          "word": " trying",
+          "start": 14.1,
+          "end": 14.3,
+          "probability": 0.9875625371932983
+        },
+        {
+          "word": " to",
+          "start": 14.3,
+          "end": 14.44,
+          "probability": 0.9972659349441528
+        },
+        {
+          "word": " crush",
+          "start": 14.44,
+          "end": 14.66,
+          "probability": 0.8187400698661804
+        },
+        {
+          "word": " me",
+          "start": 14.66,
+          "end": 14.9,
+          "probability": 0.9990195035934448
+        },
+        {
+          "word": " or",
+          "start": 14.9,
+          "end": 15.0,
+          "probability": 0.7481659054756165
+        },
+        {
+          "word": " what?",
+          "start": 15.0,
+          "end": 15.2,
+          "probability": 0.9535803198814392
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 2.291
+}

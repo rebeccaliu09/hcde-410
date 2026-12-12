@@ -1,0 +1,157 @@
+{
+  "clip_id": "0737b27e9a51",
+  "text_asr": "Did you have some contact, Fernando? Negative. Yep. Everything's looking okay here, Fernando. Everything looking okay?",
+  "duration": 9.456,
+  "duration_after_vad": 7.008,
+  "segments": [
+    {
+      "start": 1.87,
+      "end": 3.23,
+      "text": " Did you have some contact, Fernando?",
+      "avg_logprob": -0.3463112456457956,
+      "no_speech_prob": 0.09299468249082565,
+      "compression_ratio": 1.2688172043010753,
+      "words": [
+        {
+          "word": " Did",
+          "start": 1.87,
+          "end": 2.27,
+          "probability": 0.5509098172187805
+        },
+        {
+          "word": " you",
+          "start": 2.27,
+          "end": 2.37,
+          "probability": 0.9956984519958496
+        },
+        {
+          "word": " have",
+          "start": 2.37,
+          "end": 2.47,
+          "probability": 0.9936476349830627
+        },
+        {
+          "word": " some",
+          "start": 2.47,
+          "end": 2.65,
+          "probability": 0.9933967590332031
+        },
+        {
+          "word": " contact,",
+          "start": 2.65,
+          "end": 3.07,
+          "probability": 0.9813994765281677
+        },
+        {
+          "word": " Fernando?",
+          "start": 3.23,
+          "end": 3.23,
+          "probability": 0.7600655555725098
+        }
+      ]
+    },
+    {
+      "start": 4.61,
+      "end": 4.83,
+      "text": " Negative.",
+      "avg_logprob": -0.3463112456457956,
+      "no_speech_prob": 0.09299468249082565,
+      "compression_ratio": 1.2688172043010753,
+      "words": [
+        {
+          "word": " Negative.",
+          "start": 4.61,
+          "end": 4.83,
+          "probability": 0.8207116723060608
+        }
+      ]
+    },
+    {
+      "start": 5.67,
+      "end": 6.03,
+      "text": " Yep.",
+      "avg_logprob": -0.3463112456457956,
+      "no_speech_prob": 0.09299468249082565,
+      "compression_ratio": 1.2688172043010753,
+      "words": [
+        {
+          "word": " Yep.",
+          "start": 5.67,
+          "end": 6.03,
+          "probability": 0.31871703267097473
+        }
+      ]
+    },
+    {
+      "start": 6.77,
+      "end": 7.75,
+      "text": " Everything's looking okay here, Fernando.",
+      "avg_logprob": -0.3463112456457956,
+      "no_speech_prob": 0.09299468249082565,
+      "compression_ratio": 1.2688172043010753,
+      "words": [
+        {
+          "word": " Everything's",
+          "start": 6.77,
+          "end": 6.91,
+          "probability": 0.924410492181778
+        },
+        {
+          "word": " looking",
+          "start": 6.91,
+          "end": 7.09,
+          "probability": 0.9788205027580261
+        },
+        {
+          "word": " okay",
+          "start": 7.09,
+          "end": 7.35,
+          "probability": 0.6313055753707886
+        },
+        {
+          "word": " here,",
+          "start": 7.35,
+          "end": 7.57,
+          "probability": 0.9881793260574341
+        },
+        {
+          "word": " Fernando.",
+          "start": 7.71,
+          "end": 7.75,
+          "probability": 0.9958394765853882
+        }
+      ]
+    },
+    {
+      "start": 7.93,
+      "end": 8.49,
+      "text": " Everything looking okay?",
+      "avg_logprob": -0.3463112456457956,
+      "no_speech_prob": 0.09299468249082565,
+      "compression_ratio": 1.2688172043010753,
+      "words": [
+        {
+          "word": " Everything",
+          "start": 7.93,
+          "end": 8.07,
+          "probability": 0.9589279890060425
+        },
+        {
+          "word": " looking",
+          "start": 8.07,
+          "end": 8.23,
+          "probability": 0.8226571679115295
+        },
+        {
+          "word": " okay?",
+          "start": 8.23,
+          "end": 8.49,
+          "probability": 0.9798049330711365
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.854
+}

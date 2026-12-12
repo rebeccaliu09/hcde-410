@@ -1,0 +1,105 @@
+{
+  "clip_id": "54b17ecd0607",
+  "text_asr": "A lot of understeer creeping in, all speeds, but also traction getting very poor",
+  "duration": 9.792,
+  "duration_after_vad": 6.848,
+  "segments": [
+    {
+      "start": 1.62,
+      "end": 9.06,
+      "text": " A lot of understeer creeping in, all speeds, but also traction getting very poor",
+      "avg_logprob": -0.4785324845995222,
+      "no_speech_prob": 0.15103942155838013,
+      "compression_ratio": 1.0666666666666667,
+      "words": [
+        {
+          "word": " A",
+          "start": 1.62,
+          "end": 2.14,
+          "probability": 0.4197823405265808
+        },
+        {
+          "word": " lot",
+          "start": 2.14,
+          "end": 2.26,
+          "probability": 0.9963891506195068
+        },
+        {
+          "word": " of",
+          "start": 2.26,
+          "end": 2.58,
+          "probability": 0.9960504174232483
+        },
+        {
+          "word": " understeer",
+          "start": 2.58,
+          "end": 3.42,
+          "probability": 0.749276340007782
+        },
+        {
+          "word": " creeping",
+          "start": 3.42,
+          "end": 3.64,
+          "probability": 0.9248085021972656
+        },
+        {
+          "word": " in,",
+          "start": 3.64,
+          "end": 4.2,
+          "probability": 0.9775955677032471
+        },
+        {
+          "word": " all",
+          "start": 6.02,
+          "end": 6.06,
+          "probability": 0.35464221239089966
+        },
+        {
+          "word": " speeds,",
+          "start": 6.06,
+          "end": 6.4,
+          "probability": 0.8861783742904663
+        },
+        {
+          "word": " but",
+          "start": 6.76,
+          "end": 6.8,
+          "probability": 0.9709606766700745
+        },
+        {
+          "word": " also",
+          "start": 6.8,
+          "end": 7.1,
+          "probability": 0.9912545680999756
+        },
+        {
+          "word": " traction",
+          "start": 7.1,
+          "end": 7.6,
+          "probability": 0.5935705900192261
+        },
+        {
+          "word": " getting",
+          "start": 7.6,
+          "end": 8.6,
+          "probability": 0.4864213168621063
+        },
+        {
+          "word": " very",
+          "start": 8.6,
+          "end": 8.82,
+          "probability": 0.9849467277526855
+        },
+        {
+          "word": " poor",
+          "start": 8.82,
+          "end": 9.06,
+          "probability": 0.9964838027954102
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.374
+}

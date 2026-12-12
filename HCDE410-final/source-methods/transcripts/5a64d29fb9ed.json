@@ -1,0 +1,51 @@
+{
+  "clip_id": "5a64d29fb9ed",
+  "text_asr": "Sanod is struggling on brakes.",
+  "duration": 3.384,
+  "duration_after_vad": 1.864,
+  "segments": [
+    {
+      "start": 1.52,
+      "end": 2.98,
+      "text": " Sanod is struggling on brakes.",
+      "avg_logprob": -0.6042534649372101,
+      "no_speech_prob": 0.022808333858847618,
+      "compression_ratio": 0.7894736842105263,
+      "words": [
+        {
+          "word": " Sanod",
+          "start": 1.52,
+          "end": 2.18,
+          "probability": 0.3330121114850044
+        },
+        {
+          "word": " is",
+          "start": 2.18,
+          "end": 2.32,
+          "probability": 0.8747965693473816
+        },
+        {
+          "word": " struggling",
+          "start": 2.32,
+          "end": 2.56,
+          "probability": 0.9831532835960388
+        },
+        {
+          "word": " on",
+          "start": 2.56,
+          "end": 2.76,
+          "probability": 0.9895659685134888
+        },
+        {
+          "word": " brakes.",
+          "start": 2.76,
+          "end": 2.98,
+          "probability": 0.8713240623474121
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.105
+}
