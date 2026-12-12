@@ -1,0 +1,16 @@
+{
+  "original_source_name": "f1_team_radio_2023_2024.csv",
+  "original_source_sha256": "4d93e3d40ff66c36d258dae19da4dde5eb1a00d4453dada07a455082c6a6398e",
+  "source_rows_all_sessions": 5364,
+  "source_rows_monaco_session": 195,
+  "session_key": 9094,
+  "in_race_clips": 159,
+  "source_subset_note": "The bundled 195 records are an unchanged-row subset of the uploaded CSV. The full original file remains in the parent project.",
+  "timing_url": "https://api.openf1.org/v1/race_control?session_key=9094",
+  "race_control_sha256": "df28785249dae893a6489bf0a620a5550e2623335117fbba8527f45e5da03f9d",
+  "transcription_status": "Automatic draft, zero human-approved clips at export",
+  "transcript_model": "small.en",
+  "counting_rules": "cleaning_rules.json",
+  "downloaded_audio_files": 159,
+  "downloaded_audio_bytes": 17374464
+}
