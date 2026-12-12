@@ -1,0 +1,150 @@
+clip_id,content_labels,coding_note,coding_status,audio_review_status
+67344d1c3a72,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+460036d57742,strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+a88c1c152ef5,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+46135d304c79,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ad9e11155b2d,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+4d64b34359c9,strategy;traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+1b772fad6e26,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+e1ed45681a33,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+1b838da3a1ce,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+133068e8ccda,car_state,ASR appears to contain a tyre-term error; label uses the complete car-care/turn context. Needs listening.,draft,not_reviewed
+9a9df67e47d3,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+65d1ff0a3314,car_state,Fragmented ASR; rear/front component discussion is identifiable but details need listening.,draft,not_reviewed
+d28cb76824ff,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+34dd480f8511,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+b395c17cf253,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ff946da58123,car_state;strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+cd03d54b022e,car_state;rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+fb97cc282acf,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+8812a26ea6c9,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+cdf15a307e75,rules_incidents,Debris is explicit; the rest of the request is unclear.,draft,not_reviewed
+e4cdc81c7be8,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+c541d72feac8,rules_incidents,"Debris is explicit; likely overlapping content with another clip, not deduplicated by transcript.",draft,not_reviewed
+ede3bfdcbb7a,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+b76412c7c920,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+0737b27e9a51,car_state;rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+de2a5f777798,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2f2c73924435,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2675387fe8e6,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+556cdd14f781,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ca16ab1c9868,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ccbe986f94bb,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+a47326f48c56,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+94687c7fc820,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ce9e0cae7e1a,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f4c873f7a47f,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+075b4d9c1214,traffic,"Blocking is explicit, but the other driver name is misrecognized.",draft,not_reviewed
+69f48e9a1129,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+c86f4ca52341,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+5f7e909b6ddb,car_state;traffic,Vehicle mode and a gap to another car are explicit; possible pit-reference is too unclear to label strategy.,draft,not_reviewed
+f22fb73e864f,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+3932d95a76ca,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+3d84d96346a6,strategy;traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+bde63edb0d0e,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f2529b044a8b,car_state,"Wing condition is explicit, while the name is likely misrecognized.",draft,not_reviewed
+cad533389baf,car_state,Brake and caliper context is explicit; some wording is uncertain.,draft,not_reviewed
+30219935501c,car_state;traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ac970983166f,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f7b628751e94,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+6ca288386a44,car_state;weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+e7b99a755980,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+8d37aaa1f0d7,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+df675ceed5e3,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+4b0294750354,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+673234499dcb,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+5fd7887fae89,strategy;traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+e4e045646e86,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ef42ea272c76,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+726352230606,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+a54d57ffcaa6,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+d64030906c1c,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+371ceb6ab3c8,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+54b17ecd0607,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+d7d27019c003,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+a4673e3b6103,car_state;rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+b5ac9a098fe1,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+bdda4ade63d2,traffic;rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+71f65e452e63,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+6396fb382ddb,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+4547258a555d,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ab80e947d512,strategy;traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2d9d535b795f,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+a6a5fbc766f1,car_state,Damage is explicit but ASR has a low-model-log-probability flag.,draft,not_reviewed
+f5e6d0928869,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+a2d1fe70d00a,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f396cdb20c4d,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+48ed0ef1d508,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+3608d287ac77,traffic,"Numbers compare another car with own performance; key ASR words are distorted, requiring listening.",draft,not_reviewed
+2b177a287c40,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+dec44682b18d,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f9b4a7393313,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+bf912c495979,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+1c81bf9b86d0,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+85e4edd23393,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+76ca5ce86323,strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+9bc07aedb302,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+543d862c455a,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+33544f330304,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+99520f3acdd9,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+1eec80b18f82,car_state,"Grained is explicit, but a complete tyre-state interpretation still needs audio.",draft,not_reviewed
+62e9e4df27e6,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2b0f8982811c,strategy;traffic;rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+01fc1adca2df,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+9af6de1ba94e,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ac89b5974d75,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+e7ffff33f14d,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+6a243a312c0f,strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+96ccb9a83886,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2d7e8cf1559b,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+bca76d77491b,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+424e8a71574c,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+950f2e4dcb0d,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+eb51de556609,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+998781cd4ce3,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+8c008b60e4fb,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+61420f6f3d89,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+54ab95824c93,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+34e0f235f93c,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+b6ae4412da31,traffic,Car-order information is explicit; weather wording is too ambiguous to label.,draft,not_reviewed
+77bcccd81498,strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+13fb5e802bcd,car_state;weather,Tyre problem and contrast with a dry part of track are explicit; ASR has several distorted phrases.,draft,not_reviewed
+d5d0ea16547b,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+0a6c010e7d89,strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f94d9e3488e6,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+117e8eb71a32,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+d4abd0184a0e,strategy;traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+e8ca4d42d723,strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+0ddfb69f514f,strategy,Extremes is interpreted as a tyre-choice term in a radio call; verify interpretation by listening.,draft,not_reviewed
+3d381ac56262,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+babd89c22b59,car_state;traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2ee2989738ca,weather;strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+92954c6aa7b3,weather;strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+a83d08413248,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+adcdca570429,strategy;traffic,Inter/right tyre and a competitor lap-time update appear in the same clip; verify ASR.,draft,not_reviewed
+5fdc7d348779,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+7c9e97fa1812,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+76adc365c00f,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+211fef43052e,traffic,"Position coordination is identifiable, but much of the wording is distorted.",draft,not_reviewed
+68b3e8cd3ab5,weather,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+0e9698add809,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+09b6c95330b7,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+137e5e59fca3,traffic,Lewis catching up is explicit; the other name/phrase is unclear.,draft,not_reviewed
+c7eab4985f0a,car_state;traffic,A setting instruction and a position/pace update are both explicit.,draft,not_reviewed
+416dd048dc3d,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+76d4d106f490,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+1c5b89316ff6,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+ccc1c94fc635,rules_incidents,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f8144f6d2b66,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+3493ee7d0db2,traffic,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+3d42bdc5c4fc,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+1ecc6a62ead7,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+5a64d29fb9ed,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+f747212ee834,strategy,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+4f820c0aada1,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+19321d25bd1c,car_state;traffic,A setting code and a relative-pace comment both appear; verify recognition.,draft,not_reviewed
+b7a6ba85d98d,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2f5f4501455a,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+e0bc43c9e321,other,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+885be0643a75,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
+2b9828265e93,car_state,Needs source-audio review before this draft label is treated as verified.,draft,not_reviewed
