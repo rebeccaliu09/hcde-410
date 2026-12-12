@@ -1,0 +1,181 @@
+{
+  "clip_id": "a54d57ffcaa6",
+  "text_asr": "Tell me when you want maximum phase Yeah, we'll do keep what you're doing for now. Please priority again frustrated behind him. Keep it up",
+  "duration": 10.608,
+  "duration_after_vad": 7.264,
+  "segments": [
+    {
+      "start": 2.93,
+      "end": 4.69,
+      "text": " Tell me when you want maximum phase",
+      "avg_logprob": -0.37188907010214667,
+      "no_speech_prob": 0.15490208566188812,
+      "compression_ratio": 1.1896551724137931,
+      "words": [
+        {
+          "word": " Tell",
+          "start": 2.93,
+          "end": 3.41,
+          "probability": 0.18125194311141968
+        },
+        {
+          "word": " me",
+          "start": 3.41,
+          "end": 3.53,
+          "probability": 0.9956828355789185
+        },
+        {
+          "word": " when",
+          "start": 3.53,
+          "end": 3.67,
+          "probability": 0.6370136141777039
+        },
+        {
+          "word": " you",
+          "start": 3.67,
+          "end": 3.79,
+          "probability": 0.98739093542099
+        },
+        {
+          "word": " want",
+          "start": 3.79,
+          "end": 3.93,
+          "probability": 0.9684841632843018
+        },
+        {
+          "word": " maximum",
+          "start": 3.93,
+          "end": 4.29,
+          "probability": 0.5876808166503906
+        },
+        {
+          "word": " phase",
+          "start": 4.29,
+          "end": 4.69,
+          "probability": 0.4570397436618805
+        }
+      ]
+    },
+    {
+      "start": 5.35,
+      "end": 9.61,
+      "text": " Yeah, we'll do keep what you're doing for now. Please priority again frustrated behind him. Keep it up",
+      "avg_logprob": -0.37188907010214667,
+      "no_speech_prob": 0.15490208566188812,
+      "compression_ratio": 1.1896551724137931,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 5.35,
+          "end": 5.71,
+          "probability": 0.15977373719215393
+        },
+        {
+          "word": " we'll",
+          "start": 5.79,
+          "end": 5.91,
+          "probability": 0.7548113465309143
+        },
+        {
+          "word": " do",
+          "start": 5.91,
+          "end": 6.09,
+          "probability": 0.963769793510437
+        },
+        {
+          "word": " keep",
+          "start": 6.09,
+          "end": 6.31,
+          "probability": 0.866707444190979
+        },
+        {
+          "word": " what",
+          "start": 6.31,
+          "end": 6.51,
+          "probability": 0.9881961941719055
+        },
+        {
+          "word": " you're",
+          "start": 6.51,
+          "end": 6.65,
+          "probability": 0.9937089085578918
+        },
+        {
+          "word": " doing",
+          "start": 6.65,
+          "end": 6.75,
+          "probability": 0.9993082284927368
+        },
+        {
+          "word": " for",
+          "start": 6.75,
+          "end": 6.95,
+          "probability": 0.972981870174408
+        },
+        {
+          "word": " now.",
+          "start": 6.95,
+          "end": 7.13,
+          "probability": 0.9986227750778198
+        },
+        {
+          "word": " Please",
+          "start": 7.13,
+          "end": 7.39,
+          "probability": 0.9898411631584167
+        },
+        {
+          "word": " priority",
+          "start": 7.39,
+          "end": 7.87,
+          "probability": 0.2718294560909271
+        },
+        {
+          "word": " again",
+          "start": 7.87,
+          "end": 8.13,
+          "probability": 0.923226535320282
+        },
+        {
+          "word": " frustrated",
+          "start": 8.13,
+          "end": 8.55,
+          "probability": 0.9678717255592346
+        },
+        {
+          "word": " behind",
+          "start": 8.55,
+          "end": 8.95,
+          "probability": 0.9985098242759705
+        },
+        {
+          "word": " him.",
+          "start": 8.95,
+          "end": 9.11,
+          "probability": 0.3488158881664276
+        },
+        {
+          "word": " Keep",
+          "start": 9.13,
+          "end": 9.27,
+          "probability": 0.8693601489067078
+        },
+        {
+          "word": " it",
+          "start": 9.27,
+          "end": 9.35,
+          "probability": 0.8364483714103699
+        },
+        {
+          "word": " up",
+          "start": 9.35,
+          "end": 9.61,
+          "probability": 0.9966462254524231
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.582
+}

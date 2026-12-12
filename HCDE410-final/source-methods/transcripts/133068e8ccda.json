@@ -1,0 +1,153 @@
+{
+  "clip_id": "133068e8ccda",
+  "text_asr": "I think we can look after the retires a bit more in exit turn 11. It's the worst place exit turn 11",
+  "duration": 8.04,
+  "duration_after_vad": 5.92,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 6.44,
+      "text": " I think we can look after the retires a bit more in exit turn 11. It's the worst place exit turn 11",
+      "avg_logprob": -0.2500045065368925,
+      "no_speech_prob": 0.020776420831680298,
+      "compression_ratio": 1.1927710843373494,
+      "words": [
+        {
+          "word": " I",
+          "start": 1.2,
+          "end": 1.68,
+          "probability": 0.8119022250175476
+        },
+        {
+          "word": " think",
+          "start": 1.68,
+          "end": 1.8,
+          "probability": 0.9798555374145508
+        },
+        {
+          "word": " we",
+          "start": 1.8,
+          "end": 1.92,
+          "probability": 0.9829757809638977
+        },
+        {
+          "word": " can",
+          "start": 1.92,
+          "end": 2.08,
+          "probability": 0.9909307360649109
+        },
+        {
+          "word": " look",
+          "start": 2.08,
+          "end": 2.38,
+          "probability": 0.985180139541626
+        },
+        {
+          "word": " after",
+          "start": 2.38,
+          "end": 2.6,
+          "probability": 0.9713956117630005
+        },
+        {
+          "word": " the",
+          "start": 2.6,
+          "end": 2.78,
+          "probability": 0.9777952432632446
+        },
+        {
+          "word": " retires",
+          "start": 2.78,
+          "end": 3.08,
+          "probability": 0.8181823194026947
+        },
+        {
+          "word": " a",
+          "start": 3.08,
+          "end": 3.28,
+          "probability": 0.9769243597984314
+        },
+        {
+          "word": " bit",
+          "start": 3.28,
+          "end": 3.4,
+          "probability": 0.9925705790519714
+        },
+        {
+          "word": " more",
+          "start": 3.4,
+          "end": 3.66,
+          "probability": 0.9948768019676208
+        },
+        {
+          "word": " in",
+          "start": 3.66,
+          "end": 3.9,
+          "probability": 0.7703953981399536
+        },
+        {
+          "word": " exit",
+          "start": 3.9,
+          "end": 4.22,
+          "probability": 0.647156298160553
+        },
+        {
+          "word": " turn",
+          "start": 4.22,
+          "end": 4.42,
+          "probability": 0.18553732335567474
+        },
+        {
+          "word": " 11.",
+          "start": 4.42,
+          "end": 4.6,
+          "probability": 0.9291673302650452
+        },
+        {
+          "word": " It's",
+          "start": 4.8,
+          "end": 4.96,
+          "probability": 0.9695668518543243
+        },
+        {
+          "word": " the",
+          "start": 4.96,
+          "end": 5.04,
+          "probability": 0.7718446254730225
+        },
+        {
+          "word": " worst",
+          "start": 5.04,
+          "end": 5.22,
+          "probability": 0.9895474910736084
+        },
+        {
+          "word": " place",
+          "start": 5.22,
+          "end": 5.54,
+          "probability": 0.9975765347480774
+        },
+        {
+          "word": " exit",
+          "start": 5.54,
+          "end": 5.96,
+          "probability": 0.2169993370771408
+        },
+        {
+          "word": " turn",
+          "start": 5.96,
+          "end": 6.22,
+          "probability": 0.9107298851013184
+        },
+        {
+          "word": " 11",
+          "start": 6.22,
+          "end": 6.44,
+          "probability": 0.9944408535957336
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.559
+}

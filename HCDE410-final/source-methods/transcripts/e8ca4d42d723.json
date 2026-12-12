@@ -1,0 +1,99 @@
+{
+  "clip_id": "e8ca4d42d723",
+  "text_asr": "We're gonna box for full wets Kev we're gonna box for full wets",
+  "duration": 5.016,
+  "duration_after_vad": 3.776,
+  "segments": [
+    {
+      "start": 1.07,
+      "end": 4.31,
+      "text": " We're gonna box for full wets Kev we're gonna box for full wets",
+      "avg_logprob": -0.35894506722688674,
+      "no_speech_prob": 0.029871270060539246,
+      "compression_ratio": 1.4,
+      "words": [
+        {
+          "word": " We're",
+          "start": 1.07,
+          "end": 1.63,
+          "probability": 0.7857023477554321
+        },
+        {
+          "word": " gonna",
+          "start": 1.63,
+          "end": 1.69,
+          "probability": 0.4300798773765564
+        },
+        {
+          "word": " box",
+          "start": 1.69,
+          "end": 2.05,
+          "probability": 0.9777665138244629
+        },
+        {
+          "word": " for",
+          "start": 2.05,
+          "end": 2.31,
+          "probability": 0.9643986821174622
+        },
+        {
+          "word": " full",
+          "start": 2.31,
+          "end": 2.55,
+          "probability": 0.9343065619468689
+        },
+        {
+          "word": " wets",
+          "start": 2.55,
+          "end": 2.85,
+          "probability": 0.6251518875360489
+        },
+        {
+          "word": " Kev",
+          "start": 2.85,
+          "end": 3.03,
+          "probability": 0.3497779965400696
+        },
+        {
+          "word": " we're",
+          "start": 3.03,
+          "end": 3.23,
+          "probability": 0.6350957453250885
+        },
+        {
+          "word": " gonna",
+          "start": 3.23,
+          "end": 3.29,
+          "probability": 0.8858003616333008
+        },
+        {
+          "word": " box",
+          "start": 3.29,
+          "end": 3.57,
+          "probability": 0.9913514852523804
+        },
+        {
+          "word": " for",
+          "start": 3.57,
+          "end": 3.75,
+          "probability": 0.9048954844474792
+        },
+        {
+          "word": " full",
+          "start": 3.75,
+          "end": 3.97,
+          "probability": 0.9807580709457397
+        },
+        {
+          "word": " wets",
+          "start": 3.97,
+          "end": 4.31,
+          "probability": 0.9369564950466156
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.348
+}

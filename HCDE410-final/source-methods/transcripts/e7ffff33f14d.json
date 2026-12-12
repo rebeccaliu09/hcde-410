@@ -1,0 +1,111 @@
+{
+  "clip_id": "e7ffff33f14d",
+  "text_asr": "All okay, with the safety guard, no one else? All okay, all okay.",
+  "duration": 5.736,
+  "duration_after_vad": 4.408,
+  "segments": [
+    {
+      "start": 1.33,
+      "end": 4.81,
+      "text": " All okay, with the safety guard, no one else?",
+      "avg_logprob": -0.809624195098877,
+      "no_speech_prob": 0.3101068139076233,
+      "compression_ratio": 1.0833333333333333,
+      "words": [
+        {
+          "word": " All",
+          "start": 1.33,
+          "end": 1.81,
+          "probability": 0.42242327332496643
+        },
+        {
+          "word": " okay,",
+          "start": 1.81,
+          "end": 2.05,
+          "probability": 0.5264207124710083
+        },
+        {
+          "word": " with",
+          "start": 2.23,
+          "end": 2.25,
+          "probability": 0.5761443376541138
+        },
+        {
+          "word": " the",
+          "start": 2.25,
+          "end": 2.73,
+          "probability": 0.4367417097091675
+        },
+        {
+          "word": " safety",
+          "start": 2.73,
+          "end": 3.71,
+          "probability": 0.09395488351583481
+        },
+        {
+          "word": " guard,",
+          "start": 3.71,
+          "end": 3.93,
+          "probability": 0.18717734515666962
+        },
+        {
+          "word": " no",
+          "start": 4.01,
+          "end": 4.41,
+          "probability": 0.4096440076828003
+        },
+        {
+          "word": " one",
+          "start": 4.41,
+          "end": 4.59,
+          "probability": 0.9402356743812561
+        },
+        {
+          "word": " else?",
+          "start": 4.59,
+          "end": 4.81,
+          "probability": 0.987054705619812
+        }
+      ]
+    },
+    {
+      "start": 4.93,
+      "end": 5.71,
+      "text": " All okay, all okay.",
+      "avg_logprob": -0.809624195098877,
+      "no_speech_prob": 0.3101068139076233,
+      "compression_ratio": 1.0833333333333333,
+      "words": [
+        {
+          "word": " All",
+          "start": 4.93,
+          "end": 4.99,
+          "probability": 0.8056049346923828
+        },
+        {
+          "word": " okay,",
+          "start": 4.99,
+          "end": 5.27,
+          "probability": 0.9750854969024658
+        },
+        {
+          "word": " all",
+          "start": 5.35,
+          "end": 5.53,
+          "probability": 0.9585810303688049
+        },
+        {
+          "word": " okay.",
+          "start": 5.53,
+          "end": 5.71,
+          "probability": 0.9854119420051575
+        }
+      ]
+    }
+  ],
+  "review_flags": [
+    "low_model_log_probability"
+  ],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.392
+}

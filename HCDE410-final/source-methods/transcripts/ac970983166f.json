@@ -1,0 +1,45 @@
+{
+  "clip_id": "ac970983166f",
+  "text_asr": "How are your ties?",
+  "duration": 5.232,
+  "duration_after_vad": 1.504,
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 1.78,
+      "text": " How are your ties?",
+      "avg_logprob": -0.4442804455757141,
+      "no_speech_prob": 0.007122671697288752,
+      "compression_ratio": 0.6923076923076923,
+      "words": [
+        {
+          "word": " How",
+          "start": 0.88,
+          "end": 1.36,
+          "probability": 0.8841597437858582
+        },
+        {
+          "word": " are",
+          "start": 1.36,
+          "end": 1.44,
+          "probability": 0.9656397104263306
+        },
+        {
+          "word": " your",
+          "start": 1.44,
+          "end": 1.56,
+          "probability": 0.9750518202781677
+        },
+        {
+          "word": " ties?",
+          "start": 1.56,
+          "end": 1.78,
+          "probability": 0.5956718921661377
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.092
+}

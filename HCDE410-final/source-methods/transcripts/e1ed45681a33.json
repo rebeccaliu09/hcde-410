@@ -1,0 +1,75 @@
+{
+  "clip_id": "e1ed45681a33",
+  "text_asr": "No issues on brakes, Kev. No issues on brakes.",
+  "duration": 5.52,
+  "duration_after_vad": 2.88,
+  "segments": [
+    {
+      "start": 0.98,
+      "end": 3.3,
+      "text": " No issues on brakes, Kev. No issues on brakes.",
+      "avg_logprob": -0.3873230894406637,
+      "no_speech_prob": 0.04704112187027931,
+      "compression_ratio": 1.2105263157894737,
+      "words": [
+        {
+          "word": " No",
+          "start": 0.98,
+          "end": 1.44,
+          "probability": 0.7835728526115417
+        },
+        {
+          "word": " issues",
+          "start": 1.44,
+          "end": 1.68,
+          "probability": 0.9879980087280273
+        },
+        {
+          "word": " on",
+          "start": 1.68,
+          "end": 1.92,
+          "probability": 0.9578466415405273
+        },
+        {
+          "word": " brakes,",
+          "start": 1.92,
+          "end": 2.14,
+          "probability": 0.6403434872627258
+        },
+        {
+          "word": " Kev.",
+          "start": 2.34,
+          "end": 2.36,
+          "probability": 0.5664940476417542
+        },
+        {
+          "word": " No",
+          "start": 2.58,
+          "end": 2.64,
+          "probability": 0.9891698956489563
+        },
+        {
+          "word": " issues",
+          "start": 2.64,
+          "end": 2.84,
+          "probability": 0.998166561126709
+        },
+        {
+          "word": " on",
+          "start": 2.84,
+          "end": 3.06,
+          "probability": 0.9961269497871399
+        },
+        {
+          "word": " brakes.",
+          "start": 3.06,
+          "end": 3.3,
+          "probability": 0.978201150894165
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.227
+}

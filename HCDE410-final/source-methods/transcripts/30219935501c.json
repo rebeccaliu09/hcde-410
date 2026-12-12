@@ -1,0 +1,123 @@
+{
+  "clip_id": "30219935501c",
+  "text_asr": "For info, let's report in rear left graining on the heart and also lap time 7.9.",
+  "duration": 6.768,
+  "duration_after_vad": 6.016,
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 6.27,
+      "text": " For info, let's report in rear left graining on the heart and also lap time 7.9.",
+      "avg_logprob": -0.6525466346740723,
+      "no_speech_prob": 0.014875671826303005,
+      "compression_ratio": 1.0389610389610389,
+      "words": [
+        {
+          "word": " For",
+          "start": 0.75,
+          "end": 1.39,
+          "probability": 0.36170464754104614
+        },
+        {
+          "word": " info,",
+          "start": 1.39,
+          "end": 1.65,
+          "probability": 0.1731221079826355
+        },
+        {
+          "word": " let's",
+          "start": 1.87,
+          "end": 1.97,
+          "probability": 0.5231995210051537
+        },
+        {
+          "word": " report",
+          "start": 1.97,
+          "end": 2.35,
+          "probability": 0.9723683595657349
+        },
+        {
+          "word": " in",
+          "start": 2.35,
+          "end": 2.65,
+          "probability": 0.7631023526191711
+        },
+        {
+          "word": " rear",
+          "start": 2.65,
+          "end": 2.99,
+          "probability": 0.6479731798171997
+        },
+        {
+          "word": " left",
+          "start": 2.99,
+          "end": 3.37,
+          "probability": 0.8455824851989746
+        },
+        {
+          "word": " graining",
+          "start": 3.37,
+          "end": 3.91,
+          "probability": 0.6573043167591095
+        },
+        {
+          "word": " on",
+          "start": 3.91,
+          "end": 4.21,
+          "probability": 0.9539455771446228
+        },
+        {
+          "word": " the",
+          "start": 4.21,
+          "end": 4.35,
+          "probability": 0.9880281686782837
+        },
+        {
+          "word": " heart",
+          "start": 4.35,
+          "end": 4.55,
+          "probability": 0.21892023086547852
+        },
+        {
+          "word": " and",
+          "start": 4.55,
+          "end": 5.07,
+          "probability": 0.6578260660171509
+        },
+        {
+          "word": " also",
+          "start": 5.07,
+          "end": 5.25,
+          "probability": 0.8950631618499756
+        },
+        {
+          "word": " lap",
+          "start": 5.25,
+          "end": 5.51,
+          "probability": 0.5336609482765198
+        },
+        {
+          "word": " time",
+          "start": 5.51,
+          "end": 5.69,
+          "probability": 0.1930970698595047
+        },
+        {
+          "word": " 7",
+          "start": 5.69,
+          "end": 5.95,
+          "probability": 0.847932755947113
+        },
+        {
+          "word": ".9.",
+          "start": 5.95,
+          "end": 6.27,
+          "probability": 0.9777185022830963
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.392
+}

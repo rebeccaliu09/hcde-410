@@ -1,0 +1,153 @@
+{
+  "clip_id": "b7a6ba85d98d",
+  "text_asr": "So we really think the best place to save some tyre temp is 13-14 and exit of the last corner traction",
+  "duration": 8.016,
+  "duration_after_vad": 6.624,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 7.24,
+      "text": " So we really think the best place to save some tyre temp is 13-14 and exit of the last corner traction",
+      "avg_logprob": -0.2641380692903812,
+      "no_speech_prob": 0.02059541456401348,
+      "compression_ratio": 1.120879120879121,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.2,
+          "end": 1.66,
+          "probability": 0.21271638572216034
+        },
+        {
+          "word": " we",
+          "start": 1.66,
+          "end": 1.88,
+          "probability": 0.5384389758110046
+        },
+        {
+          "word": " really",
+          "start": 1.88,
+          "end": 2.08,
+          "probability": 0.9644574522972107
+        },
+        {
+          "word": " think",
+          "start": 2.08,
+          "end": 2.24,
+          "probability": 0.9781724214553833
+        },
+        {
+          "word": " the",
+          "start": 2.24,
+          "end": 2.36,
+          "probability": 0.9831681847572327
+        },
+        {
+          "word": " best",
+          "start": 2.36,
+          "end": 2.52,
+          "probability": 0.9986770749092102
+        },
+        {
+          "word": " place",
+          "start": 2.52,
+          "end": 2.72,
+          "probability": 0.9978808760643005
+        },
+        {
+          "word": " to",
+          "start": 2.72,
+          "end": 2.94,
+          "probability": 0.9983364939689636
+        },
+        {
+          "word": " save",
+          "start": 2.94,
+          "end": 3.16,
+          "probability": 0.9888548254966736
+        },
+        {
+          "word": " some",
+          "start": 3.16,
+          "end": 3.38,
+          "probability": 0.9903634190559387
+        },
+        {
+          "word": " tyre",
+          "start": 3.38,
+          "end": 3.72,
+          "probability": 0.5791189074516296
+        },
+        {
+          "word": " temp",
+          "start": 3.72,
+          "end": 4.18,
+          "probability": 0.8248369097709656
+        },
+        {
+          "word": " is",
+          "start": 4.18,
+          "end": 4.42,
+          "probability": 0.9930940866470337
+        },
+        {
+          "word": " 13",
+          "start": 4.42,
+          "end": 4.84,
+          "probability": 0.928358256816864
+        },
+        {
+          "word": "-14",
+          "start": 4.84,
+          "end": 5.16,
+          "probability": 0.6763372123241425
+        },
+        {
+          "word": " and",
+          "start": 5.16,
+          "end": 5.86,
+          "probability": 0.9166672229766846
+        },
+        {
+          "word": " exit",
+          "start": 5.86,
+          "end": 6.34,
+          "probability": 0.9498176574707031
+        },
+        {
+          "word": " of",
+          "start": 6.34,
+          "end": 6.48,
+          "probability": 0.7602859735488892
+        },
+        {
+          "word": " the",
+          "start": 6.48,
+          "end": 6.56,
+          "probability": 0.9882366061210632
+        },
+        {
+          "word": " last",
+          "start": 6.56,
+          "end": 6.64,
+          "probability": 0.8109386563301086
+        },
+        {
+          "word": " corner",
+          "start": 6.64,
+          "end": 6.88,
+          "probability": 0.9565699100494385
+        },
+        {
+          "word": " traction",
+          "start": 6.88,
+          "end": 7.24,
+          "probability": 0.9943557977676392
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.401
+}

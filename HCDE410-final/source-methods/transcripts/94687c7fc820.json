@@ -1,0 +1,105 @@
+{
+  "clip_id": "94687c7fc820",
+  "text_asr": "If we increase those peak brake pressures that will help load up the fronts.",
+  "duration": 4.944,
+  "duration_after_vad": 4.592,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.92,
+      "text": " If we increase those peak brake pressures that will help load up the fronts.",
+      "avg_logprob": -0.2825753274891112,
+      "no_speech_prob": 0.005749200936406851,
+      "compression_ratio": 1.0555555555555556,
+      "words": [
+        {
+          "word": " If",
+          "start": 0.0,
+          "end": 0.76,
+          "probability": 0.650844931602478
+        },
+        {
+          "word": " we",
+          "start": 0.76,
+          "end": 0.96,
+          "probability": 0.9945498108863831
+        },
+        {
+          "word": " increase",
+          "start": 0.96,
+          "end": 1.48,
+          "probability": 0.9947252869606018
+        },
+        {
+          "word": " those",
+          "start": 1.48,
+          "end": 1.74,
+          "probability": 0.970488429069519
+        },
+        {
+          "word": " peak",
+          "start": 1.74,
+          "end": 2.08,
+          "probability": 0.9886526465415955
+        },
+        {
+          "word": " brake",
+          "start": 2.08,
+          "end": 2.38,
+          "probability": 0.8076282739639282
+        },
+        {
+          "word": " pressures",
+          "start": 2.38,
+          "end": 2.66,
+          "probability": 0.8357751369476318
+        },
+        {
+          "word": " that",
+          "start": 2.66,
+          "end": 2.94,
+          "probability": 0.8017728924751282
+        },
+        {
+          "word": " will",
+          "start": 2.94,
+          "end": 3.08,
+          "probability": 0.9704833626747131
+        },
+        {
+          "word": " help",
+          "start": 3.08,
+          "end": 3.24,
+          "probability": 0.9933313727378845
+        },
+        {
+          "word": " load",
+          "start": 3.24,
+          "end": 3.46,
+          "probability": 0.96302330493927
+        },
+        {
+          "word": " up",
+          "start": 3.46,
+          "end": 3.6,
+          "probability": 0.9922329187393188
+        },
+        {
+          "word": " the",
+          "start": 3.6,
+          "end": 3.74,
+          "probability": 0.9970887303352356
+        },
+        {
+          "word": " fronts.",
+          "start": 3.74,
+          "end": 3.92,
+          "probability": 0.7869551777839661
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.282
+}

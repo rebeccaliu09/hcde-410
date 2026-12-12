@@ -1,0 +1,141 @@
+{
+  "clip_id": "3608d287ac77",
+  "text_asr": "What is Charles Space? Charles laptop 17.5 In 3L I was doing 16.5",
+  "duration": 9.552,
+  "duration_after_vad": 7.52,
+  "segments": [
+    {
+      "start": 1.84,
+      "end": 3.44,
+      "text": " What is Charles Space?",
+      "avg_logprob": -0.5674780266625541,
+      "no_speech_prob": 0.2641485929489136,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " What",
+          "start": 1.84,
+          "end": 2.64,
+          "probability": 0.3953816890716553
+        },
+        {
+          "word": " is",
+          "start": 2.64,
+          "end": 2.86,
+          "probability": 0.8675660490989685
+        },
+        {
+          "word": " Charles",
+          "start": 2.86,
+          "end": 3.06,
+          "probability": 0.3862323760986328
+        },
+        {
+          "word": " Space?",
+          "start": 3.06,
+          "end": 3.44,
+          "probability": 0.2614629864692688
+        }
+      ]
+    },
+    {
+      "start": 4.06,
+      "end": 5.54,
+      "text": " Charles laptop 17.5",
+      "avg_logprob": -0.5674780266625541,
+      "no_speech_prob": 0.2641485929489136,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " Charles",
+          "start": 4.06,
+          "end": 4.34,
+          "probability": 0.7422240376472473
+        },
+        {
+          "word": " laptop",
+          "start": 4.34,
+          "end": 4.54,
+          "probability": 0.17483170330524445
+        },
+        {
+          "word": " 17",
+          "start": 4.54,
+          "end": 5.02,
+          "probability": 0.8401413559913635
+        },
+        {
+          "word": ".5",
+          "start": 5.02,
+          "end": 5.54,
+          "probability": 0.7139201015233994
+        }
+      ]
+    },
+    {
+      "start": 5.54,
+      "end": 7.18,
+      "text": " In 3L",
+      "avg_logprob": -0.5674780266625541,
+      "no_speech_prob": 0.2641485929489136,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " In",
+          "start": 5.54,
+          "end": 6.56,
+          "probability": 0.12213992327451706
+        },
+        {
+          "word": " 3L",
+          "start": 6.56,
+          "end": 7.18,
+          "probability": 0.4298747032880783
+        }
+      ]
+    },
+    {
+      "start": 7.18,
+      "end": 8.78,
+      "text": " I was doing 16.5",
+      "avg_logprob": -0.5674780266625541,
+      "no_speech_prob": 0.2641485929489136,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " I",
+          "start": 7.18,
+          "end": 7.68,
+          "probability": 0.24427343904972076
+        },
+        {
+          "word": " was",
+          "start": 7.68,
+          "end": 7.86,
+          "probability": 0.8773625493049622
+        },
+        {
+          "word": " doing",
+          "start": 7.86,
+          "end": 8.04,
+          "probability": 0.3333221971988678
+        },
+        {
+          "word": " 16",
+          "start": 8.04,
+          "end": 8.36,
+          "probability": 0.33346718549728394
+        },
+        {
+          "word": ".5",
+          "start": 8.36,
+          "end": 8.78,
+          "probability": 0.8966565430164337
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.488
+}

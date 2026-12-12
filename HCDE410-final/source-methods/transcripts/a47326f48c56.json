@@ -1,0 +1,111 @@
+{
+  "clip_id": "a47326f48c56",
+  "text_asr": "Okay, understood. And we had the first strike for turn 11, track limits for info.",
+  "duration": 7.152,
+  "duration_after_vad": 5.28,
+  "segments": [
+    {
+      "start": 1.52,
+      "end": 6.22,
+      "text": " Okay, understood. And we had the first strike for turn 11, track limits for info.",
+      "avg_logprob": -0.42719449915669183,
+      "no_speech_prob": 0.011617850512266159,
+      "compression_ratio": 1.0253164556962024,
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 1.52,
+          "end": 2.16,
+          "probability": 0.4300292432308197
+        },
+        {
+          "word": " understood.",
+          "start": 2.24,
+          "end": 2.5,
+          "probability": 0.791252851486206
+        },
+        {
+          "word": " And",
+          "start": 2.88,
+          "end": 2.9,
+          "probability": 0.8107731342315674
+        },
+        {
+          "word": " we",
+          "start": 2.9,
+          "end": 3.0,
+          "probability": 0.9817934036254883
+        },
+        {
+          "word": " had",
+          "start": 3.0,
+          "end": 3.14,
+          "probability": 0.6707650423049927
+        },
+        {
+          "word": " the",
+          "start": 3.14,
+          "end": 3.26,
+          "probability": 0.9375781416893005
+        },
+        {
+          "word": " first",
+          "start": 3.26,
+          "end": 3.52,
+          "probability": 0.9929713606834412
+        },
+        {
+          "word": " strike",
+          "start": 3.52,
+          "end": 3.92,
+          "probability": 0.9110690355300903
+        },
+        {
+          "word": " for",
+          "start": 3.92,
+          "end": 4.24,
+          "probability": 0.966658890247345
+        },
+        {
+          "word": " turn",
+          "start": 4.24,
+          "end": 4.48,
+          "probability": 0.8386490345001221
+        },
+        {
+          "word": " 11,",
+          "start": 4.48,
+          "end": 4.82,
+          "probability": 0.9214409589767456
+        },
+        {
+          "word": " track",
+          "start": 5.3,
+          "end": 5.34,
+          "probability": 0.7287634015083313
+        },
+        {
+          "word": " limits",
+          "start": 5.34,
+          "end": 5.7,
+          "probability": 0.9750440120697021
+        },
+        {
+          "word": " for",
+          "start": 5.7,
+          "end": 6.08,
+          "probability": 0.526872992515564
+        },
+        {
+          "word": " info.",
+          "start": 6.08,
+          "end": 6.22,
+          "probability": 0.8803538084030151
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.369
+}

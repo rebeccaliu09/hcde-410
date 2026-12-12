@@ -1,0 +1,145 @@
+{
+  "clip_id": "3493ee7d0db2",
+  "text_asr": "Yeah, like people are racing against me. I know I know The car you're racing is sites 48 seconds",
+  "duration": 12.336,
+  "duration_after_vad": 10.08,
+  "segments": [
+    {
+      "start": 1.36,
+      "end": 5.8,
+      "text": " Yeah, like people are racing against me. I know I know",
+      "avg_logprob": -0.333268024303295,
+      "no_speech_prob": 0.11444123089313507,
+      "compression_ratio": 1.1162790697674418,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 1.36,
+          "end": 1.96,
+          "probability": 0.5064863562583923
+        },
+        {
+          "word": " like",
+          "start": 1.96,
+          "end": 2.26,
+          "probability": 0.8956593871116638
+        },
+        {
+          "word": " people",
+          "start": 2.26,
+          "end": 3.6,
+          "probability": 0.2843416631221771
+        },
+        {
+          "word": " are",
+          "start": 3.6,
+          "end": 3.8,
+          "probability": 0.9648212194442749
+        },
+        {
+          "word": " racing",
+          "start": 3.8,
+          "end": 4.1,
+          "probability": 0.9848346710205078
+        },
+        {
+          "word": " against",
+          "start": 4.1,
+          "end": 4.44,
+          "probability": 0.979622483253479
+        },
+        {
+          "word": " me.",
+          "start": 4.44,
+          "end": 4.7,
+          "probability": 0.985032856464386
+        },
+        {
+          "word": " I",
+          "start": 4.74,
+          "end": 5.12,
+          "probability": 0.9331434965133667
+        },
+        {
+          "word": " know",
+          "start": 5.12,
+          "end": 5.32,
+          "probability": 0.9920497536659241
+        },
+        {
+          "word": " I",
+          "start": 5.32,
+          "end": 5.5,
+          "probability": 0.6613633632659912
+        },
+        {
+          "word": " know",
+          "start": 5.5,
+          "end": 5.8,
+          "probability": 0.9990560412406921
+        }
+      ]
+    },
+    {
+      "start": 6.44,
+      "end": 9.94,
+      "text": " The car you're racing is sites 48 seconds",
+      "avg_logprob": -0.333268024303295,
+      "no_speech_prob": 0.11444123089313507,
+      "compression_ratio": 1.1162790697674418,
+      "words": [
+        {
+          "word": " The",
+          "start": 6.44,
+          "end": 6.96,
+          "probability": 0.43139296770095825
+        },
+        {
+          "word": " car",
+          "start": 6.96,
+          "end": 7.22,
+          "probability": 0.9926130771636963
+        },
+        {
+          "word": " you're",
+          "start": 7.22,
+          "end": 7.42,
+          "probability": 0.9535615146160126
+        },
+        {
+          "word": " racing",
+          "start": 7.42,
+          "end": 7.66,
+          "probability": 0.9890843033790588
+        },
+        {
+          "word": " is",
+          "start": 7.66,
+          "end": 7.84,
+          "probability": 0.9570533633232117
+        },
+        {
+          "word": " sites",
+          "start": 7.84,
+          "end": 8.14,
+          "probability": 0.22697612643241882
+        },
+        {
+          "word": " 48",
+          "start": 8.14,
+          "end": 8.86,
+          "probability": 0.9811131954193115
+        },
+        {
+          "word": " seconds",
+          "start": 8.86,
+          "end": 9.94,
+          "probability": 0.9874508380889893
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.484
+}

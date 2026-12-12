@@ -1,0 +1,69 @@
+{
+  "clip_id": "e0bc43c9e321",
+  "text_asr": "Are we raising the women's head or not?",
+  "duration": 2.664,
+  "duration_after_vad": 2.664,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": " Are we raising the women's head or not?",
+      "avg_logprob": -0.594119145320012,
+      "no_speech_prob": 0.1314847767353058,
+      "compression_ratio": 0.8666666666666667,
+      "words": [
+        {
+          "word": " Are",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.7431069016456604
+        },
+        {
+          "word": " we",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9933445453643799
+        },
+        {
+          "word": " raising",
+          "start": 0.5,
+          "end": 0.84,
+          "probability": 0.22043609619140625
+        },
+        {
+          "word": " the",
+          "start": 0.84,
+          "end": 1.06,
+          "probability": 0.9752179384231567
+        },
+        {
+          "word": " women's",
+          "start": 1.06,
+          "end": 1.54,
+          "probability": 0.4216238111257553
+        },
+        {
+          "word": " head",
+          "start": 1.54,
+          "end": 1.76,
+          "probability": 0.5635469555854797
+        },
+        {
+          "word": " or",
+          "start": 1.76,
+          "end": 2.02,
+          "probability": 0.7196387052536011
+        },
+        {
+          "word": " not?",
+          "start": 2.02,
+          "end": 2.2,
+          "probability": 0.8707966804504395
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.153
+}

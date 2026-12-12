@@ -1,0 +1,81 @@
+{
+  "clip_id": "eb51de556609",
+  "text_asr": "Maybe drop some rain around turn 6 to turn 8.",
+  "duration": 5.448,
+  "duration_after_vad": 4.192,
+  "segments": [
+    {
+      "start": 1.04,
+      "end": 4.68,
+      "text": " Maybe drop some rain around turn 6 to turn 8.",
+      "avg_logprob": -0.32428153284958433,
+      "no_speech_prob": 0.031521111726760864,
+      "compression_ratio": 0.9375,
+      "words": [
+        {
+          "word": " Maybe",
+          "start": 1.04,
+          "end": 1.76,
+          "probability": 0.642388105392456
+        },
+        {
+          "word": " drop",
+          "start": 1.76,
+          "end": 2.18,
+          "probability": 0.8118711709976196
+        },
+        {
+          "word": " some",
+          "start": 2.18,
+          "end": 2.44,
+          "probability": 0.9843580722808838
+        },
+        {
+          "word": " rain",
+          "start": 2.44,
+          "end": 2.8,
+          "probability": 0.9953286647796631
+        },
+        {
+          "word": " around",
+          "start": 2.8,
+          "end": 3.28,
+          "probability": 0.9712302684783936
+        },
+        {
+          "word": " turn",
+          "start": 3.28,
+          "end": 3.58,
+          "probability": 0.8618579506874084
+        },
+        {
+          "word": " 6",
+          "start": 3.58,
+          "end": 3.88,
+          "probability": 0.5578382611274719
+        },
+        {
+          "word": " to",
+          "start": 3.88,
+          "end": 4.16,
+          "probability": 0.9771590828895569
+        },
+        {
+          "word": " turn",
+          "start": 4.16,
+          "end": 4.44,
+          "probability": 0.9916565418243408
+        },
+        {
+          "word": " 8.",
+          "start": 4.44,
+          "end": 4.68,
+          "probability": 0.9764816164970398
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.196
+}

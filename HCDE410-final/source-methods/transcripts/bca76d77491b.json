@@ -1,0 +1,71 @@
+{
+  "clip_id": "bca76d77491b",
+  "text_asr": "Do you have a house car box question?",
+  "duration": 9.288,
+  "duration_after_vad": 5.784,
+  "segments": [
+    {
+      "start": 2.93,
+      "end": 4.51,
+      "text": " Do you have a house car box question?",
+      "avg_logprob": -0.8129503677288691,
+      "no_speech_prob": 0.14209972321987152,
+      "compression_ratio": 0.8222222222222222,
+      "words": [
+        {
+          "word": " Do",
+          "start": 2.93,
+          "end": 3.35,
+          "probability": 0.04449392110109329
+        },
+        {
+          "word": " you",
+          "start": 3.35,
+          "end": 3.47,
+          "probability": 0.571128785610199
+        },
+        {
+          "word": " have",
+          "start": 3.47,
+          "end": 3.49,
+          "probability": 0.711798369884491
+        },
+        {
+          "word": " a",
+          "start": 3.49,
+          "end": 3.67,
+          "probability": 0.5138212442398071
+        },
+        {
+          "word": " house",
+          "start": 3.67,
+          "end": 3.69,
+          "probability": 0.5690758228302002
+        },
+        {
+          "word": " car",
+          "start": 3.69,
+          "end": 3.87,
+          "probability": 0.239719420671463
+        },
+        {
+          "word": " box",
+          "start": 3.87,
+          "end": 4.15,
+          "probability": 0.5556832551956177
+        },
+        {
+          "word": " question?",
+          "start": 4.15,
+          "end": 4.51,
+          "probability": 0.39505869150161743
+        }
+      ]
+    }
+  ],
+  "review_flags": [
+    "low_model_log_probability"
+  ],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.186
+}

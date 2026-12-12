@@ -1,0 +1,129 @@
+{
+  "clip_id": "f747212ee834",
+  "text_asr": "Do you see anything other than an inter in these next nine laps no no understand. Thank you",
+  "duration": 9.984,
+  "duration_after_vad": 7.104,
+  "segments": [
+    {
+      "start": 2.19,
+      "end": 9.21,
+      "text": " Do you see anything other than an inter in these next nine laps no no understand. Thank you",
+      "avg_logprob": -0.4095005596225912,
+      "no_speech_prob": 0.07957471907138824,
+      "compression_ratio": 1.123456790123457,
+      "words": [
+        {
+          "word": " Do",
+          "start": 2.19,
+          "end": 2.65,
+          "probability": 0.8068554997444153
+        },
+        {
+          "word": " you",
+          "start": 2.65,
+          "end": 2.75,
+          "probability": 0.9973980188369751
+        },
+        {
+          "word": " see",
+          "start": 2.75,
+          "end": 2.91,
+          "probability": 0.996880054473877
+        },
+        {
+          "word": " anything",
+          "start": 2.91,
+          "end": 3.31,
+          "probability": 0.9970627427101135
+        },
+        {
+          "word": " other",
+          "start": 3.31,
+          "end": 3.61,
+          "probability": 0.9959284663200378
+        },
+        {
+          "word": " than",
+          "start": 3.61,
+          "end": 3.89,
+          "probability": 0.9982774257659912
+        },
+        {
+          "word": " an",
+          "start": 3.89,
+          "end": 4.03,
+          "probability": 0.792461633682251
+        },
+        {
+          "word": " inter",
+          "start": 4.03,
+          "end": 4.31,
+          "probability": 0.8150923252105713
+        },
+        {
+          "word": " in",
+          "start": 4.31,
+          "end": 5.17,
+          "probability": 0.7477867603302002
+        },
+        {
+          "word": " these",
+          "start": 5.17,
+          "end": 5.39,
+          "probability": 0.9700311422348022
+        },
+        {
+          "word": " next",
+          "start": 5.39,
+          "end": 5.67,
+          "probability": 0.9869400858879089
+        },
+        {
+          "word": " nine",
+          "start": 5.67,
+          "end": 5.85,
+          "probability": 0.45681872963905334
+        },
+        {
+          "word": " laps",
+          "start": 5.85,
+          "end": 6.07,
+          "probability": 0.9935938715934753
+        },
+        {
+          "word": " no",
+          "start": 6.07,
+          "end": 7.05,
+          "probability": 0.0711592510342598
+        },
+        {
+          "word": " no",
+          "start": 7.05,
+          "end": 7.65,
+          "probability": 0.46733614802360535
+        },
+        {
+          "word": " understand.",
+          "start": 7.65,
+          "end": 8.25,
+          "probability": 0.14524033665657043
+        },
+        {
+          "word": " Thank",
+          "start": 8.25,
+          "end": 8.67,
+          "probability": 0.9947499632835388
+        },
+        {
+          "word": " you",
+          "start": 8.67,
+          "end": 9.21,
+          "probability": 0.9965842962265015
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.561
+}

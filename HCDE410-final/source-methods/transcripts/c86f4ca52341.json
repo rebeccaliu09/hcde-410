@@ -1,0 +1,73 @@
+{
+  "clip_id": "c86f4ca52341",
+  "text_asr": "And flap update when you can. Okay.",
+  "duration": 6.48,
+  "duration_after_vad": 4.064,
+  "segments": [
+    {
+      "start": 1.01,
+      "end": 3.39,
+      "text": " And flap update when you can.",
+      "avg_logprob": -0.520707505089896,
+      "no_speech_prob": 0.06900916993618011,
+      "compression_ratio": 0.813953488372093,
+      "words": [
+        {
+          "word": " And",
+          "start": 1.01,
+          "end": 1.59,
+          "probability": 0.3492729365825653
+        },
+        {
+          "word": " flap",
+          "start": 1.59,
+          "end": 1.89,
+          "probability": 0.8359858393669128
+        },
+        {
+          "word": " update",
+          "start": 1.89,
+          "end": 2.27,
+          "probability": 0.9722332954406738
+        },
+        {
+          "word": " when",
+          "start": 2.27,
+          "end": 2.75,
+          "probability": 0.8980603218078613
+        },
+        {
+          "word": " you",
+          "start": 2.75,
+          "end": 2.93,
+          "probability": 0.9980944991111755
+        },
+        {
+          "word": " can.",
+          "start": 2.93,
+          "end": 3.39,
+          "probability": 0.9985896944999695
+        }
+      ]
+    },
+    {
+      "start": 5.2,
+      "end": 5.84,
+      "text": " Okay.",
+      "avg_logprob": -0.520707505089896,
+      "no_speech_prob": 0.06900916993618011,
+      "compression_ratio": 0.813953488372093,
+      "words": [
+        {
+          "word": " Okay.",
+          "start": 5.2,
+          "end": 5.84,
+          "probability": 0.4338300824165344
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.184
+}

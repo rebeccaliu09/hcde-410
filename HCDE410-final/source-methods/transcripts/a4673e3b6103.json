@@ -1,0 +1,127 @@
+{
+  "clip_id": "a4673e3b6103",
+  "text_asr": "Check my front right, I've clipped the wall, but it's still good. Copy, checking front right.",
+  "duration": 6.984,
+  "duration_after_vad": 5.44,
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 4.5,
+      "text": " Check my front right, I've clipped the wall, but it's still good.",
+      "avg_logprob": -0.6073845263038363,
+      "no_speech_prob": 0.0732085108757019,
+      "compression_ratio": 1.1071428571428572,
+      "words": [
+        {
+          "word": " Check",
+          "start": 1.3,
+          "end": 1.82,
+          "probability": 0.35378968715667725
+        },
+        {
+          "word": " my",
+          "start": 1.82,
+          "end": 2.02,
+          "probability": 0.9062309861183167
+        },
+        {
+          "word": " front",
+          "start": 2.02,
+          "end": 2.24,
+          "probability": 0.7809168696403503
+        },
+        {
+          "word": " right,",
+          "start": 2.24,
+          "end": 2.54,
+          "probability": 0.8952470421791077
+        },
+        {
+          "word": " I've",
+          "start": 2.72,
+          "end": 2.84,
+          "probability": 0.5354554727673531
+        },
+        {
+          "word": " clipped",
+          "start": 2.84,
+          "end": 3.08,
+          "probability": 0.9265356063842773
+        },
+        {
+          "word": " the",
+          "start": 3.08,
+          "end": 3.32,
+          "probability": 0.9554542303085327
+        },
+        {
+          "word": " wall,",
+          "start": 3.32,
+          "end": 3.5,
+          "probability": 0.3763892948627472
+        },
+        {
+          "word": " but",
+          "start": 3.72,
+          "end": 3.74,
+          "probability": 0.9115208387374878
+        },
+        {
+          "word": " it's",
+          "start": 3.74,
+          "end": 4.3,
+          "probability": 0.32023556530475616
+        },
+        {
+          "word": " still",
+          "start": 4.3,
+          "end": 4.3,
+          "probability": 0.7456767559051514
+        },
+        {
+          "word": " good.",
+          "start": 4.3,
+          "end": 4.5,
+          "probability": 0.4103056788444519
+        }
+      ]
+    },
+    {
+      "start": 5.2,
+      "end": 6.22,
+      "text": " Copy, checking front right.",
+      "avg_logprob": -0.6073845263038363,
+      "no_speech_prob": 0.0732085108757019,
+      "compression_ratio": 1.1071428571428572,
+      "words": [
+        {
+          "word": " Copy,",
+          "start": 5.2,
+          "end": 5.42,
+          "probability": 0.9065273404121399
+        },
+        {
+          "word": " checking",
+          "start": 5.56,
+          "end": 5.74,
+          "probability": 0.7384241223335266
+        },
+        {
+          "word": " front",
+          "start": 5.74,
+          "end": 6.0,
+          "probability": 0.9596214890480042
+        },
+        {
+          "word": " right.",
+          "start": 6.0,
+          "end": 6.22,
+          "probability": 0.9517470598220825
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.477
+}

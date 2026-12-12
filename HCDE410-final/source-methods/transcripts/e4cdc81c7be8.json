@@ -1,0 +1,223 @@
+{
+  "clip_id": "e4cdc81c7be8",
+  "text_asr": "I need to know the damage. How much load? We are checking. I think he moved a bit later. I'll be honest. Copy that. Try your best.",
+  "duration": 12.624,
+  "duration_after_vad": 9.888,
+  "segments": [
+    {
+      "start": 1.65,
+      "end": 2.93,
+      "text": " I need to know the damage.",
+      "avg_logprob": -0.3677794855573903,
+      "no_speech_prob": 0.13112109899520874,
+      "compression_ratio": 1.1711711711711712,
+      "words": [
+        {
+          "word": " I",
+          "start": 1.65,
+          "end": 2.15,
+          "probability": 0.4395291805267334
+        },
+        {
+          "word": " need",
+          "start": 2.15,
+          "end": 2.25,
+          "probability": 0.9724743962287903
+        },
+        {
+          "word": " to",
+          "start": 2.25,
+          "end": 2.39,
+          "probability": 0.9756900072097778
+        },
+        {
+          "word": " know",
+          "start": 2.39,
+          "end": 2.49,
+          "probability": 0.6703937649726868
+        },
+        {
+          "word": " the",
+          "start": 2.49,
+          "end": 2.63,
+          "probability": 0.8912029266357422
+        },
+        {
+          "word": " damage.",
+          "start": 2.63,
+          "end": 2.93,
+          "probability": 0.9847739934921265
+        }
+      ]
+    },
+    {
+      "start": 3.87,
+      "end": 4.53,
+      "text": " How much load?",
+      "avg_logprob": -0.3677794855573903,
+      "no_speech_prob": 0.13112109899520874,
+      "compression_ratio": 1.1711711711711712,
+      "words": [
+        {
+          "word": " How",
+          "start": 3.87,
+          "end": 4.09,
+          "probability": 0.5490737557411194
+        },
+        {
+          "word": " much",
+          "start": 4.09,
+          "end": 4.25,
+          "probability": 0.9912869334220886
+        },
+        {
+          "word": " load?",
+          "start": 4.25,
+          "end": 4.53,
+          "probability": 0.7876308560371399
+        }
+      ]
+    },
+    {
+      "start": 5.05,
+      "end": 6.03,
+      "text": " We are checking.",
+      "avg_logprob": -0.3677794855573903,
+      "no_speech_prob": 0.13112109899520874,
+      "compression_ratio": 1.1711711711711712,
+      "words": [
+        {
+          "word": " We",
+          "start": 5.05,
+          "end": 5.25,
+          "probability": 0.6843245625495911
+        },
+        {
+          "word": " are",
+          "start": 5.25,
+          "end": 5.47,
+          "probability": 0.8453795313835144
+        },
+        {
+          "word": " checking.",
+          "start": 5.47,
+          "end": 6.03,
+          "probability": 0.8411851525306702
+        }
+      ]
+    },
+    {
+      "start": 6.79,
+      "end": 8.81,
+      "text": " I think he moved a bit later. I'll be honest.",
+      "avg_logprob": -0.3677794855573903,
+      "no_speech_prob": 0.13112109899520874,
+      "compression_ratio": 1.1711711711711712,
+      "words": [
+        {
+          "word": " I",
+          "start": 6.79,
+          "end": 6.91,
+          "probability": 0.8684079647064209
+        },
+        {
+          "word": " think",
+          "start": 6.91,
+          "end": 7.07,
+          "probability": 0.993134617805481
+        },
+        {
+          "word": " he",
+          "start": 7.07,
+          "end": 7.25,
+          "probability": 0.8678719997406006
+        },
+        {
+          "word": " moved",
+          "start": 7.25,
+          "end": 7.43,
+          "probability": 0.954723596572876
+        },
+        {
+          "word": " a",
+          "start": 7.43,
+          "end": 7.57,
+          "probability": 0.9851572513580322
+        },
+        {
+          "word": " bit",
+          "start": 7.57,
+          "end": 7.67,
+          "probability": 0.9835649132728577
+        },
+        {
+          "word": " later.",
+          "start": 7.67,
+          "end": 7.95,
+          "probability": 0.9409304857254028
+        },
+        {
+          "word": " I'll",
+          "start": 8.15,
+          "end": 8.21,
+          "probability": 0.3190086632966995
+        },
+        {
+          "word": " be",
+          "start": 8.21,
+          "end": 8.29,
+          "probability": 0.858594536781311
+        },
+        {
+          "word": " honest.",
+          "start": 8.29,
+          "end": 8.81,
+          "probability": 0.9328520894050598
+        }
+      ]
+    },
+    {
+      "start": 9.55,
+      "end": 10.97,
+      "text": " Copy that. Try your best.",
+      "avg_logprob": -0.3677794855573903,
+      "no_speech_prob": 0.13112109899520874,
+      "compression_ratio": 1.1711711711711712,
+      "words": [
+        {
+          "word": " Copy",
+          "start": 9.55,
+          "end": 9.83,
+          "probability": 0.981391966342926
+        },
+        {
+          "word": " that.",
+          "start": 9.83,
+          "end": 10.15,
+          "probability": 0.9919219017028809
+        },
+        {
+          "word": " Try",
+          "start": 10.55,
+          "end": 10.61,
+          "probability": 0.4015502631664276
+        },
+        {
+          "word": " your",
+          "start": 10.61,
+          "end": 10.73,
+          "probability": 0.9839751720428467
+        },
+        {
+          "word": " best.",
+          "start": 10.73,
+          "end": 10.97,
+          "probability": 0.9987685084342957
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.873
+}

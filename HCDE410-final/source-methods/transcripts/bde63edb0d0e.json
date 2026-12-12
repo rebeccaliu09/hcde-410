@@ -1,0 +1,63 @@
+{
+  "clip_id": "bde63edb0d0e",
+  "text_asr": "Keep looking after tires, Kev, all good.",
+  "duration": 3.6,
+  "duration_after_vad": 2.528,
+  "segments": [
+    {
+      "start": 1.07,
+      "end": 3.19,
+      "text": " Keep looking after tires, Kev, all good.",
+      "avg_logprob": -0.48236720378582293,
+      "no_speech_prob": 0.015885619446635246,
+      "compression_ratio": 0.8333333333333334,
+      "words": [
+        {
+          "word": " Keep",
+          "start": 1.07,
+          "end": 1.57,
+          "probability": 0.740003764629364
+        },
+        {
+          "word": " looking",
+          "start": 1.57,
+          "end": 1.79,
+          "probability": 0.9769487977027893
+        },
+        {
+          "word": " after",
+          "start": 1.79,
+          "end": 2.05,
+          "probability": 0.774247407913208
+        },
+        {
+          "word": " tires,",
+          "start": 2.05,
+          "end": 2.45,
+          "probability": 0.476040780544281
+        },
+        {
+          "word": " Kev,",
+          "start": 2.63,
+          "end": 2.65,
+          "probability": 0.8021656274795532
+        },
+        {
+          "word": " all",
+          "start": 2.87,
+          "end": 2.99,
+          "probability": 0.9895688891410828
+        },
+        {
+          "word": " good.",
+          "start": 2.99,
+          "end": 3.19,
+          "probability": 0.9987678527832031
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.171
+}

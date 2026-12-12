@@ -1,0 +1,63 @@
+{
+  "clip_id": "67344d1c3a72",
+  "text_asr": "Possible debris five six seven stay online",
+  "duration": 3.936,
+  "duration_after_vad": 2.96,
+  "segments": [
+    {
+      "start": 0.98,
+      "end": 3.46,
+      "text": " Possible debris five six seven stay online",
+      "avg_logprob": -0.6457684814929963,
+      "no_speech_prob": 0.11205249279737473,
+      "compression_ratio": 0.8571428571428571,
+      "words": [
+        {
+          "word": " Possible",
+          "start": 0.98,
+          "end": 1.62,
+          "probability": 0.36210086941719055
+        },
+        {
+          "word": " debris",
+          "start": 1.62,
+          "end": 1.9,
+          "probability": 0.6165397763252258
+        },
+        {
+          "word": " five",
+          "start": 1.9,
+          "end": 2.24,
+          "probability": 0.23354238271713257
+        },
+        {
+          "word": " six",
+          "start": 2.24,
+          "end": 2.5,
+          "probability": 0.7190163731575012
+        },
+        {
+          "word": " seven",
+          "start": 2.5,
+          "end": 2.94,
+          "probability": 0.9942810535430908
+        },
+        {
+          "word": " stay",
+          "start": 2.94,
+          "end": 3.2,
+          "probability": 0.7478813529014587
+        },
+        {
+          "word": " online",
+          "start": 3.2,
+          "end": 3.46,
+          "probability": 0.5408724546432495
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 2.136
+}

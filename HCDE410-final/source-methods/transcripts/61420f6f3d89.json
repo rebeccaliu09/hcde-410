@@ -1,0 +1,51 @@
+{
+  "clip_id": "61420f6f3d89",
+  "text_asr": "Yeah, it's in turn three",
+  "duration": 5.112,
+  "duration_after_vad": 2.464,
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 3.8,
+      "text": " Yeah, it's in turn three",
+      "avg_logprob": -0.40652136504650116,
+      "no_speech_prob": 0.08359327167272568,
+      "compression_ratio": 0.8,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 2.0,
+          "end": 2.6,
+          "probability": 0.3779486119747162
+        },
+        {
+          "word": " it's",
+          "start": 2.78,
+          "end": 3.18,
+          "probability": 0.6690741032361984
+        },
+        {
+          "word": " in",
+          "start": 3.18,
+          "end": 3.18,
+          "probability": 0.6657474040985107
+        },
+        {
+          "word": " turn",
+          "start": 3.18,
+          "end": 3.44,
+          "probability": 0.8433479070663452
+        },
+        {
+          "word": " three",
+          "start": 3.44,
+          "end": 3.8,
+          "probability": 0.6570882201194763
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.169
+}

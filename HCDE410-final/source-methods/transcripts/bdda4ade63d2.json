@@ -1,0 +1,147 @@
+{
+  "clip_id": "bdda4ade63d2",
+  "text_asr": "Okay, Valtry, we really need to get to Vries if we can, try to use the blue flag to your advantage.",
+  "duration": 9.144,
+  "duration_after_vad": 5.152,
+  "segments": [
+    {
+      "start": 0.85,
+      "end": 5.35,
+      "text": " Okay, Valtry, we really need to get to Vries if we can, try to use the blue flag to your advantage.",
+      "avg_logprob": -0.40854453079162106,
+      "no_speech_prob": 0.009022228419780731,
+      "compression_ratio": 1.1511627906976745,
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 0.85,
+          "end": 1.43,
+          "probability": 0.5809122920036316
+        },
+        {
+          "word": " Valtry,",
+          "start": 1.51,
+          "end": 1.67,
+          "probability": 0.6159666826327642
+        },
+        {
+          "word": " we",
+          "start": 1.79,
+          "end": 1.91,
+          "probability": 0.9815982580184937
+        },
+        {
+          "word": " really",
+          "start": 1.91,
+          "end": 2.07,
+          "probability": 0.8684422969818115
+        },
+        {
+          "word": " need",
+          "start": 2.07,
+          "end": 2.27,
+          "probability": 0.9873768091201782
+        },
+        {
+          "word": " to",
+          "start": 2.27,
+          "end": 2.39,
+          "probability": 0.9963531494140625
+        },
+        {
+          "word": " get",
+          "start": 2.39,
+          "end": 2.55,
+          "probability": 0.9889981150627136
+        },
+        {
+          "word": " to",
+          "start": 2.55,
+          "end": 2.69,
+          "probability": 0.6191756725311279
+        },
+        {
+          "word": " Vries",
+          "start": 2.69,
+          "end": 2.87,
+          "probability": 0.373813271522522
+        },
+        {
+          "word": " if",
+          "start": 2.87,
+          "end": 3.05,
+          "probability": 0.9201639294624329
+        },
+        {
+          "word": " we",
+          "start": 3.05,
+          "end": 3.15,
+          "probability": 0.9945717453956604
+        },
+        {
+          "word": " can,",
+          "start": 3.15,
+          "end": 3.31,
+          "probability": 0.9957192540168762
+        },
+        {
+          "word": " try",
+          "start": 3.67,
+          "end": 3.99,
+          "probability": 0.902085542678833
+        },
+        {
+          "word": " to",
+          "start": 3.99,
+          "end": 4.13,
+          "probability": 0.9885780811309814
+        },
+        {
+          "word": " use",
+          "start": 4.13,
+          "end": 4.29,
+          "probability": 0.9962393045425415
+        },
+        {
+          "word": " the",
+          "start": 4.29,
+          "end": 4.43,
+          "probability": 0.99650639295578
+        },
+        {
+          "word": " blue",
+          "start": 4.43,
+          "end": 4.57,
+          "probability": 0.8284816741943359
+        },
+        {
+          "word": " flag",
+          "start": 4.57,
+          "end": 4.83,
+          "probability": 0.9976052045822144
+        },
+        {
+          "word": " to",
+          "start": 4.83,
+          "end": 4.97,
+          "probability": 0.9904429316520691
+        },
+        {
+          "word": " your",
+          "start": 4.97,
+          "end": 5.05,
+          "probability": 0.9792535305023193
+        },
+        {
+          "word": " advantage.",
+          "start": 5.05,
+          "end": 5.35,
+          "probability": 0.9979918003082275
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.608
+}

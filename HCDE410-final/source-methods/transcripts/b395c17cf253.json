@@ -1,0 +1,57 @@
+{
+  "clip_id": "b395c17cf253",
+  "text_asr": "Let's push it through his tires.",
+  "duration": 4.536,
+  "duration_after_vad": 2.944,
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 3.03,
+      "text": " Let's push it through his tires.",
+      "avg_logprob": -0.6731090220538053,
+      "no_speech_prob": 0.04186084493994713,
+      "compression_ratio": 0.8,
+      "words": [
+        {
+          "word": " Let's",
+          "start": 0.75,
+          "end": 1.45,
+          "probability": 0.8438518941402435
+        },
+        {
+          "word": " push",
+          "start": 1.45,
+          "end": 1.63,
+          "probability": 0.9551449418067932
+        },
+        {
+          "word": " it",
+          "start": 1.63,
+          "end": 1.95,
+          "probability": 0.873163640499115
+        },
+        {
+          "word": " through",
+          "start": 1.95,
+          "end": 2.27,
+          "probability": 0.8290542364120483
+        },
+        {
+          "word": " his",
+          "start": 2.27,
+          "end": 2.81,
+          "probability": 0.1795417219400406
+        },
+        {
+          "word": " tires.",
+          "start": 2.81,
+          "end": 3.03,
+          "probability": 0.5093313455581665
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.152
+}

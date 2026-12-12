@@ -1,0 +1,71 @@
+{
+  "clip_id": "46135d304c79",
+  "text_asr": "So much contact from that f***ing chair disaster.",
+  "duration": 6.672,
+  "duration_after_vad": 5.024,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 5.31,
+      "text": " So much contact from that f***ing chair disaster.",
+      "avg_logprob": -0.7643156945705414,
+      "no_speech_prob": 0.024744199588894844,
+      "compression_ratio": 0.8909090909090909,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.17,
+          "end": 1.81,
+          "probability": 0.6654830574989319
+        },
+        {
+          "word": " much",
+          "start": 1.81,
+          "end": 2.05,
+          "probability": 0.9495919346809387
+        },
+        {
+          "word": " contact",
+          "start": 2.05,
+          "end": 2.47,
+          "probability": 0.7511633634567261
+        },
+        {
+          "word": " from",
+          "start": 2.47,
+          "end": 2.93,
+          "probability": 0.2853243350982666
+        },
+        {
+          "word": " that",
+          "start": 2.93,
+          "end": 3.81,
+          "probability": 0.5819488167762756
+        },
+        {
+          "word": " f***ing",
+          "start": 3.81,
+          "end": 4.85,
+          "probability": 0.43692271908124286
+        },
+        {
+          "word": " chair",
+          "start": 4.85,
+          "end": 4.85,
+          "probability": 0.232920303940773
+        },
+        {
+          "word": " disaster.",
+          "start": 4.85,
+          "end": 5.31,
+          "probability": 0.870237410068512
+        }
+      ]
+    }
+  ],
+  "review_flags": [
+    "low_model_log_probability"
+  ],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.342
+}

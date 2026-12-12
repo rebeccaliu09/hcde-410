@@ -1,0 +1,159 @@
+{
+  "clip_id": "c7eab4985f0a",
+  "text_asr": "You can use right toggle turn 1 to stabilize. We're currently P17, so we still need some miracles, but this pace is excellent.",
+  "duration": 8.952,
+  "duration_after_vad": 7.296,
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 7.64,
+      "text": " You can use right toggle turn 1 to stabilize. We're currently P17, so we still need some miracles, but this pace is excellent.",
+      "avg_logprob": -0.2771776793524623,
+      "no_speech_prob": 0.056819651275873184,
+      "compression_ratio": 1.1454545454545455,
+      "words": [
+        {
+          "word": " You",
+          "start": 1.1,
+          "end": 1.48,
+          "probability": 0.6612967848777771
+        },
+        {
+          "word": " can",
+          "start": 1.48,
+          "end": 1.64,
+          "probability": 0.9368941187858582
+        },
+        {
+          "word": " use",
+          "start": 1.64,
+          "end": 1.8,
+          "probability": 0.9912042021751404
+        },
+        {
+          "word": " right",
+          "start": 1.8,
+          "end": 2.02,
+          "probability": 0.8901048302650452
+        },
+        {
+          "word": " toggle",
+          "start": 2.02,
+          "end": 2.38,
+          "probability": 0.9320261478424072
+        },
+        {
+          "word": " turn",
+          "start": 2.38,
+          "end": 2.66,
+          "probability": 0.7667887806892395
+        },
+        {
+          "word": " 1",
+          "start": 2.66,
+          "end": 2.9,
+          "probability": 0.31743085384368896
+        },
+        {
+          "word": " to",
+          "start": 2.9,
+          "end": 3.04,
+          "probability": 0.98160719871521
+        },
+        {
+          "word": " stabilize.",
+          "start": 3.04,
+          "end": 3.5,
+          "probability": 0.934540867805481
+        },
+        {
+          "word": " We're",
+          "start": 4.14,
+          "end": 4.22,
+          "probability": 0.9041754603385925
+        },
+        {
+          "word": " currently",
+          "start": 4.22,
+          "end": 4.46,
+          "probability": 0.9961714148521423
+        },
+        {
+          "word": " P17,",
+          "start": 4.46,
+          "end": 5.06,
+          "probability": 0.6217055320739746
+        },
+        {
+          "word": " so",
+          "start": 5.4,
+          "end": 5.5,
+          "probability": 0.9891297817230225
+        },
+        {
+          "word": " we",
+          "start": 5.5,
+          "end": 5.6,
+          "probability": 0.977831244468689
+        },
+        {
+          "word": " still",
+          "start": 5.6,
+          "end": 5.78,
+          "probability": 0.9928666353225708
+        },
+        {
+          "word": " need",
+          "start": 5.78,
+          "end": 5.92,
+          "probability": 0.9939151406288147
+        },
+        {
+          "word": " some",
+          "start": 5.92,
+          "end": 6.1,
+          "probability": 0.9913691878318787
+        },
+        {
+          "word": " miracles,",
+          "start": 6.1,
+          "end": 6.42,
+          "probability": 0.969660758972168
+        },
+        {
+          "word": " but",
+          "start": 6.64,
+          "end": 6.76,
+          "probability": 0.997894823551178
+        },
+        {
+          "word": " this",
+          "start": 6.76,
+          "end": 6.94,
+          "probability": 0.9904402494430542
+        },
+        {
+          "word": " pace",
+          "start": 6.94,
+          "end": 7.12,
+          "probability": 0.9650358557701111
+        },
+        {
+          "word": " is",
+          "start": 7.12,
+          "end": 7.32,
+          "probability": 0.9980875849723816
+        },
+        {
+          "word": " excellent.",
+          "start": 7.32,
+          "end": 7.64,
+          "probability": 0.9987959861755371
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.559
+}

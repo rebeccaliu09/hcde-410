@@ -1,0 +1,121 @@
+{
+  "clip_id": "726352230606",
+  "text_asr": "We're going to lose a lot of time in this rough ago thing. Yep, understood.",
+  "duration": 5.64,
+  "duration_after_vad": 4.256,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 3.77,
+      "text": " We're going to lose a lot of time in this rough ago thing.",
+      "avg_logprob": -0.4156424713631471,
+      "no_speech_prob": 0.06866350024938583,
+      "compression_ratio": 1.0416666666666667,
+      "words": [
+        {
+          "word": " We're",
+          "start": 1.17,
+          "end": 1.71,
+          "probability": 0.7608470022678375
+        },
+        {
+          "word": " going",
+          "start": 1.71,
+          "end": 1.75,
+          "probability": 0.3613429367542267
+        },
+        {
+          "word": " to",
+          "start": 1.75,
+          "end": 1.85,
+          "probability": 0.9960773587226868
+        },
+        {
+          "word": " lose",
+          "start": 1.85,
+          "end": 1.99,
+          "probability": 0.9713014364242554
+        },
+        {
+          "word": " a",
+          "start": 1.99,
+          "end": 2.15,
+          "probability": 0.9850022196769714
+        },
+        {
+          "word": " lot",
+          "start": 2.15,
+          "end": 2.27,
+          "probability": 0.9974305033683777
+        },
+        {
+          "word": " of",
+          "start": 2.27,
+          "end": 2.39,
+          "probability": 0.9937924742698669
+        },
+        {
+          "word": " time",
+          "start": 2.39,
+          "end": 2.63,
+          "probability": 0.9958093166351318
+        },
+        {
+          "word": " in",
+          "start": 2.63,
+          "end": 2.81,
+          "probability": 0.9534816145896912
+        },
+        {
+          "word": " this",
+          "start": 2.81,
+          "end": 3.01,
+          "probability": 0.9912469983100891
+        },
+        {
+          "word": " rough",
+          "start": 3.01,
+          "end": 3.23,
+          "probability": 0.08540713042020798
+        },
+        {
+          "word": " ago",
+          "start": 3.23,
+          "end": 3.47,
+          "probability": 0.4866834878921509
+        },
+        {
+          "word": " thing.",
+          "start": 3.47,
+          "end": 3.77,
+          "probability": 0.6534962058067322
+        }
+      ]
+    },
+    {
+      "start": 4.37,
+      "end": 4.85,
+      "text": " Yep, understood.",
+      "avg_logprob": -0.4156424713631471,
+      "no_speech_prob": 0.06866350024938583,
+      "compression_ratio": 1.0416666666666667,
+      "words": [
+        {
+          "word": " Yep,",
+          "start": 4.37,
+          "end": 4.41,
+          "probability": 0.6418733596801758
+        },
+        {
+          "word": " understood.",
+          "start": 4.55,
+          "end": 4.85,
+          "probability": 0.8718522787094116
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.377
+}

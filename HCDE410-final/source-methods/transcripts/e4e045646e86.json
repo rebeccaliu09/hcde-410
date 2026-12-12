@@ -1,0 +1,73 @@
+{
+  "clip_id": "e4e045646e86",
+  "text_asr": "No, front left really isn't really understood",
+  "duration": 4.92,
+  "duration_after_vad": 3.552,
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 2.78,
+      "text": " No, front left really isn't really",
+      "avg_logprob": -0.5552995417799268,
+      "no_speech_prob": 0.11810562759637833,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " No,",
+          "start": 0.88,
+          "end": 1.42,
+          "probability": 0.37117037177085876
+        },
+        {
+          "word": " front",
+          "start": 1.52,
+          "end": 1.68,
+          "probability": 0.5907718539237976
+        },
+        {
+          "word": " left",
+          "start": 1.68,
+          "end": 1.86,
+          "probability": 0.17096789181232452
+        },
+        {
+          "word": " really",
+          "start": 1.86,
+          "end": 2.16,
+          "probability": 0.872683048248291
+        },
+        {
+          "word": " isn't",
+          "start": 2.16,
+          "end": 2.52,
+          "probability": 0.9486980736255646
+        },
+        {
+          "word": " really",
+          "start": 2.52,
+          "end": 2.78,
+          "probability": 0.7936976552009583
+        }
+      ]
+    },
+    {
+      "start": 3.44,
+      "end": 3.78,
+      "text": " understood",
+      "avg_logprob": -0.5552995417799268,
+      "no_speech_prob": 0.11810562759637833,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " understood",
+          "start": 3.44,
+          "end": 3.78,
+          "probability": 0.2654554843902588
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.205
+}

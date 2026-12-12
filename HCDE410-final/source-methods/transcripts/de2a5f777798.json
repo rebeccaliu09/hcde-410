@@ -1,0 +1,75 @@
+{
+  "clip_id": "de2a5f777798",
+  "text_asr": "Are we a little bit stuck here or not?",
+  "duration": 3.984,
+  "duration_after_vad": 2.88,
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.44,
+      "text": " Are we a little bit stuck here or not?",
+      "avg_logprob": -0.38142838844886195,
+      "no_speech_prob": 0.10839968919754028,
+      "compression_ratio": 0.8444444444444444,
+      "words": [
+        {
+          "word": " Are",
+          "start": 1.1,
+          "end": 1.58,
+          "probability": 0.6745358109474182
+        },
+        {
+          "word": " we",
+          "start": 1.58,
+          "end": 1.76,
+          "probability": 0.9965088963508606
+        },
+        {
+          "word": " a",
+          "start": 1.76,
+          "end": 1.92,
+          "probability": 0.9237582683563232
+        },
+        {
+          "word": " little",
+          "start": 1.92,
+          "end": 2.08,
+          "probability": 0.9861646890640259
+        },
+        {
+          "word": " bit",
+          "start": 2.08,
+          "end": 2.28,
+          "probability": 0.9831086993217468
+        },
+        {
+          "word": " stuck",
+          "start": 2.28,
+          "end": 2.68,
+          "probability": 0.9966701865196228
+        },
+        {
+          "word": " here",
+          "start": 2.68,
+          "end": 3.06,
+          "probability": 0.8592610955238342
+        },
+        {
+          "word": " or",
+          "start": 3.06,
+          "end": 3.24,
+          "probability": 0.5328741073608398
+        },
+        {
+          "word": " not?",
+          "start": 3.24,
+          "end": 3.44,
+          "probability": 0.7180045247077942
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.236
+}

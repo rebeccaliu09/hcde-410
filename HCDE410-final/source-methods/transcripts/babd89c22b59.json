@@ -1,0 +1,105 @@
+{
+  "clip_id": "babd89c22b59",
+  "text_asr": "and multifunction RB position 7, RB position 7 and gas leads 2 in front.",
+  "duration": 7.416,
+  "duration_after_vad": 6.08,
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 6.88,
+      "text": " and multifunction RB position 7, RB position 7 and gas leads 2 in front.",
+      "avg_logprob": -0.5285361170768738,
+      "no_speech_prob": 0.015636727213859558,
+      "compression_ratio": 1.1428571428571428,
+      "words": [
+        {
+          "word": " and",
+          "start": 1.3,
+          "end": 1.88,
+          "probability": 0.38711607456207275
+        },
+        {
+          "word": " multifunction",
+          "start": 1.88,
+          "end": 2.44,
+          "probability": 0.7965198159217834
+        },
+        {
+          "word": " RB",
+          "start": 2.44,
+          "end": 2.86,
+          "probability": 0.7477623820304871
+        },
+        {
+          "word": " position",
+          "start": 2.86,
+          "end": 3.2,
+          "probability": 0.6524791121482849
+        },
+        {
+          "word": " 7,",
+          "start": 3.2,
+          "end": 3.76,
+          "probability": 0.796927273273468
+        },
+        {
+          "word": " RB",
+          "start": 4.2,
+          "end": 4.32,
+          "probability": 0.9628437757492065
+        },
+        {
+          "word": " position",
+          "start": 4.32,
+          "end": 4.72,
+          "probability": 0.9524996280670166
+        },
+        {
+          "word": " 7",
+          "start": 4.72,
+          "end": 5.34,
+          "probability": 0.9841824173927307
+        },
+        {
+          "word": " and",
+          "start": 5.34,
+          "end": 5.88,
+          "probability": 0.7153582572937012
+        },
+        {
+          "word": " gas",
+          "start": 5.88,
+          "end": 6.1,
+          "probability": 0.3086043894290924
+        },
+        {
+          "word": " leads",
+          "start": 6.1,
+          "end": 6.34,
+          "probability": 0.11155466735363007
+        },
+        {
+          "word": " 2",
+          "start": 6.34,
+          "end": 6.6,
+          "probability": 0.7353050708770752
+        },
+        {
+          "word": " in",
+          "start": 6.6,
+          "end": 6.72,
+          "probability": 0.9742066264152527
+        },
+        {
+          "word": " front.",
+          "start": 6.72,
+          "end": 6.88,
+          "probability": 0.9825333952903748
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.408
+}

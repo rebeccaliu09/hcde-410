@@ -1,0 +1,45 @@
+{
+  "clip_id": "dec44682b18d",
+  "text_asr": "Could you be right?",
+  "duration": 3.384,
+  "duration_after_vad": 1.44,
+  "segments": [
+    {
+      "start": 1.39,
+      "end": 2.29,
+      "text": " Could you be right?",
+      "avg_logprob": -0.38092081993818283,
+      "no_speech_prob": 0.03219850733876228,
+      "compression_ratio": 0.7037037037037037,
+      "words": [
+        {
+          "word": " Could",
+          "start": 1.39,
+          "end": 1.85,
+          "probability": 0.852366030216217
+        },
+        {
+          "word": " you",
+          "start": 1.85,
+          "end": 1.97,
+          "probability": 0.6969814300537109
+        },
+        {
+          "word": " be",
+          "start": 1.97,
+          "end": 2.11,
+          "probability": 0.5384681820869446
+        },
+        {
+          "word": " right?",
+          "start": 2.11,
+          "end": 2.29,
+          "probability": 0.9823159575462341
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.089
+}

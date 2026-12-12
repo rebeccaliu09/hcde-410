@@ -1,0 +1,57 @@
+{
+  "clip_id": "b5ac9a098fe1",
+  "text_asr": "And push now everything you have",
+  "duration": 5.112,
+  "duration_after_vad": 2.528,
+  "segments": [
+    {
+      "start": 2.06,
+      "end": 4.1,
+      "text": " And push now everything you have",
+      "avg_logprob": -0.16537343131171334,
+      "no_speech_prob": 0.02345046028494835,
+      "compression_ratio": 0.8,
+      "words": [
+        {
+          "word": " And",
+          "start": 2.06,
+          "end": 2.62,
+          "probability": 0.5331346988677979
+        },
+        {
+          "word": " push",
+          "start": 2.62,
+          "end": 2.88,
+          "probability": 0.9626258015632629
+        },
+        {
+          "word": " now",
+          "start": 2.88,
+          "end": 3.24,
+          "probability": 0.9547497630119324
+        },
+        {
+          "word": " everything",
+          "start": 3.24,
+          "end": 3.64,
+          "probability": 0.7997483015060425
+        },
+        {
+          "word": " you",
+          "start": 3.64,
+          "end": 3.86,
+          "probability": 0.9907325506210327
+        },
+        {
+          "word": " have",
+          "start": 3.86,
+          "end": 4.1,
+          "probability": 0.9984377026557922
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.141
+}

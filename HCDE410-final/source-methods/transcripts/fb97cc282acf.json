@@ -1,0 +1,99 @@
+{
+  "clip_id": "fb97cc282acf",
+  "text_asr": "There's a yellow ahead, yellow on the entry to turn two, some debris.",
+  "duration": 4.344,
+  "duration_after_vad": 3.528,
+  "segments": [
+    {
+      "start": 0.82,
+      "end": 3.84,
+      "text": " There's a yellow ahead, yellow on the entry to turn two, some debris.",
+      "avg_logprob": -0.3187928095459938,
+      "no_speech_prob": 0.02787754498422146,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " There's",
+          "start": 0.82,
+          "end": 1.28,
+          "probability": 0.69483482837677
+        },
+        {
+          "word": " a",
+          "start": 1.28,
+          "end": 1.36,
+          "probability": 0.9831047654151917
+        },
+        {
+          "word": " yellow",
+          "start": 1.36,
+          "end": 1.7,
+          "probability": 0.9422948956489563
+        },
+        {
+          "word": " ahead,",
+          "start": 1.7,
+          "end": 2.06,
+          "probability": 0.8907525539398193
+        },
+        {
+          "word": " yellow",
+          "start": 2.22,
+          "end": 2.32,
+          "probability": 0.8915147185325623
+        },
+        {
+          "word": " on",
+          "start": 2.32,
+          "end": 2.48,
+          "probability": 0.934251606464386
+        },
+        {
+          "word": " the",
+          "start": 2.48,
+          "end": 2.56,
+          "probability": 0.985912024974823
+        },
+        {
+          "word": " entry",
+          "start": 2.56,
+          "end": 2.7,
+          "probability": 0.9933546781539917
+        },
+        {
+          "word": " to",
+          "start": 2.7,
+          "end": 2.88,
+          "probability": 0.806329607963562
+        },
+        {
+          "word": " turn",
+          "start": 2.88,
+          "end": 3.06,
+          "probability": 0.9857416152954102
+        },
+        {
+          "word": " two,",
+          "start": 3.06,
+          "end": 3.34,
+          "probability": 0.6221613883972168
+        },
+        {
+          "word": " some",
+          "start": 3.52,
+          "end": 3.54,
+          "probability": 0.9003655910491943
+        },
+        {
+          "word": " debris.",
+          "start": 3.54,
+          "end": 3.84,
+          "probability": 0.9945513606071472
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.363
+}

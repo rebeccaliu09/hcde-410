@@ -1,0 +1,75 @@
+{
+  "clip_id": "d7d27019c003",
+  "text_asr": "rear I mean both are going but particularly rear",
+  "duration": 7.128,
+  "duration_after_vad": 3.808,
+  "segments": [
+    {
+      "start": 1.39,
+      "end": 6.49,
+      "text": " rear I mean both are going but particularly rear",
+      "avg_logprob": -0.6971959322690964,
+      "no_speech_prob": 0.205980122089386,
+      "compression_ratio": 0.8727272727272727,
+      "words": [
+        {
+          "word": " rear",
+          "start": 1.39,
+          "end": 2.23,
+          "probability": 0.044818952679634094
+        },
+        {
+          "word": " I",
+          "start": 2.23,
+          "end": 3.27,
+          "probability": 0.21680301427841187
+        },
+        {
+          "word": " mean",
+          "start": 5.13,
+          "end": 5.23,
+          "probability": 0.9799426794052124
+        },
+        {
+          "word": " both",
+          "start": 5.23,
+          "end": 5.45,
+          "probability": 0.8688915371894836
+        },
+        {
+          "word": " are",
+          "start": 5.45,
+          "end": 5.61,
+          "probability": 0.8541722893714905
+        },
+        {
+          "word": " going",
+          "start": 5.61,
+          "end": 5.81,
+          "probability": 0.9846441745758057
+        },
+        {
+          "word": " but",
+          "start": 5.81,
+          "end": 5.97,
+          "probability": 0.5739421248435974
+        },
+        {
+          "word": " particularly",
+          "start": 5.97,
+          "end": 6.25,
+          "probability": 0.8283277750015259
+        },
+        {
+          "word": " rear",
+          "start": 6.25,
+          "end": 6.49,
+          "probability": 0.9544622898101807
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.227
+}

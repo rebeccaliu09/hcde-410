@@ -1,0 +1,111 @@
+{
+  "clip_id": "cd03d54b022e",
+  "text_asr": "So a quick update, so Sainz has some front wing damage he touched with Estvan.",
+  "duration": 6.168,
+  "duration_after_vad": 4.416,
+  "segments": [
+    {
+      "start": 1.33,
+      "end": 5.09,
+      "text": " So a quick update, so Sainz has some front wing damage he touched with Estvan.",
+      "avg_logprob": -0.47057869123375934,
+      "no_speech_prob": 0.034271519631147385,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.33,
+          "end": 1.79,
+          "probability": 0.37984803318977356
+        },
+        {
+          "word": " a",
+          "start": 1.79,
+          "end": 1.87,
+          "probability": 0.3667435348033905
+        },
+        {
+          "word": " quick",
+          "start": 1.87,
+          "end": 2.03,
+          "probability": 0.9610506892204285
+        },
+        {
+          "word": " update,",
+          "start": 2.03,
+          "end": 2.33,
+          "probability": 0.8961927890777588
+        },
+        {
+          "word": " so",
+          "start": 2.53,
+          "end": 2.55,
+          "probability": 0.6995240449905396
+        },
+        {
+          "word": " Sainz",
+          "start": 2.55,
+          "end": 2.97,
+          "probability": 0.6575362583001455
+        },
+        {
+          "word": " has",
+          "start": 2.97,
+          "end": 3.09,
+          "probability": 0.9783339500427246
+        },
+        {
+          "word": " some",
+          "start": 3.09,
+          "end": 3.31,
+          "probability": 0.9723849892616272
+        },
+        {
+          "word": " front",
+          "start": 3.31,
+          "end": 3.59,
+          "probability": 0.2511851489543915
+        },
+        {
+          "word": " wing",
+          "start": 3.59,
+          "end": 3.77,
+          "probability": 0.663653552532196
+        },
+        {
+          "word": " damage",
+          "start": 3.77,
+          "end": 4.07,
+          "probability": 0.9771538972854614
+        },
+        {
+          "word": " he",
+          "start": 4.07,
+          "end": 4.27,
+          "probability": 0.5732039213180542
+        },
+        {
+          "word": " touched",
+          "start": 4.27,
+          "end": 4.45,
+          "probability": 0.9039725661277771
+        },
+        {
+          "word": " with",
+          "start": 4.45,
+          "end": 4.67,
+          "probability": 0.9895804524421692
+        },
+        {
+          "word": " Estvan.",
+          "start": 4.67,
+          "end": 5.09,
+          "probability": 0.6223525702953339
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.427
+}

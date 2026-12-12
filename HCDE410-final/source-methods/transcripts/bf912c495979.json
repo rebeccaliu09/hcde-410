@@ -1,0 +1,129 @@
+{
+  "clip_id": "bf912c495979",
+  "text_asr": "Any signs of graining on any car on the road only very small amounts later in the stint",
+  "duration": 7.416,
+  "duration_after_vad": 6.72,
+  "segments": [
+    {
+      "start": 0.62,
+      "end": 6.82,
+      "text": " Any signs of graining on any car on the road only very small amounts later in the stint",
+      "avg_logprob": -0.3145130452784625,
+      "no_speech_prob": 0.1609106957912445,
+      "compression_ratio": 1.16,
+      "words": [
+        {
+          "word": " Any",
+          "start": 0.62,
+          "end": 1.14,
+          "probability": 0.5389984250068665
+        },
+        {
+          "word": " signs",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.9694041609764099
+        },
+        {
+          "word": " of",
+          "start": 1.36,
+          "end": 1.56,
+          "probability": 0.9964885711669922
+        },
+        {
+          "word": " graining",
+          "start": 1.56,
+          "end": 1.9,
+          "probability": 0.6401833742856979
+        },
+        {
+          "word": " on",
+          "start": 1.9,
+          "end": 2.08,
+          "probability": 0.9735950827598572
+        },
+        {
+          "word": " any",
+          "start": 2.08,
+          "end": 2.42,
+          "probability": 0.9876641631126404
+        },
+        {
+          "word": " car",
+          "start": 2.42,
+          "end": 2.72,
+          "probability": 0.9911403059959412
+        },
+        {
+          "word": " on",
+          "start": 2.72,
+          "end": 2.94,
+          "probability": 0.6144298911094666
+        },
+        {
+          "word": " the",
+          "start": 2.94,
+          "end": 3.06,
+          "probability": 0.98831707239151
+        },
+        {
+          "word": " road",
+          "start": 3.06,
+          "end": 3.26,
+          "probability": 0.23684555292129517
+        },
+        {
+          "word": " only",
+          "start": 3.26,
+          "end": 4.34,
+          "probability": 0.1547691375017166
+        },
+        {
+          "word": " very",
+          "start": 4.34,
+          "end": 4.7,
+          "probability": 0.9941892623901367
+        },
+        {
+          "word": " small",
+          "start": 4.7,
+          "end": 5.16,
+          "probability": 0.999365508556366
+        },
+        {
+          "word": " amounts",
+          "start": 5.16,
+          "end": 5.64,
+          "probability": 0.9894371032714844
+        },
+        {
+          "word": " later",
+          "start": 5.64,
+          "end": 6.32,
+          "probability": 0.9741023182868958
+        },
+        {
+          "word": " in",
+          "start": 6.32,
+          "end": 6.52,
+          "probability": 0.9968536496162415
+        },
+        {
+          "word": " the",
+          "start": 6.52,
+          "end": 6.62,
+          "probability": 0.8812191486358643
+        },
+        {
+          "word": " stint",
+          "start": 6.62,
+          "end": 6.82,
+          "probability": 0.9916766881942749
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.428
+}

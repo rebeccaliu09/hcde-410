@@ -1,0 +1,95 @@
+{
+  "clip_id": "a6a5fbc766f1",
+  "text_asr": "If I had a damage, it will just break there, let me.",
+  "duration": 6.576,
+  "duration_after_vad": 4.672,
+  "segments": [
+    {
+      "start": 1.52,
+      "end": 5.66,
+      "text": " If I had a damage, it will just break there, let me.",
+      "avg_logprob": -0.7125135031011369,
+      "no_speech_prob": 0.08077526092529297,
+      "compression_ratio": 0.8813559322033898,
+      "words": [
+        {
+          "word": " If",
+          "start": 1.52,
+          "end": 2.06,
+          "probability": 0.6555064916610718
+        },
+        {
+          "word": " I",
+          "start": 2.06,
+          "end": 2.2,
+          "probability": 0.9101147651672363
+        },
+        {
+          "word": " had",
+          "start": 2.2,
+          "end": 2.38,
+          "probability": 0.6425262689590454
+        },
+        {
+          "word": " a",
+          "start": 2.38,
+          "end": 3.2,
+          "probability": 0.6126939058303833
+        },
+        {
+          "word": " damage,",
+          "start": 3.2,
+          "end": 3.82,
+          "probability": 0.8507735729217529
+        },
+        {
+          "word": " it",
+          "start": 4.56,
+          "end": 4.58,
+          "probability": 0.13177309930324554
+        },
+        {
+          "word": " will",
+          "start": 4.58,
+          "end": 4.74,
+          "probability": 0.3081700801849365
+        },
+        {
+          "word": " just",
+          "start": 4.74,
+          "end": 4.92,
+          "probability": 0.9232921004295349
+        },
+        {
+          "word": " break",
+          "start": 4.92,
+          "end": 5.12,
+          "probability": 0.9399574398994446
+        },
+        {
+          "word": " there,",
+          "start": 5.12,
+          "end": 5.32,
+          "probability": 0.4302641451358795
+        },
+        {
+          "word": " let",
+          "start": 5.4,
+          "end": 5.48,
+          "probability": 0.20492984354496002
+        },
+        {
+          "word": " me.",
+          "start": 5.48,
+          "end": 5.66,
+          "probability": 0.9953091740608215
+        }
+      ]
+    }
+  ],
+  "review_flags": [
+    "low_model_log_probability"
+  ],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.277
+}

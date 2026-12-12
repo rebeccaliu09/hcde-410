@@ -1,0 +1,151 @@
+{
+  "clip_id": "adcdca570429",
+  "text_asr": "and inter is the right tire so continue like this you're doing a good job Russell at time 43.5",
+  "duration": 10.512,
+  "duration_after_vad": 8.352,
+  "segments": [
+    {
+      "start": 1.42,
+      "end": 5.9,
+      "text": " and inter is the right tire so continue like this you're doing a good job",
+      "avg_logprob": -0.3702139412915265,
+      "no_speech_prob": 0.05559920892119408,
+      "compression_ratio": 1.0930232558139534,
+      "words": [
+        {
+          "word": " and",
+          "start": 1.42,
+          "end": 2.04,
+          "probability": 0.41969922184944153
+        },
+        {
+          "word": " inter",
+          "start": 2.04,
+          "end": 2.56,
+          "probability": 0.6581369042396545
+        },
+        {
+          "word": " is",
+          "start": 2.56,
+          "end": 2.92,
+          "probability": 0.9645981788635254
+        },
+        {
+          "word": " the",
+          "start": 2.92,
+          "end": 3.08,
+          "probability": 0.978738009929657
+        },
+        {
+          "word": " right",
+          "start": 3.08,
+          "end": 3.32,
+          "probability": 0.9892520308494568
+        },
+        {
+          "word": " tire",
+          "start": 3.32,
+          "end": 3.66,
+          "probability": 0.5104191303253174
+        },
+        {
+          "word": " so",
+          "start": 3.66,
+          "end": 4.28,
+          "probability": 0.4731728434562683
+        },
+        {
+          "word": " continue",
+          "start": 4.28,
+          "end": 4.58,
+          "probability": 0.9569227695465088
+        },
+        {
+          "word": " like",
+          "start": 4.58,
+          "end": 4.78,
+          "probability": 0.9920026063919067
+        },
+        {
+          "word": " this",
+          "start": 4.78,
+          "end": 5.02,
+          "probability": 0.9938422441482544
+        },
+        {
+          "word": " you're",
+          "start": 5.02,
+          "end": 5.22,
+          "probability": 0.7151572108268738
+        },
+        {
+          "word": " doing",
+          "start": 5.22,
+          "end": 5.36,
+          "probability": 0.9971027970314026
+        },
+        {
+          "word": " a",
+          "start": 5.36,
+          "end": 5.5,
+          "probability": 0.9970338344573975
+        },
+        {
+          "word": " good",
+          "start": 5.5,
+          "end": 5.6,
+          "probability": 0.9989511966705322
+        },
+        {
+          "word": " job",
+          "start": 5.6,
+          "end": 5.9,
+          "probability": 0.9982567429542542
+        }
+      ]
+    },
+    {
+      "start": 5.9,
+      "end": 9.04,
+      "text": " Russell at time 43.5",
+      "avg_logprob": -0.3702139412915265,
+      "no_speech_prob": 0.05559920892119408,
+      "compression_ratio": 1.0930232558139534,
+      "words": [
+        {
+          "word": " Russell",
+          "start": 5.9,
+          "end": 6.6,
+          "probability": 0.07842449098825455
+        },
+        {
+          "word": " at",
+          "start": 6.6,
+          "end": 6.8,
+          "probability": 0.5915282964706421
+        },
+        {
+          "word": " time",
+          "start": 6.8,
+          "end": 7.12,
+          "probability": 0.9213127493858337
+        },
+        {
+          "word": " 43",
+          "start": 7.12,
+          "end": 7.88,
+          "probability": 0.9288175106048584
+        },
+        {
+          "word": ".5",
+          "start": 7.88,
+          "end": 9.04,
+          "probability": 0.9752238094806671
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.482
+}

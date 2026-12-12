@@ -1,0 +1,279 @@
+{
+  "clip_id": "ef42ea272c76",
+  "text_asr": "And then, how's the balance? How's the balance? Well, yeah, not great, obviously. The front graining is just hard to not get. The radius you have to manage a bit, but the front graining is the bigger problem.",
+  "duration": 16.008,
+  "duration_after_vad": 13.504,
+  "segments": [
+    {
+      "start": 0.82,
+      "end": 2.82,
+      "text": " And then, how's the balance? How's the balance?",
+      "avg_logprob": -0.4527855798846386,
+      "no_speech_prob": 0.1053694561123848,
+      "compression_ratio": 1.4964028776978417,
+      "words": [
+        {
+          "word": " And",
+          "start": 0.82,
+          "end": 1.24,
+          "probability": 0.2691327929496765
+        },
+        {
+          "word": " then,",
+          "start": 1.24,
+          "end": 1.36,
+          "probability": 0.742484986782074
+        },
+        {
+          "word": " how's",
+          "start": 1.46,
+          "end": 1.64,
+          "probability": 0.9357453882694244
+        },
+        {
+          "word": " the",
+          "start": 1.64,
+          "end": 1.78,
+          "probability": 0.9938547015190125
+        },
+        {
+          "word": " balance?",
+          "start": 1.78,
+          "end": 2.0,
+          "probability": 0.9971715807914734
+        },
+        {
+          "word": " How's",
+          "start": 2.38,
+          "end": 2.48,
+          "probability": 0.909623920917511
+        },
+        {
+          "word": " the",
+          "start": 2.48,
+          "end": 2.58,
+          "probability": 0.9976761937141418
+        },
+        {
+          "word": " balance?",
+          "start": 2.58,
+          "end": 2.82,
+          "probability": 0.9984242916107178
+        }
+      ]
+    },
+    {
+      "start": 4.56,
+      "end": 7.18,
+      "text": " Well, yeah, not great, obviously.",
+      "avg_logprob": -0.4527855798846386,
+      "no_speech_prob": 0.1053694561123848,
+      "compression_ratio": 1.4964028776978417,
+      "words": [
+        {
+          "word": " Well,",
+          "start": 4.56,
+          "end": 5.0,
+          "probability": 0.5868902802467346
+        },
+        {
+          "word": " yeah,",
+          "start": 5.0,
+          "end": 5.44,
+          "probability": 0.4149972200393677
+        },
+        {
+          "word": " not",
+          "start": 6.0,
+          "end": 6.26,
+          "probability": 0.9290541410446167
+        },
+        {
+          "word": " great,",
+          "start": 6.26,
+          "end": 6.6,
+          "probability": 0.9874352216720581
+        },
+        {
+          "word": " obviously.",
+          "start": 6.68,
+          "end": 7.18,
+          "probability": 0.9950671195983887
+        }
+      ]
+    },
+    {
+      "start": 8.28,
+      "end": 12.32,
+      "text": " The front graining is just hard to not get.",
+      "avg_logprob": -0.4527855798846386,
+      "no_speech_prob": 0.1053694561123848,
+      "compression_ratio": 1.4964028776978417,
+      "words": [
+        {
+          "word": " The",
+          "start": 8.28,
+          "end": 8.4,
+          "probability": 0.7781149744987488
+        },
+        {
+          "word": " front",
+          "start": 8.4,
+          "end": 8.62,
+          "probability": 0.9961287975311279
+        },
+        {
+          "word": " graining",
+          "start": 8.62,
+          "end": 8.92,
+          "probability": 0.6309947371482849
+        },
+        {
+          "word": " is",
+          "start": 8.92,
+          "end": 9.14,
+          "probability": 0.9525641798973083
+        },
+        {
+          "word": " just",
+          "start": 9.14,
+          "end": 9.26,
+          "probability": 0.9209581613540649
+        },
+        {
+          "word": " hard",
+          "start": 9.26,
+          "end": 9.52,
+          "probability": 0.9561650156974792
+        },
+        {
+          "word": " to",
+          "start": 9.52,
+          "end": 10.06,
+          "probability": 0.8721362948417664
+        },
+        {
+          "word": " not",
+          "start": 11.18,
+          "end": 12.0,
+          "probability": 0.7701930999755859
+        },
+        {
+          "word": " get.",
+          "start": 12.0,
+          "end": 12.32,
+          "probability": 0.9688608050346375
+        }
+      ]
+    },
+    {
+      "start": 12.86,
+      "end": 15.36,
+      "text": " The radius you have to manage a bit, but the front graining is the bigger problem.",
+      "avg_logprob": -0.4527855798846386,
+      "no_speech_prob": 0.1053694561123848,
+      "compression_ratio": 1.4964028776978417,
+      "words": [
+        {
+          "word": " The",
+          "start": 12.86,
+          "end": 12.88,
+          "probability": 0.900358259677887
+        },
+        {
+          "word": " radius",
+          "start": 12.88,
+          "end": 13.08,
+          "probability": 0.4683108627796173
+        },
+        {
+          "word": " you",
+          "start": 13.08,
+          "end": 13.32,
+          "probability": 0.5279318690299988
+        },
+        {
+          "word": " have",
+          "start": 13.32,
+          "end": 13.38,
+          "probability": 0.9803575873374939
+        },
+        {
+          "word": " to",
+          "start": 13.38,
+          "end": 13.48,
+          "probability": 0.9920904636383057
+        },
+        {
+          "word": " manage",
+          "start": 13.48,
+          "end": 13.7,
+          "probability": 0.9863504767417908
+        },
+        {
+          "word": " a",
+          "start": 13.7,
+          "end": 13.88,
+          "probability": 0.5330575704574585
+        },
+        {
+          "word": " bit,",
+          "start": 13.88,
+          "end": 14.02,
+          "probability": 0.9974014759063721
+        },
+        {
+          "word": " but",
+          "start": 14.12,
+          "end": 14.18,
+          "probability": 0.9916852712631226
+        },
+        {
+          "word": " the",
+          "start": 14.18,
+          "end": 14.32,
+          "probability": 0.9877070784568787
+        },
+        {
+          "word": " front",
+          "start": 14.32,
+          "end": 14.5,
+          "probability": 0.997948944568634
+        },
+        {
+          "word": " graining",
+          "start": 14.5,
+          "end": 14.7,
+          "probability": 0.5703843533992767
+        },
+        {
+          "word": " is",
+          "start": 14.7,
+          "end": 14.86,
+          "probability": 0.6221619844436646
+        },
+        {
+          "word": " the",
+          "start": 14.86,
+          "end": 14.96,
+          "probability": 0.8753657341003418
+        },
+        {
+          "word": " bigger",
+          "start": 14.96,
+          "end": 15.06,
+          "probability": 0.684047520160675
+        },
+        {
+          "word": " problem.",
+          "start": 15.06,
+          "end": 15.36,
+          "probability": 0.9957544803619385
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 2.18
+}

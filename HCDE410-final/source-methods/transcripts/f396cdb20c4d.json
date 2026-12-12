@@ -1,0 +1,293 @@
+{
+  "clip_id": "f396cdb20c4d",
+  "text_asr": "F*** Exactly what I talked about Exactly what I talked about Slow intro, Hamilton 1.4 behind The main target there was to cover Hamilton, Hamilton 1 second behind I don't care about Hamilton, it's f***ing weak",
+  "duration": 15.312,
+  "duration_after_vad": 14.048,
+  "segments": [
+    {
+      "start": 1.01,
+      "end": 2.03,
+      "text": " F***",
+      "avg_logprob": -0.3187186536142382,
+      "no_speech_prob": 0.35985231399536133,
+      "compression_ratio": 1.548148148148148,
+      "words": [
+        {
+          "word": " F***",
+          "start": 1.01,
+          "end": 2.03,
+          "probability": 0.24890546686947346
+        }
+      ]
+    },
+    {
+      "start": 2.12,
+      "end": 3.94,
+      "text": " Exactly what I talked about",
+      "avg_logprob": -0.3187186536142382,
+      "no_speech_prob": 0.35985231399536133,
+      "compression_ratio": 1.548148148148148,
+      "words": [
+        {
+          "word": " Exactly",
+          "start": 2.12,
+          "end": 3.0,
+          "probability": 0.2199074774980545
+        },
+        {
+          "word": " what",
+          "start": 3.0,
+          "end": 3.32,
+          "probability": 0.9534413814544678
+        },
+        {
+          "word": " I",
+          "start": 3.32,
+          "end": 3.46,
+          "probability": 0.9023149013519287
+        },
+        {
+          "word": " talked",
+          "start": 3.46,
+          "end": 3.62,
+          "probability": 0.9375191330909729
+        },
+        {
+          "word": " about",
+          "start": 3.62,
+          "end": 3.94,
+          "probability": 0.9913063645362854
+        }
+      ]
+    },
+    {
+      "start": 3.94,
+      "end": 5.82,
+      "text": " Exactly what I talked about",
+      "avg_logprob": -0.3187186536142382,
+      "no_speech_prob": 0.35985231399536133,
+      "compression_ratio": 1.548148148148148,
+      "words": [
+        {
+          "word": " Exactly",
+          "start": 3.94,
+          "end": 4.52,
+          "probability": 0.0040621329098939896
+        },
+        {
+          "word": " what",
+          "start": 4.52,
+          "end": 4.82,
+          "probability": 0.9867854714393616
+        },
+        {
+          "word": " I",
+          "start": 4.82,
+          "end": 4.94,
+          "probability": 0.9823264479637146
+        },
+        {
+          "word": " talked",
+          "start": 4.94,
+          "end": 5.14,
+          "probability": 0.8413378596305847
+        },
+        {
+          "word": " about",
+          "start": 5.14,
+          "end": 5.82,
+          "probability": 0.8816865086555481
+        }
+      ]
+    },
+    {
+      "start": 5.82,
+      "end": 8.0,
+      "text": " Slow intro, Hamilton 1.4 behind",
+      "avg_logprob": -0.3187186536142382,
+      "no_speech_prob": 0.35985231399536133,
+      "compression_ratio": 1.548148148148148,
+      "words": [
+        {
+          "word": " Slow",
+          "start": 5.82,
+          "end": 6.18,
+          "probability": 0.5353459715843201
+        },
+        {
+          "word": " intro,",
+          "start": 6.18,
+          "end": 6.58,
+          "probability": 0.9620330929756165
+        },
+        {
+          "word": " Hamilton",
+          "start": 6.98,
+          "end": 7.04,
+          "probability": 0.5183794498443604
+        },
+        {
+          "word": " 1",
+          "start": 7.04,
+          "end": 7.38,
+          "probability": 0.9548164010047913
+        },
+        {
+          "word": ".4",
+          "start": 7.38,
+          "end": 7.74,
+          "probability": 0.9872460067272186
+        },
+        {
+          "word": " behind",
+          "start": 7.74,
+          "end": 8.0,
+          "probability": 0.9279494285583496
+        }
+      ]
+    },
+    {
+      "start": 8.0,
+      "end": 11.72,
+      "text": " The main target there was to cover Hamilton, Hamilton 1 second behind",
+      "avg_logprob": -0.3187186536142382,
+      "no_speech_prob": 0.35985231399536133,
+      "compression_ratio": 1.548148148148148,
+      "words": [
+        {
+          "word": " The",
+          "start": 8.0,
+          "end": 8.48,
+          "probability": 0.5886204838752747
+        },
+        {
+          "word": " main",
+          "start": 8.48,
+          "end": 8.62,
+          "probability": 0.996344268321991
+        },
+        {
+          "word": " target",
+          "start": 8.62,
+          "end": 8.92,
+          "probability": 0.9969860911369324
+        },
+        {
+          "word": " there",
+          "start": 8.92,
+          "end": 9.14,
+          "probability": 0.909797728061676
+        },
+        {
+          "word": " was",
+          "start": 9.14,
+          "end": 9.32,
+          "probability": 0.9781346321105957
+        },
+        {
+          "word": " to",
+          "start": 9.32,
+          "end": 9.48,
+          "probability": 0.9956634640693665
+        },
+        {
+          "word": " cover",
+          "start": 9.48,
+          "end": 9.76,
+          "probability": 0.9976710677146912
+        },
+        {
+          "word": " Hamilton,",
+          "start": 9.76,
+          "end": 10.26,
+          "probability": 0.9395440220832825
+        },
+        {
+          "word": " Hamilton",
+          "start": 10.42,
+          "end": 10.68,
+          "probability": 0.9282552003860474
+        },
+        {
+          "word": " 1",
+          "start": 10.68,
+          "end": 11.02,
+          "probability": 0.760732114315033
+        },
+        {
+          "word": " second",
+          "start": 11.02,
+          "end": 11.24,
+          "probability": 0.7340317964553833
+        },
+        {
+          "word": " behind",
+          "start": 11.24,
+          "end": 11.72,
+          "probability": 0.9995483756065369
+        }
+      ]
+    },
+    {
+      "start": 11.72,
+      "end": 14.52,
+      "text": " I don't care about Hamilton, it's f***ing weak",
+      "avg_logprob": -0.3187186536142382,
+      "no_speech_prob": 0.35985231399536133,
+      "compression_ratio": 1.548148148148148,
+      "words": [
+        {
+          "word": " I",
+          "start": 11.72,
+          "end": 11.98,
+          "probability": 0.20711813867092133
+        },
+        {
+          "word": " don't",
+          "start": 11.98,
+          "end": 12.42,
+          "probability": 0.9048992097377777
+        },
+        {
+          "word": " care",
+          "start": 12.42,
+          "end": 12.52,
+          "probability": 0.9842305779457092
+        },
+        {
+          "word": " about",
+          "start": 12.52,
+          "end": 12.82,
+          "probability": 0.9139707088470459
+        },
+        {
+          "word": " Hamilton,",
+          "start": 12.82,
+          "end": 13.18,
+          "probability": 0.9838252663612366
+        },
+        {
+          "word": " it's",
+          "start": 13.48,
+          "end": 13.9,
+          "probability": 0.5342648476362228
+        },
+        {
+          "word": " f***ing",
+          "start": 13.9,
+          "end": 14.4,
+          "probability": 0.8472820917765299
+        },
+        {
+          "word": " weak",
+          "start": 14.4,
+          "end": 14.52,
+          "probability": 0.904537558555603
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 2.069
+}

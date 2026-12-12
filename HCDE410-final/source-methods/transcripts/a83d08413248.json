@@ -1,0 +1,143 @@
+{
+  "clip_id": "a83d08413248",
+  "text_asr": "So we have a five second time penalty for the rejoin. Yeah, understood. Could I see anything?",
+  "duration": 11.472,
+  "duration_after_vad": 7.488,
+  "segments": [
+    {
+      "start": 1.84,
+      "end": 6.02,
+      "text": " So we have a five second time penalty for the rejoin.",
+      "avg_logprob": -0.3815117992203811,
+      "no_speech_prob": 0.044456738978624344,
+      "compression_ratio": 1.0333333333333334,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.84,
+          "end": 2.62,
+          "probability": 0.6320487856864929
+        },
+        {
+          "word": " we",
+          "start": 2.62,
+          "end": 2.72,
+          "probability": 0.8728487491607666
+        },
+        {
+          "word": " have",
+          "start": 2.72,
+          "end": 2.82,
+          "probability": 0.9954274892807007
+        },
+        {
+          "word": " a",
+          "start": 2.82,
+          "end": 2.96,
+          "probability": 0.9865247011184692
+        },
+        {
+          "word": " five",
+          "start": 2.96,
+          "end": 3.18,
+          "probability": 0.7175827622413635
+        },
+        {
+          "word": " second",
+          "start": 3.18,
+          "end": 3.6,
+          "probability": 0.7191124558448792
+        },
+        {
+          "word": " time",
+          "start": 3.6,
+          "end": 4.04,
+          "probability": 0.9882267117500305
+        },
+        {
+          "word": " penalty",
+          "start": 4.04,
+          "end": 4.62,
+          "probability": 0.9948051571846008
+        },
+        {
+          "word": " for",
+          "start": 4.62,
+          "end": 5.54,
+          "probability": 0.8981738686561584
+        },
+        {
+          "word": " the",
+          "start": 5.54,
+          "end": 5.64,
+          "probability": 0.9977307915687561
+        },
+        {
+          "word": " rejoin.",
+          "start": 5.64,
+          "end": 6.02,
+          "probability": 0.8988379538059235
+        }
+      ]
+    },
+    {
+      "start": 6.56,
+      "end": 7.32,
+      "text": " Yeah, understood.",
+      "avg_logprob": -0.3815117992203811,
+      "no_speech_prob": 0.044456738978624344,
+      "compression_ratio": 1.0333333333333334,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 6.56,
+          "end": 6.88,
+          "probability": 0.2296166718006134
+        },
+        {
+          "word": " understood.",
+          "start": 7.1,
+          "end": 7.32,
+          "probability": 0.9201257824897766
+        }
+      ]
+    },
+    {
+      "start": 9.85,
+      "end": 10.37,
+      "text": " Could I see anything?",
+      "avg_logprob": -0.3815117992203811,
+      "no_speech_prob": 0.044456738978624344,
+      "compression_ratio": 1.0333333333333334,
+      "words": [
+        {
+          "word": " Could",
+          "start": 9.85,
+          "end": 9.93,
+          "probability": 0.5314245223999023
+        },
+        {
+          "word": " I",
+          "start": 9.93,
+          "end": 10.05,
+          "probability": 0.6045158505439758
+        },
+        {
+          "word": " see",
+          "start": 10.05,
+          "end": 10.19,
+          "probability": 0.9825771450996399
+        },
+        {
+          "word": " anything?",
+          "start": 10.19,
+          "end": 10.37,
+          "probability": 0.8668489456176758
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.508
+}

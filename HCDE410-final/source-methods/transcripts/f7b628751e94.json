@@ -1,0 +1,51 @@
+{
+  "clip_id": "f7b628751e94",
+  "text_asr": "Happy to do less Lyco.",
+  "duration": 3.864,
+  "duration_after_vad": 2.368,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 2.88,
+      "text": " Happy to do less Lyco.",
+      "avg_logprob": -0.46190954446792604,
+      "no_speech_prob": 0.030162904411554337,
+      "compression_ratio": 0.7333333333333333,
+      "words": [
+        {
+          "word": " Happy",
+          "start": 1.2,
+          "end": 1.74,
+          "probability": 0.691494345664978
+        },
+        {
+          "word": " to",
+          "start": 1.74,
+          "end": 2.02,
+          "probability": 0.9930691719055176
+        },
+        {
+          "word": " do",
+          "start": 2.02,
+          "end": 2.18,
+          "probability": 0.9957036375999451
+        },
+        {
+          "word": " less",
+          "start": 2.18,
+          "end": 2.44,
+          "probability": 0.9263355135917664
+        },
+        {
+          "word": " Lyco.",
+          "start": 2.44,
+          "end": 2.88,
+          "probability": 0.5788890421390533
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.152
+}

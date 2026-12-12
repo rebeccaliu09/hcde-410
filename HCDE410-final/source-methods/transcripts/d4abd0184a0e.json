@@ -1,0 +1,75 @@
+{
+  "clip_id": "d4abd0184a0e",
+  "text_asr": "Kevin ahead is still on dry, it's very slow.",
+  "duration": 6.792,
+  "duration_after_vad": 3.104,
+  "segments": [
+    {
+      "start": 3.54,
+      "end": 6.08,
+      "text": " Kevin ahead is still on dry, it's very slow.",
+      "avg_logprob": -0.37433839639027916,
+      "no_speech_prob": 0.06399458646774292,
+      "compression_ratio": 0.8461538461538461,
+      "words": [
+        {
+          "word": " Kevin",
+          "start": 3.54,
+          "end": 4.1,
+          "probability": 0.8053242564201355
+        },
+        {
+          "word": " ahead",
+          "start": 4.1,
+          "end": 4.4,
+          "probability": 0.8028470873832703
+        },
+        {
+          "word": " is",
+          "start": 4.4,
+          "end": 4.64,
+          "probability": 0.8967627286911011
+        },
+        {
+          "word": " still",
+          "start": 4.64,
+          "end": 4.86,
+          "probability": 0.9943978786468506
+        },
+        {
+          "word": " on",
+          "start": 4.86,
+          "end": 5.04,
+          "probability": 0.933516800403595
+        },
+        {
+          "word": " dry,",
+          "start": 5.04,
+          "end": 5.34,
+          "probability": 0.7678589820861816
+        },
+        {
+          "word": " it's",
+          "start": 5.44,
+          "end": 5.54,
+          "probability": 0.8059658110141754
+        },
+        {
+          "word": " very",
+          "start": 5.54,
+          "end": 5.74,
+          "probability": 0.9963309168815613
+        },
+        {
+          "word": " slow.",
+          "start": 5.74,
+          "end": 6.08,
+          "probability": 0.9921749234199524
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.212
+}

@@ -1,0 +1,133 @@
+{
+  "clip_id": "4547258a555d",
+  "text_asr": "I don't understand what's taking so long. It's so obvious he cut the chicane. It's like ridiculous.",
+  "duration": 8.496,
+  "duration_after_vad": 7.264,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 6.07,
+      "text": " I don't understand what's taking so long. It's so obvious he cut the chicane.",
+      "avg_logprob": -0.33554534514745077,
+      "no_speech_prob": 0.03256949409842491,
+      "compression_ratio": 1.1647058823529413,
+      "words": [
+        {
+          "word": " I",
+          "start": 1.17,
+          "end": 1.69,
+          "probability": 0.8340542316436768
+        },
+        {
+          "word": " don't",
+          "start": 1.69,
+          "end": 1.95,
+          "probability": 0.9740570485591888
+        },
+        {
+          "word": " understand",
+          "start": 1.95,
+          "end": 2.49,
+          "probability": 0.987583577632904
+        },
+        {
+          "word": " what's",
+          "start": 2.49,
+          "end": 3.57,
+          "probability": 0.8883877098560333
+        },
+        {
+          "word": " taking",
+          "start": 3.57,
+          "end": 3.79,
+          "probability": 0.9877919554710388
+        },
+        {
+          "word": " so",
+          "start": 3.79,
+          "end": 4.09,
+          "probability": 0.9946112632751465
+        },
+        {
+          "word": " long.",
+          "start": 4.09,
+          "end": 4.35,
+          "probability": 0.9985513091087341
+        },
+        {
+          "word": " It's",
+          "start": 4.45,
+          "end": 4.61,
+          "probability": 0.9403067529201508
+        },
+        {
+          "word": " so",
+          "start": 4.61,
+          "end": 4.77,
+          "probability": 0.9880090951919556
+        },
+        {
+          "word": " obvious",
+          "start": 4.77,
+          "end": 5.09,
+          "probability": 0.9881172776222229
+        },
+        {
+          "word": " he",
+          "start": 5.09,
+          "end": 5.29,
+          "probability": 0.718328595161438
+        },
+        {
+          "word": " cut",
+          "start": 5.29,
+          "end": 5.45,
+          "probability": 0.9651445746421814
+        },
+        {
+          "word": " the",
+          "start": 5.45,
+          "end": 5.61,
+          "probability": 0.6308252215385437
+        },
+        {
+          "word": " chicane.",
+          "start": 5.61,
+          "end": 6.07,
+          "probability": 0.7209451198577881
+        }
+      ]
+    },
+    {
+      "start": 6.73,
+      "end": 7.57,
+      "text": " It's like ridiculous.",
+      "avg_logprob": -0.33554534514745077,
+      "no_speech_prob": 0.03256949409842491,
+      "compression_ratio": 1.1647058823529413,
+      "words": [
+        {
+          "word": " It's",
+          "start": 6.73,
+          "end": 6.95,
+          "probability": 0.935897171497345
+        },
+        {
+          "word": " like",
+          "start": 6.95,
+          "end": 7.07,
+          "probability": 0.8601723313331604
+        },
+        {
+          "word": " ridiculous.",
+          "start": 7.07,
+          "end": 7.57,
+          "probability": 0.8736380338668823
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.497
+}

@@ -1,0 +1,51 @@
+{
+  "clip_id": "f4c873f7a47f",
+  "text_asr": "Yeah, I'll be your manager",
+  "duration": 3.696,
+  "duration_after_vad": 2.208,
+  "segments": [
+    {
+      "start": 1.83,
+      "end": 2.83,
+      "text": " Yeah, I'll be your manager",
+      "avg_logprob": -0.5513443171977996,
+      "no_speech_prob": 0.0773308053612709,
+      "compression_ratio": 0.7647058823529411,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 1.83,
+          "end": 2.09,
+          "probability": 0.5805413722991943
+        },
+        {
+          "word": " I'll",
+          "start": 2.15,
+          "end": 2.23,
+          "probability": 0.4517575576901436
+        },
+        {
+          "word": " be",
+          "start": 2.23,
+          "end": 2.29,
+          "probability": 0.9419020414352417
+        },
+        {
+          "word": " your",
+          "start": 2.29,
+          "end": 2.47,
+          "probability": 0.3605082929134369
+        },
+        {
+          "word": " manager",
+          "start": 2.47,
+          "end": 2.83,
+          "probability": 0.5354238152503967
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.164
+}

@@ -1,0 +1,39 @@
+{
+  "clip_id": "a88c1c152ef5",
+  "text_asr": "It'll go okay",
+  "duration": 4.08,
+  "duration_after_vad": 1.504,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 2.11,
+      "text": " It'll go okay",
+      "avg_logprob": -0.5828232765197754,
+      "no_speech_prob": 0.05750958248972893,
+      "compression_ratio": 0.6190476190476191,
+      "words": [
+        {
+          "word": " It'll",
+          "start": 1.17,
+          "end": 1.81,
+          "probability": 0.4260256439447403
+        },
+        {
+          "word": " go",
+          "start": 1.81,
+          "end": 1.91,
+          "probability": 0.6598744988441467
+        },
+        {
+          "word": " okay",
+          "start": 1.91,
+          "end": 2.11,
+          "probability": 0.20998825132846832
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.061
+}

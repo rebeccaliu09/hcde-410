@@ -1,0 +1,123 @@
+{
+  "clip_id": "f5e6d0928869",
+  "text_asr": "If you have one or two things in your pocket is the moment to use it now",
+  "duration": 5.232,
+  "duration_after_vad": 3.968,
+  "segments": [
+    {
+      "start": 1.01,
+      "end": 4.41,
+      "text": " If you have one or two things in your pocket is the moment to use it now",
+      "avg_logprob": -0.32252577394247056,
+      "no_speech_prob": 0.04369229078292847,
+      "compression_ratio": 1.0588235294117647,
+      "words": [
+        {
+          "word": " If",
+          "start": 1.01,
+          "end": 1.73,
+          "probability": 0.30012035369873047
+        },
+        {
+          "word": " you",
+          "start": 1.73,
+          "end": 1.89,
+          "probability": 0.9861366748809814
+        },
+        {
+          "word": " have",
+          "start": 1.89,
+          "end": 1.99,
+          "probability": 0.9695385098457336
+        },
+        {
+          "word": " one",
+          "start": 1.99,
+          "end": 2.21,
+          "probability": 0.7605862021446228
+        },
+        {
+          "word": " or",
+          "start": 2.21,
+          "end": 2.31,
+          "probability": 0.956316351890564
+        },
+        {
+          "word": " two",
+          "start": 2.31,
+          "end": 2.45,
+          "probability": 0.9942502975463867
+        },
+        {
+          "word": " things",
+          "start": 2.45,
+          "end": 2.63,
+          "probability": 0.2643459141254425
+        },
+        {
+          "word": " in",
+          "start": 2.63,
+          "end": 2.85,
+          "probability": 0.9775882959365845
+        },
+        {
+          "word": " your",
+          "start": 2.85,
+          "end": 2.97,
+          "probability": 0.994685173034668
+        },
+        {
+          "word": " pocket",
+          "start": 2.97,
+          "end": 3.21,
+          "probability": 0.9811866283416748
+        },
+        {
+          "word": " is",
+          "start": 3.21,
+          "end": 3.41,
+          "probability": 0.3477957546710968
+        },
+        {
+          "word": " the",
+          "start": 3.41,
+          "end": 3.55,
+          "probability": 0.9926714897155762
+        },
+        {
+          "word": " moment",
+          "start": 3.55,
+          "end": 3.73,
+          "probability": 0.9921608567237854
+        },
+        {
+          "word": " to",
+          "start": 3.73,
+          "end": 3.93,
+          "probability": 0.9937615990638733
+        },
+        {
+          "word": " use",
+          "start": 3.93,
+          "end": 4.07,
+          "probability": 0.9987422823905945
+        },
+        {
+          "word": " it",
+          "start": 4.07,
+          "end": 4.19,
+          "probability": 0.983817458152771
+        },
+        {
+          "word": " now",
+          "start": 4.19,
+          "end": 4.41,
+          "probability": 0.9802379608154297
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.328
+}

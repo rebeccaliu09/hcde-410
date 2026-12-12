@@ -1,0 +1,57 @@
+{
+  "clip_id": "3932d95a76ca",
+  "text_asr": "Very good. Perez is seven ahead.",
+  "duration": 6.264,
+  "duration_after_vad": 3.168,
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.64,
+      "text": " Very good. Perez is seven ahead.",
+      "avg_logprob": -0.3794745152646845,
+      "no_speech_prob": 0.029474684968590736,
+      "compression_ratio": 0.8,
+      "words": [
+        {
+          "word": " Very",
+          "start": 1.1,
+          "end": 1.64,
+          "probability": 0.6292731761932373
+        },
+        {
+          "word": " good.",
+          "start": 1.64,
+          "end": 1.94,
+          "probability": 0.9842744469642639
+        },
+        {
+          "word": " Perez",
+          "start": 2.74,
+          "end": 2.74,
+          "probability": 0.9118998646736145
+        },
+        {
+          "word": " is",
+          "start": 2.74,
+          "end": 3.04,
+          "probability": 0.9913103580474854
+        },
+        {
+          "word": " seven",
+          "start": 3.04,
+          "end": 3.34,
+          "probability": 0.5755906701087952
+        },
+        {
+          "word": " ahead.",
+          "start": 3.34,
+          "end": 3.64,
+          "probability": 0.9676497578620911
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.14
+}

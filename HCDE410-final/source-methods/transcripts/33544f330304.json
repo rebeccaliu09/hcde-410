@@ -1,0 +1,99 @@
+{
+  "clip_id": "33544f330304",
+  "text_asr": "This place looks okay. He's coming towards us, so don't worry about it.",
+  "duration": 4.224,
+  "duration_after_vad": 3.104,
+  "segments": [
+    {
+      "start": 1.07,
+      "end": 3.81,
+      "text": " This place looks okay. He's coming towards us, so don't worry about it.",
+      "avg_logprob": -0.2986426864351545,
+      "no_speech_prob": 0.03670519217848778,
+      "compression_ratio": 0.9594594594594594,
+      "words": [
+        {
+          "word": " This",
+          "start": 1.07,
+          "end": 1.57,
+          "probability": 0.6023674607276917
+        },
+        {
+          "word": " place",
+          "start": 1.57,
+          "end": 1.77,
+          "probability": 0.9060759544372559
+        },
+        {
+          "word": " looks",
+          "start": 1.77,
+          "end": 1.95,
+          "probability": 0.992455005645752
+        },
+        {
+          "word": " okay.",
+          "start": 1.95,
+          "end": 2.23,
+          "probability": 0.7192586064338684
+        },
+        {
+          "word": " He's",
+          "start": 2.35,
+          "end": 2.41,
+          "probability": 0.7649118304252625
+        },
+        {
+          "word": " coming",
+          "start": 2.41,
+          "end": 2.57,
+          "probability": 0.9973975419998169
+        },
+        {
+          "word": " towards",
+          "start": 2.57,
+          "end": 2.89,
+          "probability": 0.9641039967536926
+        },
+        {
+          "word": " us,",
+          "start": 2.89,
+          "end": 3.15,
+          "probability": 0.9978653788566589
+        },
+        {
+          "word": " so",
+          "start": 3.15,
+          "end": 3.29,
+          "probability": 0.957420825958252
+        },
+        {
+          "word": " don't",
+          "start": 3.29,
+          "end": 3.39,
+          "probability": 0.9945982396602631
+        },
+        {
+          "word": " worry",
+          "start": 3.39,
+          "end": 3.49,
+          "probability": 0.9979403614997864
+        },
+        {
+          "word": " about",
+          "start": 3.49,
+          "end": 3.67,
+          "probability": 0.9707331657409668
+        },
+        {
+          "word": " it.",
+          "start": 3.67,
+          "end": 3.81,
+          "probability": 0.9939910769462585
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.385
+}

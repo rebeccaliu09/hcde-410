@@ -1,0 +1,123 @@
+{
+  "clip_id": "f9b4a7393313",
+  "text_asr": "So it's currently 42 laps to go potential risk of rain with about 20 laps to go",
+  "duration": 8.616,
+  "duration_after_vad": 5.76,
+  "segments": [
+    {
+      "start": 2.29,
+      "end": 7.65,
+      "text": " So it's currently 42 laps to go potential risk of rain with about 20 laps to go",
+      "avg_logprob": -0.1885127169745309,
+      "no_speech_prob": 0.005958078894764185,
+      "compression_ratio": 1.0675675675675675,
+      "words": [
+        {
+          "word": " So",
+          "start": 2.29,
+          "end": 2.81,
+          "probability": 0.6608086824417114
+        },
+        {
+          "word": " it's",
+          "start": 2.81,
+          "end": 2.97,
+          "probability": 0.8361083269119263
+        },
+        {
+          "word": " currently",
+          "start": 2.97,
+          "end": 3.23,
+          "probability": 0.99394291639328
+        },
+        {
+          "word": " 42",
+          "start": 3.23,
+          "end": 3.97,
+          "probability": 0.982792317867279
+        },
+        {
+          "word": " laps",
+          "start": 3.97,
+          "end": 4.21,
+          "probability": 0.9689158797264099
+        },
+        {
+          "word": " to",
+          "start": 4.21,
+          "end": 4.45,
+          "probability": 0.9978938698768616
+        },
+        {
+          "word": " go",
+          "start": 4.45,
+          "end": 4.85,
+          "probability": 0.9966339468955994
+        },
+        {
+          "word": " potential",
+          "start": 4.85,
+          "end": 5.55,
+          "probability": 0.264141708612442
+        },
+        {
+          "word": " risk",
+          "start": 5.55,
+          "end": 5.97,
+          "probability": 0.9948951601982117
+        },
+        {
+          "word": " of",
+          "start": 5.97,
+          "end": 6.11,
+          "probability": 0.9945656061172485
+        },
+        {
+          "word": " rain",
+          "start": 6.11,
+          "end": 6.27,
+          "probability": 0.9975845813751221
+        },
+        {
+          "word": " with",
+          "start": 6.27,
+          "end": 6.43,
+          "probability": 0.9504451751708984
+        },
+        {
+          "word": " about",
+          "start": 6.43,
+          "end": 6.63,
+          "probability": 0.9958034157752991
+        },
+        {
+          "word": " 20",
+          "start": 6.63,
+          "end": 7.03,
+          "probability": 0.9788483381271362
+        },
+        {
+          "word": " laps",
+          "start": 7.03,
+          "end": 7.25,
+          "probability": 0.97609543800354
+        },
+        {
+          "word": " to",
+          "start": 7.25,
+          "end": 7.41,
+          "probability": 0.998734176158905
+        },
+        {
+          "word": " go",
+          "start": 7.41,
+          "end": 7.65,
+          "probability": 0.9990886449813843
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.387
+}

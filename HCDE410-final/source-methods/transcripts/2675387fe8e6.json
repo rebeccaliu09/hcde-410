@@ -1,0 +1,183 @@
+{
+  "clip_id": "2675387fe8e6",
+  "text_asr": "I'm trying to save tires as much as possible now, but let me know when I need to push and I'll be put again if someone fits.",
+  "duration": 9.576,
+  "duration_after_vad": 8.216,
+  "segments": [
+    {
+      "start": 1.36,
+      "end": 9.06,
+      "text": " I'm trying to save tires as much as possible now, but let me know when I need to push and I'll be put again if someone fits.",
+      "avg_logprob": -0.33144137526259704,
+      "no_speech_prob": 0.05390727147459984,
+      "compression_ratio": 1.203883495145631,
+      "words": [
+        {
+          "word": " I'm",
+          "start": 1.36,
+          "end": 1.94,
+          "probability": 0.8993440568447113
+        },
+        {
+          "word": " trying",
+          "start": 1.94,
+          "end": 2.42,
+          "probability": 0.9656084775924683
+        },
+        {
+          "word": " to",
+          "start": 2.42,
+          "end": 2.52,
+          "probability": 0.995270311832428
+        },
+        {
+          "word": " save",
+          "start": 2.52,
+          "end": 2.74,
+          "probability": 0.9797576069831848
+        },
+        {
+          "word": " tires",
+          "start": 2.74,
+          "end": 2.98,
+          "probability": 0.3860599100589752
+        },
+        {
+          "word": " as",
+          "start": 2.98,
+          "end": 3.18,
+          "probability": 0.9404746890068054
+        },
+        {
+          "word": " much",
+          "start": 3.18,
+          "end": 3.26,
+          "probability": 0.9902385473251343
+        },
+        {
+          "word": " as",
+          "start": 3.26,
+          "end": 3.42,
+          "probability": 0.9968504309654236
+        },
+        {
+          "word": " possible",
+          "start": 3.42,
+          "end": 3.7,
+          "probability": 0.9852545261383057
+        },
+        {
+          "word": " now,",
+          "start": 3.7,
+          "end": 4.1,
+          "probability": 0.9566367268562317
+        },
+        {
+          "word": " but",
+          "start": 4.1,
+          "end": 4.62,
+          "probability": 0.9642184376716614
+        },
+        {
+          "word": " let",
+          "start": 4.62,
+          "end": 4.78,
+          "probability": 0.9798815250396729
+        },
+        {
+          "word": " me",
+          "start": 4.78,
+          "end": 4.9,
+          "probability": 0.9973324537277222
+        },
+        {
+          "word": " know",
+          "start": 4.9,
+          "end": 5.1,
+          "probability": 0.9937140345573425
+        },
+        {
+          "word": " when",
+          "start": 5.1,
+          "end": 5.64,
+          "probability": 0.2089160978794098
+        },
+        {
+          "word": " I",
+          "start": 5.64,
+          "end": 5.8,
+          "probability": 0.9580444097518921
+        },
+        {
+          "word": " need",
+          "start": 5.8,
+          "end": 5.92,
+          "probability": 0.9921247363090515
+        },
+        {
+          "word": " to",
+          "start": 5.92,
+          "end": 6.06,
+          "probability": 0.9434521794319153
+        },
+        {
+          "word": " push",
+          "start": 6.06,
+          "end": 6.26,
+          "probability": 0.9963427186012268
+        },
+        {
+          "word": " and",
+          "start": 6.26,
+          "end": 6.74,
+          "probability": 0.38350093364715576
+        },
+        {
+          "word": " I'll",
+          "start": 6.74,
+          "end": 7.16,
+          "probability": 0.6887346506118774
+        },
+        {
+          "word": " be",
+          "start": 7.16,
+          "end": 7.2,
+          "probability": 0.8924031257629395
+        },
+        {
+          "word": " put",
+          "start": 7.2,
+          "end": 7.4,
+          "probability": 0.7733084559440613
+        },
+        {
+          "word": " again",
+          "start": 7.4,
+          "end": 7.76,
+          "probability": 0.9157475829124451
+        },
+        {
+          "word": " if",
+          "start": 7.76,
+          "end": 8.58,
+          "probability": 0.6165003180503845
+        },
+        {
+          "word": " someone",
+          "start": 8.58,
+          "end": 8.84,
+          "probability": 0.9875596165657043
+        },
+        {
+          "word": " fits.",
+          "start": 8.84,
+          "end": 9.06,
+          "probability": 0.5847483277320862
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.585
+}

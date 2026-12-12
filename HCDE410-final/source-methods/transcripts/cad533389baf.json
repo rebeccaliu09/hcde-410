@@ -1,0 +1,199 @@
+{
+  "clip_id": "cad533389baf",
+  "text_asr": "I mean, I'm getting these brake wallings every lap at the moment. Yeah, we're just bubbling along at the top of the limits on the front left caliper.",
+  "duration": 17.424,
+  "duration_after_vad": 8.544,
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 6.08,
+      "text": " I mean, I'm getting these brake wallings every lap at the moment.",
+      "avg_logprob": -0.4105445451679684,
+      "no_speech_prob": 0.13370785117149353,
+      "compression_ratio": 1.2844827586206897,
+      "words": [
+        {
+          "word": " I",
+          "start": 2.7,
+          "end": 3.1,
+          "probability": 0.6276416778564453
+        },
+        {
+          "word": " mean,",
+          "start": 3.1,
+          "end": 3.16,
+          "probability": 0.8795416951179504
+        },
+        {
+          "word": " I'm",
+          "start": 3.24,
+          "end": 3.3,
+          "probability": 0.40991881489753723
+        },
+        {
+          "word": " getting",
+          "start": 3.3,
+          "end": 3.4,
+          "probability": 0.9444746971130371
+        },
+        {
+          "word": " these",
+          "start": 3.4,
+          "end": 3.9,
+          "probability": 0.9766814708709717
+        },
+        {
+          "word": " brake",
+          "start": 3.9,
+          "end": 4.36,
+          "probability": 0.4973619878292084
+        },
+        {
+          "word": " wallings",
+          "start": 4.36,
+          "end": 4.88,
+          "probability": 0.5044415071606636
+        },
+        {
+          "word": " every",
+          "start": 4.88,
+          "end": 5.38,
+          "probability": 0.895889163017273
+        },
+        {
+          "word": " lap",
+          "start": 5.38,
+          "end": 5.56,
+          "probability": 0.8372099995613098
+        },
+        {
+          "word": " at",
+          "start": 5.56,
+          "end": 5.7,
+          "probability": 0.9820019006729126
+        },
+        {
+          "word": " the",
+          "start": 5.7,
+          "end": 5.82,
+          "probability": 0.9973183274269104
+        },
+        {
+          "word": " moment.",
+          "start": 5.82,
+          "end": 6.08,
+          "probability": 0.9988349080085754
+        }
+      ]
+    },
+    {
+      "start": 12.07,
+      "end": 15.67,
+      "text": " Yeah, we're just bubbling along at the top of the limits on the front left caliper.",
+      "avg_logprob": -0.4105445451679684,
+      "no_speech_prob": 0.13370785117149353,
+      "compression_ratio": 1.2844827586206897,
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 12.07,
+          "end": 12.19,
+          "probability": 0.11219814419746399
+        },
+        {
+          "word": " we're",
+          "start": 12.33,
+          "end": 12.75,
+          "probability": 0.9705455601215363
+        },
+        {
+          "word": " just",
+          "start": 12.75,
+          "end": 12.93,
+          "probability": 0.9958837628364563
+        },
+        {
+          "word": " bubbling",
+          "start": 12.93,
+          "end": 13.25,
+          "probability": 0.6609164476394653
+        },
+        {
+          "word": " along",
+          "start": 13.25,
+          "end": 13.47,
+          "probability": 0.9721401333808899
+        },
+        {
+          "word": " at",
+          "start": 13.47,
+          "end": 13.59,
+          "probability": 0.8311360478401184
+        },
+        {
+          "word": " the",
+          "start": 13.59,
+          "end": 13.71,
+          "probability": 0.9959897398948669
+        },
+        {
+          "word": " top",
+          "start": 13.71,
+          "end": 13.79,
+          "probability": 0.9959509372711182
+        },
+        {
+          "word": " of",
+          "start": 13.79,
+          "end": 13.97,
+          "probability": 0.9923485517501831
+        },
+        {
+          "word": " the",
+          "start": 13.97,
+          "end": 13.99,
+          "probability": 0.9832581877708435
+        },
+        {
+          "word": " limits",
+          "start": 13.99,
+          "end": 14.23,
+          "probability": 0.9858301281929016
+        },
+        {
+          "word": " on",
+          "start": 14.23,
+          "end": 14.93,
+          "probability": 0.7974362969398499
+        },
+        {
+          "word": " the",
+          "start": 14.93,
+          "end": 15.07,
+          "probability": 0.9983571171760559
+        },
+        {
+          "word": " front",
+          "start": 15.07,
+          "end": 15.19,
+          "probability": 0.9833405613899231
+        },
+        {
+          "word": " left",
+          "start": 15.19,
+          "end": 15.37,
+          "probability": 0.6377711892127991
+        },
+        {
+          "word": " caliper.",
+          "start": 15.37,
+          "end": 15.67,
+          "probability": 0.7405519485473633
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.769
+}

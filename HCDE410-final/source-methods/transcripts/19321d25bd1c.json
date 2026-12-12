@@ -1,0 +1,111 @@
+{
+  "clip_id": "19321d25bd1c",
+  "text_asr": "I know, suggest red a7, red a7, you're one of the quickest cars out there.",
+  "duration": 7.656,
+  "duration_after_vad": 4.704,
+  "segments": [
+    {
+      "start": 1.65,
+      "end": 5.81,
+      "text": " I know, suggest red a7, red a7, you're one of the quickest cars out there.",
+      "avg_logprob": -0.34276619911193845,
+      "no_speech_prob": 0.03268042579293251,
+      "compression_ratio": 1.0724637681159421,
+      "words": [
+        {
+          "word": " I",
+          "start": 1.65,
+          "end": 2.11,
+          "probability": 0.469103068113327
+        },
+        {
+          "word": " know,",
+          "start": 2.11,
+          "end": 2.27,
+          "probability": 0.49160251021385193
+        },
+        {
+          "word": " suggest",
+          "start": 2.53,
+          "end": 2.55,
+          "probability": 0.715925931930542
+        },
+        {
+          "word": " red",
+          "start": 2.55,
+          "end": 2.87,
+          "probability": 0.46947020292282104
+        },
+        {
+          "word": " a7,",
+          "start": 2.87,
+          "end": 3.41,
+          "probability": 0.7631150782108307
+        },
+        {
+          "word": " red",
+          "start": 3.59,
+          "end": 3.69,
+          "probability": 0.8629857301712036
+        },
+        {
+          "word": " a7,",
+          "start": 3.69,
+          "end": 4.21,
+          "probability": 0.9965828061103821
+        },
+        {
+          "word": " you're",
+          "start": 4.35,
+          "end": 4.59,
+          "probability": 0.9136122167110443
+        },
+        {
+          "word": " one",
+          "start": 4.59,
+          "end": 4.71,
+          "probability": 0.9904335737228394
+        },
+        {
+          "word": " of",
+          "start": 4.71,
+          "end": 4.79,
+          "probability": 0.9924246072769165
+        },
+        {
+          "word": " the",
+          "start": 4.79,
+          "end": 4.89,
+          "probability": 0.997380793094635
+        },
+        {
+          "word": " quickest",
+          "start": 4.89,
+          "end": 5.07,
+          "probability": 0.9976389408111572
+        },
+        {
+          "word": " cars",
+          "start": 5.07,
+          "end": 5.41,
+          "probability": 0.9942265748977661
+        },
+        {
+          "word": " out",
+          "start": 5.41,
+          "end": 5.61,
+          "probability": 0.9971025586128235
+        },
+        {
+          "word": " there.",
+          "start": 5.61,
+          "end": 5.81,
+          "probability": 0.9946584105491638
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.406
+}

@@ -1,0 +1,57 @@
+{
+  "clip_id": "a2d1fe70d00a",
+  "text_asr": "Front, left, east road, wiggle, wiggle.",
+  "duration": 3.624,
+  "duration_after_vad": 2.144,
+  "segments": [
+    {
+      "start": 1.42,
+      "end": 3.0,
+      "text": " Front, left, east road, wiggle, wiggle.",
+      "avg_logprob": -0.5997714959084988,
+      "no_speech_prob": 0.07809605449438095,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " Front,",
+          "start": 1.42,
+          "end": 1.96,
+          "probability": 0.578330397605896
+        },
+        {
+          "word": " left,",
+          "start": 2.06,
+          "end": 2.14,
+          "probability": 0.9205821752548218
+        },
+        {
+          "word": " east",
+          "start": 2.3,
+          "end": 2.32,
+          "probability": 0.8017213940620422
+        },
+        {
+          "word": " road,",
+          "start": 2.32,
+          "end": 2.52,
+          "probability": 0.5104790925979614
+        },
+        {
+          "word": " wiggle,",
+          "start": 2.6,
+          "end": 2.76,
+          "probability": 0.658000111579895
+        },
+        {
+          "word": " wiggle.",
+          "start": 2.86,
+          "end": 3.0,
+          "probability": 0.9946010708808899
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.245
+}

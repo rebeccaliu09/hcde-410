@@ -1,0 +1,175 @@
+{
+  "clip_id": "f22fb73e864f",
+  "text_asr": "Nice job so far. Clearing a few cars behind. Next group of cars is Piastre and the Ries P11 that we need to clear.",
+  "duration": 11.376,
+  "duration_after_vad": 9.376,
+  "segments": [
+    {
+      "start": 0.91,
+      "end": 6.89,
+      "text": " Nice job so far. Clearing a few cars behind. Next group of cars is Piastre and",
+      "avg_logprob": -0.42902426139728445,
+      "no_speech_prob": 0.11919045448303223,
+      "compression_ratio": 1.175257731958763,
+      "words": [
+        {
+          "word": " Nice",
+          "start": 0.91,
+          "end": 1.55,
+          "probability": 0.7407995462417603
+        },
+        {
+          "word": " job",
+          "start": 1.55,
+          "end": 1.71,
+          "probability": 0.9910624027252197
+        },
+        {
+          "word": " so",
+          "start": 1.71,
+          "end": 1.85,
+          "probability": 0.9068520069122314
+        },
+        {
+          "word": " far.",
+          "start": 1.85,
+          "end": 2.07,
+          "probability": 0.989482045173645
+        },
+        {
+          "word": " Clearing",
+          "start": 2.53,
+          "end": 2.69,
+          "probability": 0.9358321726322174
+        },
+        {
+          "word": " a",
+          "start": 2.69,
+          "end": 2.81,
+          "probability": 0.9865133166313171
+        },
+        {
+          "word": " few",
+          "start": 2.81,
+          "end": 2.93,
+          "probability": 0.9979479908943176
+        },
+        {
+          "word": " cars",
+          "start": 2.93,
+          "end": 3.15,
+          "probability": 0.9959371089935303
+        },
+        {
+          "word": " behind.",
+          "start": 3.15,
+          "end": 3.61,
+          "probability": 0.9902375340461731
+        },
+        {
+          "word": " Next",
+          "start": 4.57,
+          "end": 4.67,
+          "probability": 0.8856856822967529
+        },
+        {
+          "word": " group",
+          "start": 4.67,
+          "end": 4.93,
+          "probability": 0.979425847530365
+        },
+        {
+          "word": " of",
+          "start": 4.93,
+          "end": 5.13,
+          "probability": 0.9891897439956665
+        },
+        {
+          "word": " cars",
+          "start": 5.13,
+          "end": 5.35,
+          "probability": 0.9913908243179321
+        },
+        {
+          "word": " is",
+          "start": 5.35,
+          "end": 5.65,
+          "probability": 0.9840638637542725
+        },
+        {
+          "word": " Piastre",
+          "start": 5.65,
+          "end": 6.53,
+          "probability": 0.6450411180655161
+        },
+        {
+          "word": " and",
+          "start": 6.53,
+          "end": 6.89,
+          "probability": 0.9281020760536194
+        }
+      ]
+    },
+    {
+      "start": 6.89,
+      "end": 9.73,
+      "text": " the Ries P11 that we need to clear.",
+      "avg_logprob": -0.42902426139728445,
+      "no_speech_prob": 0.11919045448303223,
+      "compression_ratio": 1.175257731958763,
+      "words": [
+        {
+          "word": " the",
+          "start": 6.89,
+          "end": 7.07,
+          "probability": 0.15524552762508392
+        },
+        {
+          "word": " Ries",
+          "start": 7.07,
+          "end": 7.47,
+          "probability": 0.48559989035129547
+        },
+        {
+          "word": " P11",
+          "start": 7.47,
+          "end": 8.83,
+          "probability": 0.6816028952598572
+        },
+        {
+          "word": " that",
+          "start": 8.83,
+          "end": 9.03,
+          "probability": 0.7750580310821533
+        },
+        {
+          "word": " we",
+          "start": 9.03,
+          "end": 9.17,
+          "probability": 0.7147079110145569
+        },
+        {
+          "word": " need",
+          "start": 9.17,
+          "end": 9.43,
+          "probability": 0.9270002841949463
+        },
+        {
+          "word": " to",
+          "start": 9.43,
+          "end": 9.55,
+          "probability": 0.9936502575874329
+        },
+        {
+          "word": " clear.",
+          "start": 9.55,
+          "end": 9.73,
+          "probability": 0.9893748760223389
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.692
+}

@@ -1,0 +1,133 @@
+{
+  "clip_id": "c541d72feac8",
+  "text_asr": "Just go over the debris before they just strike the fires please. Yep, we're looking at it.",
+  "duration": 5.952,
+  "duration_after_vad": 4.8,
+  "segments": [
+    {
+      "start": 1.07,
+      "end": 4.61,
+      "text": " Just go over the debris before they just strike the fires please.",
+      "avg_logprob": -0.5965569271491125,
+      "no_speech_prob": 0.13414794206619263,
+      "compression_ratio": 1.0963855421686748,
+      "words": [
+        {
+          "word": " Just",
+          "start": 1.07,
+          "end": 1.79,
+          "probability": 0.04962947219610214
+        },
+        {
+          "word": " go",
+          "start": 1.79,
+          "end": 2.05,
+          "probability": 0.8028222918510437
+        },
+        {
+          "word": " over",
+          "start": 2.05,
+          "end": 2.19,
+          "probability": 0.9537267684936523
+        },
+        {
+          "word": " the",
+          "start": 2.19,
+          "end": 2.35,
+          "probability": 0.46008574962615967
+        },
+        {
+          "word": " debris",
+          "start": 2.35,
+          "end": 2.55,
+          "probability": 0.5572096705436707
+        },
+        {
+          "word": " before",
+          "start": 2.55,
+          "end": 2.93,
+          "probability": 0.8066399693489075
+        },
+        {
+          "word": " they",
+          "start": 2.93,
+          "end": 3.13,
+          "probability": 0.5875769257545471
+        },
+        {
+          "word": " just",
+          "start": 3.13,
+          "end": 3.51,
+          "probability": 0.23328524827957153
+        },
+        {
+          "word": " strike",
+          "start": 3.51,
+          "end": 3.79,
+          "probability": 0.8332660794258118
+        },
+        {
+          "word": " the",
+          "start": 3.79,
+          "end": 3.95,
+          "probability": 0.9823821187019348
+        },
+        {
+          "word": " fires",
+          "start": 3.95,
+          "end": 4.27,
+          "probability": 0.8024365305900574
+        },
+        {
+          "word": " please.",
+          "start": 4.27,
+          "end": 4.61,
+          "probability": 0.4934648871421814
+        }
+      ]
+    },
+    {
+      "start": 4.75,
+      "end": 5.57,
+      "text": " Yep, we're looking at it.",
+      "avg_logprob": -0.5965569271491125,
+      "no_speech_prob": 0.13414794206619263,
+      "compression_ratio": 1.0963855421686748,
+      "words": [
+        {
+          "word": " Yep,",
+          "start": 4.75,
+          "end": 4.79,
+          "probability": 0.35714665055274963
+        },
+        {
+          "word": " we're",
+          "start": 4.89,
+          "end": 5.01,
+          "probability": 0.8752990067005157
+        },
+        {
+          "word": " looking",
+          "start": 5.01,
+          "end": 5.11,
+          "probability": 0.9977595806121826
+        },
+        {
+          "word": " at",
+          "start": 5.11,
+          "end": 5.27,
+          "probability": 0.9982477426528931
+        },
+        {
+          "word": " it.",
+          "start": 5.27,
+          "end": 5.57,
+          "probability": 0.9964616894721985
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.458
+}

@@ -1,0 +1,75 @@
+{
+  "clip_id": "99520f3acdd9",
+  "text_asr": "Gazzi's backing me up I reckon, I'm sure why.",
+  "duration": 6.984,
+  "duration_after_vad": 3.52,
+  "segments": [
+    {
+      "start": 1.65,
+      "end": 6.19,
+      "text": " Gazzi's backing me up I reckon, I'm sure why.",
+      "avg_logprob": -0.6539400683508979,
+      "no_speech_prob": 0.21854054927825928,
+      "compression_ratio": 0.8490566037735849,
+      "words": [
+        {
+          "word": " Gazzi's",
+          "start": 1.65,
+          "end": 2.05,
+          "probability": 0.3486581388860941
+        },
+        {
+          "word": " backing",
+          "start": 2.05,
+          "end": 2.23,
+          "probability": 0.8529701828956604
+        },
+        {
+          "word": " me",
+          "start": 2.23,
+          "end": 2.45,
+          "probability": 0.9917592406272888
+        },
+        {
+          "word": " up",
+          "start": 2.45,
+          "end": 2.55,
+          "probability": 0.49470070004463196
+        },
+        {
+          "word": " I",
+          "start": 2.55,
+          "end": 2.71,
+          "probability": 0.6095830798149109
+        },
+        {
+          "word": " reckon,",
+          "start": 2.71,
+          "end": 2.93,
+          "probability": 0.9937838315963745
+        },
+        {
+          "word": " I'm",
+          "start": 4.69,
+          "end": 5.59,
+          "probability": 0.9194415211677551
+        },
+        {
+          "word": " sure",
+          "start": 5.59,
+          "end": 5.77,
+          "probability": 0.9476017951965332
+        },
+        {
+          "word": " why.",
+          "start": 5.77,
+          "end": 6.19,
+          "probability": 0.8010088205337524
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.475
+}

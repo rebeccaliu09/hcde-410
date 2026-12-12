@@ -1,0 +1,57 @@
+{
+  "clip_id": "d28cb76824ff",
+  "text_asr": "People are graining on the medium.",
+  "duration": 4.032,
+  "duration_after_vad": 2.864,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 3.41,
+      "text": " People are graining on the medium.",
+      "avg_logprob": -0.4921975460919467,
+      "no_speech_prob": 0.06408338248729706,
+      "compression_ratio": 0.8095238095238095,
+      "words": [
+        {
+          "word": " People",
+          "start": 1.17,
+          "end": 1.81,
+          "probability": 0.8353878259658813
+        },
+        {
+          "word": " are",
+          "start": 1.81,
+          "end": 2.25,
+          "probability": 0.9857595562934875
+        },
+        {
+          "word": " graining",
+          "start": 2.25,
+          "end": 2.59,
+          "probability": 0.6079030483961105
+        },
+        {
+          "word": " on",
+          "start": 2.59,
+          "end": 2.77,
+          "probability": 0.8726268410682678
+        },
+        {
+          "word": " the",
+          "start": 2.77,
+          "end": 3.01,
+          "probability": 0.926985502243042
+        },
+        {
+          "word": " medium.",
+          "start": 3.01,
+          "end": 3.41,
+          "probability": 0.9649443030357361
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.14
+}

@@ -1,0 +1,93 @@
+{
+  "clip_id": "ede3bfdcbb7a",
+  "text_asr": "The Williams in front of me is having some real left graining",
+  "duration": 6.504,
+  "duration_after_vad": 4.416,
+  "segments": [
+    {
+      "start": 1.68,
+      "end": 5.56,
+      "text": " The Williams in front of me is having some real left graining",
+      "avg_logprob": -0.3997670765966177,
+      "no_speech_prob": 0.013490302488207817,
+      "compression_ratio": 1.0,
+      "words": [
+        {
+          "word": " The",
+          "start": 1.68,
+          "end": 2.24,
+          "probability": 0.7909024357795715
+        },
+        {
+          "word": " Williams",
+          "start": 2.24,
+          "end": 2.62,
+          "probability": 0.9760710000991821
+        },
+        {
+          "word": " in",
+          "start": 2.62,
+          "end": 2.92,
+          "probability": 0.08421150594949722
+        },
+        {
+          "word": " front",
+          "start": 2.92,
+          "end": 3.2,
+          "probability": 0.9987012147903442
+        },
+        {
+          "word": " of",
+          "start": 3.2,
+          "end": 3.34,
+          "probability": 0.9887841939926147
+        },
+        {
+          "word": " me",
+          "start": 3.34,
+          "end": 3.5,
+          "probability": 0.9867522716522217
+        },
+        {
+          "word": " is",
+          "start": 3.5,
+          "end": 3.7,
+          "probability": 0.946239709854126
+        },
+        {
+          "word": " having",
+          "start": 3.7,
+          "end": 3.96,
+          "probability": 0.991226851940155
+        },
+        {
+          "word": " some",
+          "start": 3.96,
+          "end": 4.36,
+          "probability": 0.9660618901252747
+        },
+        {
+          "word": " real",
+          "start": 4.36,
+          "end": 5.04,
+          "probability": 0.48006051778793335
+        },
+        {
+          "word": " left",
+          "start": 5.04,
+          "end": 5.28,
+          "probability": 0.9600046277046204
+        },
+        {
+          "word": " graining",
+          "start": 5.28,
+          "end": 5.56,
+          "probability": 0.6132115870714188
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.461
+}

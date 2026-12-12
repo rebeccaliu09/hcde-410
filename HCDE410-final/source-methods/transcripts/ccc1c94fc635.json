@@ -1,0 +1,117 @@
+{
+  "clip_id": "ccc1c94fc635",
+  "text_asr": "We've got three warnings now for turns 10 and 11, so be very careful there, please.",
+  "duration": 8.88,
+  "duration_after_vad": 7.616,
+  "segments": [
+    {
+      "start": 1.23,
+      "end": 7.95,
+      "text": " We've got three warnings now for turns 10 and 11, so be very careful there, please.",
+      "avg_logprob": -0.40236406740934955,
+      "no_speech_prob": 0.054405469447374344,
+      "compression_ratio": 1.0375,
+      "words": [
+        {
+          "word": " We've",
+          "start": 1.23,
+          "end": 2.17,
+          "probability": 0.23062436655163765
+        },
+        {
+          "word": " got",
+          "start": 2.17,
+          "end": 2.21,
+          "probability": 0.9826372265815735
+        },
+        {
+          "word": " three",
+          "start": 2.21,
+          "end": 3.81,
+          "probability": 0.822260856628418
+        },
+        {
+          "word": " warnings",
+          "start": 3.81,
+          "end": 4.29,
+          "probability": 0.9091113805770874
+        },
+        {
+          "word": " now",
+          "start": 4.29,
+          "end": 4.57,
+          "probability": 0.9529942274093628
+        },
+        {
+          "word": " for",
+          "start": 4.57,
+          "end": 4.95,
+          "probability": 0.9461039304733276
+        },
+        {
+          "word": " turns",
+          "start": 4.95,
+          "end": 5.51,
+          "probability": 0.26552674174308777
+        },
+        {
+          "word": " 10",
+          "start": 5.51,
+          "end": 5.85,
+          "probability": 0.7418352961540222
+        },
+        {
+          "word": " and",
+          "start": 5.85,
+          "end": 6.07,
+          "probability": 0.9690902233123779
+        },
+        {
+          "word": " 11,",
+          "start": 6.07,
+          "end": 6.27,
+          "probability": 0.9956042766571045
+        },
+        {
+          "word": " so",
+          "start": 6.53,
+          "end": 6.61,
+          "probability": 0.9743913412094116
+        },
+        {
+          "word": " be",
+          "start": 6.61,
+          "end": 6.87,
+          "probability": 0.8517484068870544
+        },
+        {
+          "word": " very",
+          "start": 6.87,
+          "end": 7.29,
+          "probability": 0.8857161402702332
+        },
+        {
+          "word": " careful",
+          "start": 7.29,
+          "end": 7.53,
+          "probability": 0.9794347882270813
+        },
+        {
+          "word": " there,",
+          "start": 7.53,
+          "end": 7.75,
+          "probability": 0.9023204445838928
+        },
+        {
+          "word": " please.",
+          "start": 7.77,
+          "end": 7.95,
+          "probability": 0.9974433183670044
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.399
+}

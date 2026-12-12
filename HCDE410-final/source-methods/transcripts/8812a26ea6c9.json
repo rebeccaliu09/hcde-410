@@ -1,0 +1,81 @@
+{
+  "clip_id": "8812a26ea6c9",
+  "text_asr": "There's a yellow flag after turn one, could be debris.",
+  "duration": 4.968,
+  "duration_after_vad": 3.712,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 4.26,
+      "text": " There's a yellow flag after turn one, could be debris.",
+      "avg_logprob": -0.43862116523087025,
+      "no_speech_prob": 0.03903207555413246,
+      "compression_ratio": 0.8709677419354839,
+      "words": [
+        {
+          "word": " There's",
+          "start": 1.2,
+          "end": 1.96,
+          "probability": 0.5624243691563606
+        },
+        {
+          "word": " a",
+          "start": 1.96,
+          "end": 2.04,
+          "probability": 0.9898480772972107
+        },
+        {
+          "word": " yellow",
+          "start": 2.04,
+          "end": 2.22,
+          "probability": 0.9576631188392639
+        },
+        {
+          "word": " flag",
+          "start": 2.22,
+          "end": 2.56,
+          "probability": 0.9993506073951721
+        },
+        {
+          "word": " after",
+          "start": 2.56,
+          "end": 2.94,
+          "probability": 0.771124541759491
+        },
+        {
+          "word": " turn",
+          "start": 2.94,
+          "end": 3.22,
+          "probability": 0.9077796936035156
+        },
+        {
+          "word": " one,",
+          "start": 3.22,
+          "end": 3.58,
+          "probability": 0.7342070937156677
+        },
+        {
+          "word": " could",
+          "start": 3.76,
+          "end": 3.82,
+          "probability": 0.932028591632843
+        },
+        {
+          "word": " be",
+          "start": 3.82,
+          "end": 4.0,
+          "probability": 0.9980158805847168
+        },
+        {
+          "word": " debris.",
+          "start": 4.0,
+          "end": 4.26,
+          "probability": 0.9540601372718811
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.302
+}

@@ -1,0 +1,123 @@
+{
+  "clip_id": "cdf15a307e75",
+  "text_asr": "to go over the debris before they just strike the fires please yeah we're looking at it",
+  "duration": 14.496,
+  "duration_after_vad": 4.768,
+  "segments": [
+    {
+      "start": 9.3,
+      "end": 13.72,
+      "text": " to go over the debris before they just strike the fires please yeah we're looking at it",
+      "avg_logprob": -0.6401340734390986,
+      "no_speech_prob": 0.1108492910861969,
+      "compression_ratio": 1.144736842105263,
+      "words": [
+        {
+          "word": " to",
+          "start": 9.3,
+          "end": 10.04,
+          "probability": 0.05819334462285042
+        },
+        {
+          "word": " go",
+          "start": 10.04,
+          "end": 10.26,
+          "probability": 0.8465296626091003
+        },
+        {
+          "word": " over",
+          "start": 10.26,
+          "end": 10.42,
+          "probability": 0.9456143379211426
+        },
+        {
+          "word": " the",
+          "start": 10.42,
+          "end": 10.56,
+          "probability": 0.7310429215431213
+        },
+        {
+          "word": " debris",
+          "start": 10.56,
+          "end": 10.78,
+          "probability": 0.6439796686172485
+        },
+        {
+          "word": " before",
+          "start": 10.78,
+          "end": 11.16,
+          "probability": 0.8369824290275574
+        },
+        {
+          "word": " they",
+          "start": 11.16,
+          "end": 11.36,
+          "probability": 0.4778901934623718
+        },
+        {
+          "word": " just",
+          "start": 11.36,
+          "end": 11.72,
+          "probability": 0.3585411012172699
+        },
+        {
+          "word": " strike",
+          "start": 11.72,
+          "end": 12.0,
+          "probability": 0.6822855472564697
+        },
+        {
+          "word": " the",
+          "start": 12.0,
+          "end": 12.16,
+          "probability": 0.9795113801956177
+        },
+        {
+          "word": " fires",
+          "start": 12.16,
+          "end": 12.52,
+          "probability": 0.6910821795463562
+        },
+        {
+          "word": " please",
+          "start": 12.52,
+          "end": 12.82,
+          "probability": 0.4905526340007782
+        },
+        {
+          "word": " yeah",
+          "start": 12.82,
+          "end": 13.02,
+          "probability": 0.24153123795986176
+        },
+        {
+          "word": " we're",
+          "start": 13.02,
+          "end": 13.26,
+          "probability": 0.8665968179702759
+        },
+        {
+          "word": " looking",
+          "start": 13.26,
+          "end": 13.34,
+          "probability": 0.9990068078041077
+        },
+        {
+          "word": " at",
+          "start": 13.34,
+          "end": 13.5,
+          "probability": 0.9990969896316528
+        },
+        {
+          "word": " it",
+          "start": 13.5,
+          "end": 13.72,
+          "probability": 0.9978237152099609
+        }
+      ]
+    }
+  ],
+  "review_flags": [],
+  "human_review_status": "not_reviewed",
+  "elapsed_seconds": 1.384
+}
