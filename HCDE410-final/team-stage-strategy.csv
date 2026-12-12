@@ -1,0 +1,31 @@
+team,stage,nonempty_transcripts,strategy_candidates,share,explicit_decision_count
+Mercedes,early,9,0,0.0,0
+Mercedes,middle,10,1,0.1,0
+Mercedes,late,9,1,0.1111111111111111,1
+McLaren,early,3,0,0.0,0
+McLaren,middle,2,0,0.0,0
+McLaren,late,2,0,0.0,0
+Ferrari,early,14,5,0.35714285714285715,3
+Ferrari,middle,5,0,0.0,0
+Ferrari,late,5,2,0.4,2
+Red Bull Racing,early,2,0,0.0,0
+Red Bull Racing,middle,15,4,0.26666666666666666,4
+Red Bull Racing,late,4,2,0.5,2
+Haas F1 Team,early,7,0,0.0,0
+Haas F1 Team,middle,3,0,0.0,0
+Haas F1 Team,late,5,2,0.4,1
+Alpine,early,8,0,0.0,0
+Alpine,middle,4,0,0.0,0
+Alpine,late,2,0,0.0,0
+Alfa Romeo,early,4,0,0.0,0
+Alfa Romeo,middle,8,1,0.125,1
+Alfa Romeo,late,1,0,0.0,0
+Aston Martin,early,4,0,0.0,0
+Aston Martin,middle,5,0,0.0,0
+Aston Martin,late,3,0,0.0,0
+AlphaTauri,early,2,0,0.0,0
+AlphaTauri,middle,3,0,0.0,0
+AlphaTauri,late,3,0,0.0,0
+Williams,early,2,0,0.0,0
+Williams,middle,2,0,0.0,0
+Williams,late,3,0,0.0,0

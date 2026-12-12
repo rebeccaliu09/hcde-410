@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "method": "nbclient executed in a fresh copied project; Python 3.11 kernel; no MP3s or model files; checked all code cells and exact equality of both regenerated JSON result files",
+  "code_cells": 8,
+  "embedded_png_outputs": 3,
+  "human_audio_review": false,
+  "note": "Kernel shutdown emitted a sandbox process-enumeration warning after successful execution; a standalone text-report HTML was exported separately."
+}

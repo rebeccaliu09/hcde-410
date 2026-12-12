@@ -1,0 +1,26 @@
+{
+  "scope": "Only the 18 previously strategy-labelled snippets, not an exhaustive reclassification of all 149 transcripts. Multiple subtypes allowed. All labels are exploratory and unverified.",
+  "subtypes": {
+    "position_timing": {
+      "label": "Position / pit timing",
+      "include": "Explicit link between a pit option/timing and overtaking, relative position or traffic.",
+      "exclude": "A lap-time or rival-stop update without an explicit own-car pit-position comparison."
+    },
+    "tyre_information": {
+      "label": "Tyre / rival-stop information",
+      "include": "Report or question about tyres currently used or a rival\u2019s stop.",
+      "exclude": "Do not treat information by itself as an explicit own-car decision."
+    },
+    "action_call": {
+      "label": "Pit / stay-out / contingency call",
+      "include": "Explicit pit/stay-out instruction, conditional call to pit, or a named contingency plan.",
+      "exclude": "Tyre evaluation alone; speculative plan details not stated in the snippet."
+    },
+    "wet_choice": {
+      "label": "Wet-tyre suitability / choice",
+      "include": "Explicit discussion of an intermediate/full-wet option, including continued suitability or readiness to switch; uncertain extremes wording is flagged.",
+      "exclude": "Only reporting that another car is on dry tyres, or describing the temperature of tyres already fitted without evaluating an option."
+    }
+  },
+  "decision_rule": "An explicit own-car pit/stay-out choice, conditional trade-off, tyre-option evaluation, or alternative-plan discussion is required. Rival status updates and tyre-status queries alone are context-only. This is a sensitivity definition, not a validated ground truth."
+}

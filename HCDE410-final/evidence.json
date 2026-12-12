@@ -1,0 +1,257 @@
+{
+  "scope": "Descriptive comparisons under the saved race-time boundaries; no causal or exposure-adjusted inference.",
+  "raw_records": 5364,
+  "in_race_recordings": 3827,
+  "usable_sessions": 45,
+  "top_four_teams": [
+    [
+      "Mercedes",
+      623
+    ],
+    [
+      "McLaren",
+      619
+    ],
+    [
+      "Ferrari",
+      492
+    ],
+    [
+      "Red Bull Racing",
+      484
+    ]
+  ],
+  "top_four_total": 2218,
+  "top_four_share": 0.5795662398745753,
+  "pairs": {
+    "McLaren": {
+      "drivers": [
+        "NOR",
+        "PIA"
+      ],
+      "recordings": {
+        "NOR": 411,
+        "PIA": 208
+      },
+      "first_driver_share": 0.6639741518578353,
+      "sessions": 45,
+      "race_comparisons": {
+        "first_more": 38,
+        "second_more": 6,
+        "tie": 1
+      },
+      "by_season": {
+        "2023": {
+          "NOR": 155,
+          "PIA": 75
+        },
+        "2024": {
+          "NOR": 256,
+          "PIA": 133
+        }
+      }
+    },
+    "Mercedes": {
+      "drivers": [
+        "HAM",
+        "RUS"
+      ],
+      "recordings": {
+        "HAM": 320,
+        "RUS": 303
+      },
+      "first_driver_share": 0.5136436597110754,
+      "sessions": 45,
+      "race_comparisons": {
+        "first_more": 20,
+        "second_more": 19,
+        "tie": 6
+      },
+      "by_season": {
+        "2023": {
+          "HAM": 173,
+          "RUS": 167
+        },
+        "2024": {
+          "HAM": 147,
+          "RUS": 136
+        }
+      }
+    }
+  },
+  "stages": {
+    "all": {
+      "sessions": 45,
+      "recordings": [
+        1379,
+        1365,
+        1083
+      ],
+      "shares": [
+        0.3603344656388816,
+        0.3566762477136138,
+        0.28298928664750456
+      ],
+      "median_shares": [
+        0.35507246376811596,
+        0.35135135135135137,
+        0.2894736842105263
+      ],
+      "early_more_than_late": 31,
+      "late_more_than_early": 12,
+      "early_late_tie": 2
+    },
+    "2023": {
+      "sessions": 22,
+      "recordings": [
+        718,
+        722,
+        577
+      ],
+      "shares": [
+        0.3559742191373327,
+        0.3579573624194348,
+        0.2860684184432325
+      ],
+      "median_shares": [
+        0.34265082692755644,
+        0.35619047619047617,
+        0.28492375799311365
+      ],
+      "early_more_than_late": 15,
+      "late_more_than_early": 6,
+      "early_late_tie": 1
+    },
+    "2024": {
+      "sessions": 23,
+      "recordings": [
+        661,
+        643,
+        506
+      ],
+      "shares": [
+        0.3651933701657459,
+        0.3552486187845304,
+        0.2795580110497238
+      ],
+      "median_shares": [
+        0.3611111111111111,
+        0.3448275862068966,
+        0.2897196261682243
+      ],
+      "early_more_than_late": 16,
+      "late_more_than_early": 6,
+      "early_late_tie": 1
+    }
+  },
+  "monaco": {
+    "all_recording_counts": [
+      61,
+      59,
+      39
+    ],
+    "all_recordings": 159,
+    "nonempty_transcripts": 149,
+    "stage_denominators": {
+      "early": 55,
+      "middle": 57,
+      "late": 37
+    },
+    "topics": [
+      {
+        "code": "car_state",
+        "label": "Car / tyre state & adjustments",
+        "counts": {
+          "early": 22,
+          "middle": 11,
+          "late": 11
+        },
+        "shares": {
+          "early": 0.4,
+          "middle": 0.19298245614035087,
+          "late": 0.2972972972972973
+        }
+      },
+      {
+        "code": "weather",
+        "label": "Weather / track conditions",
+        "counts": {
+          "early": 3,
+          "middle": 10,
+          "late": 6
+        },
+        "shares": {
+          "early": 0.05454545454545454,
+          "middle": 0.17543859649122806,
+          "late": 0.16216216216216217
+        }
+      },
+      {
+        "code": "strategy",
+        "label": "Strategy / pit decisions",
+        "counts": {
+          "early": 5,
+          "middle": 6,
+          "late": 7
+        },
+        "shares": {
+          "early": 0.09090909090909091,
+          "middle": 0.10526315789473684,
+          "late": 0.1891891891891892
+        }
+      },
+      {
+        "code": "traffic",
+        "label": "Traffic / pace / positioning",
+        "counts": {
+          "early": 10,
+          "middle": 15,
+          "late": 9
+        },
+        "shares": {
+          "early": 0.18181818181818182,
+          "middle": 0.2631578947368421,
+          "late": 0.24324324324324326
+        }
+      },
+      {
+        "code": "rules_incidents",
+        "label": "Incidents / flags / rules",
+        "counts": {
+          "early": 9,
+          "middle": 5,
+          "late": 2
+        },
+        "shares": {
+          "early": 0.16363636363636364,
+          "middle": 0.08771929824561403,
+          "late": 0.05405405405405406
+        }
+      },
+      {
+        "code": "other",
+        "label": "Other / insufficient context",
+        "counts": {
+          "early": 15,
+          "middle": 16,
+          "late": 9
+        },
+        "shares": {
+          "early": 0.2727272727272727,
+          "middle": 0.2807017543859649,
+          "late": 0.24324324324324326
+        }
+      }
+    ],
+    "audio_review_status_counts": {
+      "not_reviewed": 149
+    }
+  },
+  "input_sha256": {
+    "audio-audit.json": "40a6ac6e66194225f235d1ab1b84ca3ec88511328ed101cbd4baecface2f0a6f",
+    "content-analysis-draft.json": "3239ab7113b95864ecdf3cbe8f87258b7c2693eacfb75f9e101528ef0f708a27",
+    "manifest.json": "ca7068ae84cd84288903261945c4e31cff16dd59a40ec5ca1a7c224d4ea578bc",
+    "radio.json": "0bb9c95d823189c71518cbecc91c596dd1e2444a71584c0c594a8d2ab70af0b0",
+    "summary.json": "6be07a47322b663a59191b2681781b851035cdfb53fce7f536e358da5679c6f6"
+  }
+}

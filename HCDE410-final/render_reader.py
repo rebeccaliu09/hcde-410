@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,html,base64
+R=Path(__file__).resolve().parent;d=json.loads((R/'exploration-results.json').read_text())
+def embed(name):return 'data:image/png;base64,'+base64.b64encode((R/'figures'/name).read_bytes()).decode()
+card=''.join(f'<article class="card"><h3>{s["stage"].title()}</h3><strong>{s["strategy_candidates"]} snippets</strong><p>{s["unique_drivers"]} driver-associated identities · {s["nonempty_transcripts"]} nonempty texts in this stage</p><button type="button" data-stage="{s["stage"]}">Inspect this stage’s candidates</button></article>' for s in d['stages'])
+buttons=''.join(f'<button class="chip" type="button" data-subtype="{k}">{v["label"]}</button>' for k,v in d['subtype_codebook']['subtypes'].items())
+teamrows=''.join(f'<tr><th>{t["team"]}</th><td>{t["nonempty_transcripts"]}</td><td><button class="cell" type="button" data-team="{html.escape(t["team"],quote=True)}">{t["topic_counts"]["strategy"]}/{t["nonempty_transcripts"]} · {t["topic_shares"]["strategy"]:.1%}</button></td><td>{t["explicit_decision_count"]}/{t["nonempty_transcripts"]} · {t["explicit_decision_share"]:.1%}</td></tr>' for t in d['teams'] if t['focus'])
+sensitivity=''.join(f'<tr><th>{s["stage"].title()}</th><td>{s["strategy_candidates"]}/{s["nonempty_transcripts"]} · {s["broad_share"]:.1%}</td><td>{s["explicit_decision_count"]}/{s["nonempty_transcripts"]} · {s["explicit_decision_share"]:.1%}</td></tr>' for s in d['stages'])
+teamopts='<option value="all">All ten teams</option>'+''.join(f'<option value="{html.escape(t["team"],quote=True)}">{t["team"]} · n={t["nonempty_transcripts"]}</option>' for t in d['teams'])
+topicopts='<option value="all">All broad topics</option>'+''.join(f'<option value="{k}">{v["label"]}</option>' for k,v in d['topic_codebook'].items())
+subopts='<option value="all">All / no subtype filter</option>'+''.join(f'<option value="{k}">{v["label"]}</option>' for k,v in d['subtype_codebook']['subtypes'].items())
+page=(R/'exploration-template.html').read_text()
+for key,value in {'ORIGINAL_STAGE':embed('monaco-content-study-preview.png'),'OVERVIEW':embed('f1-team-visual-preview.png'),'STRATEGY_CHART':embed('strategy-stage-detail.png'),'TEAM_CHART':embed('team-topic-comparison.png'),'STAGE_CARDS':card,'SUBTYPE_BUTTONS':buttons,'TEAM_ROWS':teamrows,'SENSITIVITY_ROWS':sensitivity,'TEAM_OPTIONS':teamopts,'TOPIC_OPTIONS':topicopts,'SUBTYPE_OPTIONS':subopts,'DATA':json.dumps(d,ensure_ascii=False).replace('<','\\u003c')}.items():page=page.replace('__'+key+'__',value)
+(R/'monaco-content-study.html').write_text(page)
+print('Built self-contained reader with team, stage, topic, subtype and decision-definition filters.')
