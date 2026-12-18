@@ -36,6 +36,7 @@ The notebook runs `recompute_overview.py`, `analyze_exploration.py`, `render_exp
 
 ## Frozen inputs and editable judgments
 
+
 - `data/f1_team_radio_2023_2024.csv` and `data/radio.json`: original full metadata and equivalent JSON rows.
 - `data/race-control/`: cached OpenF1 race-control messages for all 46 sessions.
 - `data/summary.json`: derived session windows and stage summaries, checked by notebook code against the cached messages.
@@ -45,6 +46,7 @@ The notebook runs `recompute_overview.py`, `analyze_exploration.py`, `render_exp
 - `strategy-subtype-codebook.json`: subtype inclusions/exclusions and the explicit-decision sensitivity definition.
 - `data/audio-audit.json`: saved file hashes, comparison method and pairwise scores; not semantic audio verification.
 - `source-methods/`: original preparation/transcription/broad-coding scripts, model configuration, source subset/provenance, all 159 ASR JSONs, original ledgers, optional ASR requirements, and the original A5 plan (`original-proposal.ipynb`).
+- Monaco 2023 weather check: rainfall times (about 14:12–14:38 UTC) were read from OpenF1's weather endpoint (https://api.openf1.org/v1/weather?session_key=9094) on December 17, 2026. This file is not bundled; the notebook does not fetch it.
 
 Generated tables are `strategy-stage-detail.csv`, `team-topic-comparison.csv`, `team-stage-strategy.csv`, `exploration-results.json` and `evidence.json`.
 
@@ -62,18 +64,19 @@ Model scores and signal matching do not validate a transcript, and reviewing a f
 
 ## AI use and limitations
 
-I developed the project idea, research questions and scope, and designed and created the visualizations.
+I developed the project idea, research questions, and scope, and designed and created the visualizations. Claude wrote and ran the scripts that collected the OpenF1 metadata and helped organize the initial project materials.
 
-Whisper through faster-whisper 1.2.1 (small.en) generated the automatic English transcripts. ChatGPT helped write and run the transcription code and assisted with revising the data-processing and analysis code. ChatGPT also assigned the initial broad topic labels and the strategy subtype labels from the transcript text; I reviewed these against the codebook but did not verify them against the audio. For the visualizations, I consulted ChatGPT about layout, team colors, race-stage presentation and connecting the overview with the Monaco analysis; I made the final visualization decisions.
+ChatGPT helped write and run Python code to generate draft transcripts using Whisper locally through faster-whisper, and assisted with revising the data-processing and analysis code. I understand the scripts' purposes and the specific processing steps they perform. ChatGPT also assigned the initial broad topic labels and the strategy subtype labels from the transcript text; I reviewed these against the codebook but did not verify them against the audio.
 
-Claude wrote and ran the scripts that collected the OpenF1 metadata, drafted the Ethical and societal considerations subsection, and reviewed the final report.
+For the visualizations, I consulted ChatGPT about using the complete F1 logo to represent clip counts, whether the layout supported clear proportional comparisons, using team colors, presenting early/middle/late race stages, and connecting the overview with the Monaco content analysis. I made the final visualization decisions.
 
-Python reproduces the calculations from the saved labels; it does not independently regenerate their meaning or establish accuracy. There is no human audio verification or independent coder-agreement assessment.
+I used recurring keywords and transcript content to develop the initial topic categories. ChatGPT assisted with reviewing and refining the categories.
+
+The transcripts and topic labels have not been checked against the original audio, so the content findings remain preliminary. The repository includes the model settings, coding rules, annotations, and audit results to document the process. Running the notebook recalculates statistics and generates figures from the saved transcripts and labels; it does not verify their accuracy.
 
 A driver-associated recording may contain engineer speech. Recordings are selected and may overlap exchanges. The study does not identify selection causes, measure actual speaking rates, infer personality/emotion or establish that all races have the same pattern. The Monaco team cells are small and have different stage coverage; they are not estimates of intrinsic team strategy or ability.
-
 ## License and source rights
 
 MIT applies to original project code only; see `LICENSE`. Third-party metadata, recordings, cached responses, transcripts of recordings and other source material retain their respective rights and terms. The license does not grant ownership or redistribution rights for Formula 1 audio, logos or trademarks. The F1 design is retained as an educational project figure, with its encoding explained in the report.
 
-Source platform: https://openf1.org/
+Source: OpenF1 (https://openf1.org/), team radio and race-control data downloaded November 8, 2026; weather data retrieved December 17, 2026. OpenF1 is an independent community project; see its website for terms of use.
